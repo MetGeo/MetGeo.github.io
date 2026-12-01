@@ -1,6 +1,6 @@
 {
- "dia": "2026-11-27",
- "generado": "2026-11-27T11:44-03:00",
+ "dia": "2026-12-01",
+ "generado": "2026-12-01T09:32-03:00",
  "areas": [
   {
    "clave": "climatologia",
@@ -11,42 +11,42 @@
     "Phys.org",
     "ScienceDaily"
    ],
-   "actualizada": "2026-11-27",
+   "actualizada": "2026-12-01",
    "noticias": [
     {
-     "titulo": "Un foco de sequía a fines de verano se extiende por el sur y este de Europa bajo el calentamiento global",
-     "resumen": "Un estudio de Nature identifica un foco de sequía a fines de verano en el sur y este de Europa bajo escenarios de calentamiento global.",
-     "enlace": "https://www.nature.com/articles/s44304-026-00294-5",
-     "fuente": "Nature",
-     "fecha": "2026-11-27T00:00+00:00"
-    },
-    {
-     "titulo": "Atribución de las condiciones de incendios durante el verano mediterráneo de 2025",
-     "resumen": "Nature publica un análisis de atribución de las condiciones meteorológicas de incendios durante el verano mediterráneo de 2025.",
-     "enlace": "https://www.nature.com/articles/s43247-026-04238-9",
-     "fuente": "Nature",
-     "fecha": "2026-11-27T00:00+00:00"
-    },
-    {
-     "titulo": "Fenómenos atmosféricos que coinciden con frecuencia amplifican los extremos de precipitación",
-     "resumen": "Nature reporta que la ocurrencia conjunta frecuente de fenómenos atmosféricos amplifica los extremos de precipitación.",
-     "enlace": "https://www.nature.com/articles/s41558-026-02806-7",
-     "fuente": "Nature",
-     "fecha": "2026-11-27T00:00+00:00"
-    },
-    {
-     "titulo": "Empresas obtienen datos menos precisos sobre clima extremo justo cuando más los necesitan",
-     "resumen": "Phys.org advierte que los datos sobre clima extremo que reciben las empresas son menos precisos en el momento de mayor necesidad. El texto cita El Niño intenso, con inundaciones en Florida y daños en la costa de California.",
-     "enlace": "https://phys.org/news/2026-11-companies-accurate-extreme-weather.html",
+     "titulo": "Científicos piden desbloquear el calendario de publicación de los informes climáticos de la ONU",
+     "resumen": "Las naciones buscarán esta semana resolver el estancamiento sobre el calendario de publicación de los informes climáticos de la ONU. Cientos de científicos advierten que el mundo no tiene tiempo que perder.",
+     "enlace": "https://phys.org/news/2026-12-scientists-urge-impasse-climate.html",
      "fuente": "Phys.org",
-     "fecha": "2026-11-25T16:00+00:00"
+     "fecha": "2026-12-01T09:42+00:00"
     },
     {
-     "titulo": "El procesamiento químico del dióxido de azufre aumenta la sensibilidad de las nubes a los aerosoles",
-     "resumen": "Nature describe que el procesamiento químico del dióxido de azufre incrementa la sensibilidad de las nubes a los aerosoles.",
-     "enlace": "https://www.nature.com/articles/s41561-026-02140-9",
+     "titulo": "Los humedales del norte liberan metano pero absorben óxido nitroso, un gas de efecto invernadero más potente",
+     "resumen": "Mediciones en Kilpisjärvi y Pallas, en el norte de Finlandia, muestran que el intercambio de metano varía considerablemente durante el verano. Los cambios en los ecosistemas podrían alterar su impacto climático.",
+     "enlace": "https://phys.org/news/2026-11-northern-wetlands-methane-absorb-powerful.html",
+     "fuente": "Phys.org",
+     "fecha": "2026-11-30T19:40+00:00"
+    },
+    {
+     "titulo": "Pakistán registra eventos compuestos secuenciales de olas de calor y precipitaciones extremas",
+     "resumen": "Un estudio aporta evidencia de eventos compuestos secuenciales de ola de calor y precipitación extrema en Pakistán.",
+     "enlace": "https://www.nature.com/articles/s41598-026-82408-7",
      "fuente": "Nature",
-     "fecha": "2026-11-27T00:00+00:00"
+     "fecha": "2026-11-28T00:00+00:00"
+    },
+    {
+     "titulo": "Se explora la inyección de aerosoles en la estratosfera para enmascarar el calentamiento por metano",
+     "resumen": "El artículo, publicado en Nature, analiza la inyección de aerosoles estratosféricos como forma de ocultar el calentamiento impulsado por metano.",
+     "enlace": "https://www.nature.com/articles/s41558-026-02825-4",
+     "fuente": "Nature",
+     "fecha": "2026-11-30T00:00+00:00"
+    },
+    {
+     "titulo": "Aumenta el reciclaje de humedad sobre las torres de agua del mundo durante las sequías",
+     "resumen": "Un estudio publicado en Nature documenta un mayor reciclaje de humedad sobre las regiones montañosas que abastecen de agua al planeta durante episodios de sequía.",
+     "enlace": "https://www.nature.com/articles/s41467-026-78573-y",
+     "fuente": "Nature",
+     "fecha": "2026-11-30T00:00+00:00"
     }
    ]
   },
@@ -75,21 +75,21 @@
     "Nature",
     "ScienceDaily"
    ],
-   "actualizada": "2026-11-27",
+   "actualizada": "2026-12-01",
    "noticias": [
     {
-     "titulo": "Estudio genético detecta señales de una crisis de extinción oculta en el mar profundo",
-     "resumen": "Científicos analizaron más de una década de datos genéticos de cinco especies de peces y camarones de aguas profundas. Los resultados sugieren una crisis de biodiversidad oculta.",
-     "enlace": "https://www.sciencedaily.com/releases/2026/11/261125045249.htm",
-     "fuente": "ScienceDaily",
-     "fecha": "2026-11-27T01:55+00:00"
+     "titulo": "El molibdeno y otros metales traza presentan ciclos heterogéneos en sedimentos pelágicos del Pacífico",
+     "resumen": "Un estudio analiza el ciclo heterogéneo del molibdeno y otros metales traza en sedimentos pelágicos del Pacífico, en zonas óxicas a subóxicas.",
+     "enlace": "https://www.nature.com/articles/s43247-026-04210-7",
+     "fuente": "Nature",
+     "fecha": "2026-11-28T00:00+00:00"
     },
     {
-     "titulo": "Combinar ADN y morfología mejora la caracterización de la biodiversidad en Flemish Cap",
-     "resumen": "El estudio integra enfoques basados en ADN y morfológicos para caracterizar la biodiversidad de ecosistemas marinos vulnerables en Flemish Cap.",
-     "enlace": "https://www.nature.com/articles/s41598-026-80699-4",
+     "titulo": "Peces y calamares forman tres provincias biogeográficas mesopelágicas distintas en los mares árticos",
+     "resumen": "Un estudio describe tres provincias biogeográficas mesopelágicas diferenciadas para peces y calamares en los mares árticos.",
+     "enlace": "https://www.nature.com/articles/s41598-026-79515-w",
      "fuente": "Nature",
-     "fecha": "2026-11-25T00:00+00:00"
+     "fecha": "2026-11-29T00:00+00:00"
     }
    ]
   },
@@ -101,14 +101,42 @@
     "Phys.org",
     "ScienceDaily"
    ],
-   "actualizada": "2026-11-27",
+   "actualizada": "2026-12-01",
    "noticias": [
     {
-     "titulo": "Una erupción volcánica a través de un lago salado podría explicar el origen de yacimientos de hierro y tierras raras",
-     "resumen": "Un estudio experimental de la Universidad Nacional Australiana (ANU) analiza qué ocurre cuando un volcán entra en erupción a través de un lago salado. Sus resultados reinterpretan la formación de algunos depósitos de mineral de hierro y tierras raras.",
-     "enlace": "https://phys.org/news/2026-11-odds-volcano-erupting-salt-lake.html",
+     "titulo": "Un sismo de magnitud 7,4 sacude las islas Rat, en el suroeste de Alaska, sin generar tsunami",
+     "resumen": "El sismo de magnitud 7,4 ocurrió un domingo por la tarde en las islas Rat, en el suroeste de Alaska. No provocó tsunami.",
+     "enlace": "https://phys.org/news/2026-11-magnitude-earthquake-islands-southwestern-alaska.html",
      "fuente": "Phys.org",
-     "fecha": "2026-11-27T12:20+00:00"
+     "fecha": "2026-11-30T14:20+00:00"
+    },
+    {
+     "titulo": "Un deslizamiento de relaves ocurrido el 18 de noviembre de 2026 afecta la zona minera de Kirandul, en India",
+     "resumen": "El deslizamiento ocurrió en el depósito 14 de la zona minera de Kirandul, en las colinas Bailadila. Imágenes satelitales tomadas el 30 de noviembre de 2026 muestran sus consecuencias.",
+     "enlace": "https://eos.org/thelandslideblog/kirandul-landslide-1",
+     "fuente": "Eos",
+     "fecha": "2026-12-01T07:45+00:00"
+    },
+    {
+     "titulo": "Un nuevo modelo de deslizamientos rastrea los escombros tras el colapso de la ladera para anticipar riesgos",
+     "resumen": "El modelo sigue el material desprendido más allá de la ladera colapsada. Según la fuente, las evaluaciones de riesgo actuales subestiman las vidas, medios de vida e infraestructura expuestos.",
+     "enlace": "https://phys.org/news/2026-11-landslide-tracks-debris-slope-collapse.html",
+     "fuente": "Phys.org",
+     "fecha": "2026-12-01T00:20+00:00"
+    },
+    {
+     "titulo": "Un calendario atómico en sedimentos de lagos sudamericanos permite datar mejor los cambios ambientales",
+     "resumen": "Investigadores hallaron este calendario atómico en sedimentos de lagos de Sudamérica. El estudio, publicado en Geochronology, entrega una herramienta para seguir la degradación ambiental.",
+     "enlace": "https://phys.org/news/2026-11-atomic-calendar-south-american-lake.html",
+     "fuente": "Phys.org",
+     "fecha": "2026-11-30T07:00+00:00"
+    },
+    {
+     "titulo": "Estructuras geológicas antiguas podrían haber dado forma a valles submarinos en el fondo antártico",
+     "resumen": "Observaciones nuevas de la bahía Lützow-Holm, en la Antártida Oriental, revelan valles submarinos profundos y crestas someras frente a glaciares. Podrían guardar pistas de la historia geológica y del cambio del hielo.",
+     "enlace": "https://phys.org/news/2026-11-ancient-geological-hidden-valleys-antarctic.html",
+     "fuente": "Phys.org",
+     "fecha": "2026-11-30T22:40+00:00"
     }
    ]
   },
@@ -158,42 +186,42 @@
     "Phys.org",
     "ScienceDaily"
    ],
-   "actualizada": "2026-11-27",
+   "actualizada": "2026-12-01",
    "noticias": [
     {
-     "titulo": "Un chip de Harvard genera 120 veces más luz ultravioleta que enfoques comparables previos",
-     "resumen": "Un dispositivo microscópico convierte luz roja en ultravioleta con mucha más eficiencia. Podría permitir computadores cuánticos más pequeños y relojes atómicos de alta precisión.",
-     "enlace": "https://www.sciencedaily.com/releases/2026/11/261126063333.htm",
-     "fuente": "ScienceDaily",
-     "fecha": "2026-11-27T03:22+00:00"
-    },
-    {
-     "titulo": "Mediciones locales revelan propiedades cuánticas globales con un número constante de experimentos",
-     "resumen": "Reconstruir el estado completo de un dispositivo cuántico se vuelve impracticable al crecer el sistema. El enfoque propuesto usa mediciones locales para obtener propiedades globales.",
-     "enlace": "https://phys.org/news/2026-11-local-reveal-global-quantum-properties.html",
+     "titulo": "Científicos miden directamente los pulsos de rayos X de alta energía más breves registrados",
+     "resumen": "Investigadores del SLAC National Accelerator Laboratory del Departamento de Energía de EE. UU. desarrollaron un cronómetro que mide directamente pulsos de rayos X duros, de alta energía y muy breves.",
+     "enlace": "https://phys.org/news/2026-11-team-shortest-high-energy-ray.html",
      "fuente": "Phys.org",
-     "fecha": "2026-11-24T00:00+00:00"
+     "fecha": "2026-11-30T21:00+00:00"
     },
     {
-     "titulo": "Un modelo teórico mantiene el entrelazamiento entre qubits de diamante a mayores separaciones",
-     "resumen": "Físicos de la Universidad de Delaware proponen alejar los qubits del equilibrio mediante microondas para sostener el entrelazamiento. El estudio fue aceptado en Physical Review B.",
-     "enlace": "https://phys.org/news/2026-11-theoretical-sustained-entanglement-diamond-qubits.html",
+     "titulo": "Experimento sugiere que los electrones pueden fluir colectivamente como un fluido viscoso",
+     "resumen": "Físicos en Rusia hallaron evidencia de que los electrones fluyen en conjunto, como un fluido viscoso, inspirados en una válvula de fluido diseñada por Nikola Tesla hace más de un siglo.",
+     "enlace": "https://phys.org/news/2026-11-electron-tesla-valve-electrons-fluid.html",
      "fuente": "Phys.org",
-     "fecha": "2026-11-24T17:30+00:00"
+     "fecha": "2026-11-30T17:40+00:00"
     },
     {
-     "titulo": "Una red óptica no lineal aumenta la coherencia espacial al concentrar la luz en un solo modo",
-     "resumen": "La coherencia de la luz describe la consistencia de la relación entre sus fases en el espacio o el tiempo. Métodos confiables para mejorarla podrían facilitar láseres de alta calidad.",
-     "enlace": "https://phys.org/news/2026-11-nonlinear-optical-lattice-boosts-spatial.html",
+     "titulo": "La singularidad de un agujero negro podría quedar fuera del alcance de ciertas sondas cuánticas",
+     "resumen": "Los físicos aún no saben si la singularidad en el centro de un agujero negro es un objeto físico real o si el conocimiento actual de la física es incompleto. Un estudio sugiere que algunas sondas cuánticas no pueden alcanzarla.",
+     "enlace": "https://phys.org/news/2026-11-black-hole-singularity-quantum-probes.html",
      "fuente": "Phys.org",
-     "fecha": "2026-11-27T12:40+00:00"
+     "fecha": "2026-11-30T18:00+00:00"
     },
     {
-     "titulo": "Un estudio vincula el transporte de carga en Cs2TeCl6 con una conducción polarónica",
-     "resumen": "El trabajo unifica el transporte de carga y la dinámica de excitones en Cs2TeCl6. Aporta evidencia de conducción polarónica gobernada por el acoplamiento electrón-fonón.",
-     "enlace": "https://www.nature.com/articles/s41598-026-80630-x",
-     "fuente": "Nature",
-     "fecha": "2026-11-27T00:00+00:00"
+     "titulo": "Experimento en laboratorio muestra cómo los electrones ganan energía durante la reconexión magnética",
+     "resumen": "En un plasma, las líneas del campo magnético se rompen y se unen de nuevo, liberando grandes cantidades de energía magnética almacenada. Este fenómeno, que impulsa las llamaradas solares, fue recreado en experimentos de laboratorio.",
+     "enlace": "https://phys.org/news/2026-11-lab-electrons-gain-energy-magnetic.html",
+     "fuente": "Phys.org",
+     "fecha": "2026-11-28T20:00+00:00"
+    },
+    {
+     "titulo": "Un deslizamiento de apenas un milímetro vuelve el hielo aún más resbaladizo",
+     "resumen": "Investigadores estudian por qué el hielo es tan resbaladizo y encuentran que deslizarse un milímetro puede volverlo más liso. Varias explicaciones teóricas han intentado describir este fenómeno.",
+     "enlace": "https://phys.org/news/2026-11-ice-slippery-millimeter-slicker.html",
+     "fuente": "Phys.org",
+     "fecha": "2026-11-30T12:20+00:00"
     }
    ]
   },
@@ -205,42 +233,42 @@
     "Phys.org",
     "ScienceDaily"
    ],
-   "actualizada": "2026-11-27",
+   "actualizada": "2026-12-01",
    "noticias": [
     {
-     "titulo": "Astrónomos descubren el quásar más distante conocido, formado a solo 630 millones de años del Big Bang",
-     "resumen": "El quásar es el núcleo de una galaxia con un agujero negro de crecimiento lento en su centro, datado cerca del amanecer del universo. Supera el récord anterior.",
-     "enlace": "https://phys.org/news/2026-11-scientists-quasar-mere-million-years.html",
+     "titulo": "Hera revela un cráter del tamaño de un estadio dejado por el impacto de la nave en Dimorphos",
+     "resumen": "La misión Hera de la ESA llegó al sitio de la primera prueba de defensa planetaria y encontró en Dimorphos, el pequeño asteroide cuya órbita fue desviada, un cráter de tamaño de estadio.",
+     "enlace": "https://phys.org/news/2026-11-hera-reveals-stadium-sized-asteroid.html",
      "fuente": "Phys.org",
-     "fecha": "2026-11-26T14:00+00:00"
+     "fecha": "2026-11-27T20:20+00:00"
     },
     {
-     "titulo": "Una galaxia enana con un núcleo denso de materia oscura desafía el modelo cosmológico estándar",
-     "resumen": "Observaciones combinadas del instrumento MUSE y del radiotelescopio MeerKAT sobre UGCA 320, una galaxia enana cercana, sugieren que podría contradecir algunas predicciones del modelo cosmológico aceptado.",
-     "enlace": "https://phys.org/news/2026-11-small-galaxy-giant-dark-core.html",
+     "titulo": "Un planeta oculto del doble de masa terrestre podría explicar órbitas extrañas más allá de Neptuno",
+     "resumen": "Un estudio de simulación propone que un planeta oculto de unas dos veces la masa de la Tierra ayudaría a explicar las órbitas muy inclinadas de cuerpos del cinturón de Kuiper.",
+     "enlace": "https://phys.org/news/2026-11-hidden-planet-earth-mass-strange.html",
      "fuente": "Phys.org",
-     "fecha": "2026-11-27T13:40+00:00"
+     "fecha": "2026-11-27T15:10+00:00"
     },
     {
-     "titulo": "El primer destello de una estrella masiva al morir puede revelar el entorno oculto que la rodea",
-     "resumen": "Antes de la supernova, la estrella emite un destello breve de luz invisible que dura solo horas. Ese instante permite estudiar el material que la rodea.",
-     "enlace": "https://phys.org/news/2026-11-dying-star-reveal-hidden.html",
+     "titulo": "Una galaxia lejana podría albergar dos agujeros negros supermasivos en proceso de fusión",
+     "resumen": "Los astrónomos observaron una galaxia distante que podría contener dos agujeros negros supermasivos formando un sistema binario que se dirige a fusionarse en uno solo.",
+     "enlace": "https://phys.org/news/2026-11-distant-galaxy-host-supermassive-black.html",
      "fuente": "Phys.org",
-     "fecha": "2026-11-27T14:20+00:00"
+     "fecha": "2026-11-29T18:20+00:00"
     },
     {
-     "titulo": "Detectan óxido de titanio alrededor de una estrella joven y masiva por primera vez",
-     "resumen": "El hallazgo identifica la primera región fuera del sistema solar donde se determinó la composición de materiales sólidos sin recolectar muestras, a partir de roca vaporizada.",
-     "enlace": "https://phys.org/news/2026-11-vaporized-reveals-titanium-oxide-massive.html",
+     "titulo": "Agujeros negros diminutos podrían haber calentado el universo temprano de forma más silenciosa",
+     "resumen": "Nuevos cálculos indican que una población de agujeros negros diminutos que se evaporaron calentó el universo primitivo dejando una huella de ondas gravitacionales mucho más débil de lo previsto.",
+     "enlace": "https://phys.org/news/2026-11-tiny-black-holes-early-universe.html",
      "fuente": "Phys.org",
-     "fecha": "2026-11-24T20:40+00:00"
+     "fecha": "2026-11-29T15:30+00:00"
     },
     {
-     "titulo": "Un púlsar escapa de los restos de la supernova en la que se formó",
-     "resumen": "Un equipo de astrónomos, liderado por Rohit Dokara, detectó por casualidad un caso raro de púlsar que salió de la nube de escombros de su propia explosión estelar.",
-     "enlace": "https://phys.org/news/2026-11-runaway-pulsar-remnant-supernova.html",
+     "titulo": "Agujeros negros cercanos podrían perturbar el reloj cósmico de un púlsar",
+     "resumen": "Los púlsares son estrellas de neutrones que rotan rápidamente y emiten pulsos regulares que los astrónomos rastrean desde la Tierra; agujeros negros cercanos podrían alterar esa sincronía.",
+     "enlace": "https://phys.org/news/2026-11-nearby-black-holes-disrupt-pulsar.html",
      "fuente": "Phys.org",
-     "fecha": "2026-11-26T18:50+00:00"
+     "fecha": "2026-11-30T13:00+00:00"
     }
    ]
   },
@@ -251,35 +279,42 @@
     "Phys.org",
     "ScienceDaily"
    ],
-   "actualizada": "2026-11-27",
+   "actualizada": "2026-12-01",
    "noticias": [
     {
-     "titulo": "Investigadores identifican por qué las jaulas moleculares catalizadoras difieren mucho en rendimiento",
-     "resumen": "Químicos desarrollaron un método para identificar catalizadores artificiales tipo enzima basados en jaulas moleculares huecas que imitan el comportamiento de las enzimas naturales.",
-     "enlace": "https://phys.org/news/2026-11-molecular-cage-catalysts-enormous-differences.html",
+     "titulo": "Nuevos disolventes sintéticos podrían disolver miles de fármacos hoy insolubles",
+     "resumen": "Investigadores de la Universidad de Kanazawa, con colaboradores de Japón, desarrollaron una nueva familia de disolventes sintéticos llamados zwitteriónicos. Muchos candidatos a fármaco no avanzan porque no logran disolverse.",
+     "enlace": "https://phys.org/news/2026-11-dmso-synthetic-solvents-thousands-previously.html",
      "fuente": "Phys.org",
-     "fecha": "2026-11-26T23:20+00:00"
+     "fecha": "2026-11-30T18:40+00:00"
     },
     {
-     "titulo": "Nuevo sistema detecta hidrógeno en trazas con mayor sensibilidad al reducir la interferencia de fondo",
-     "resumen": "Un equipo liderado por el profesor Fang Yonghua, del Instituto de Ciencias Físicas de Hefei (Academia China de Ciencias), mejoró la sensibilidad para detectar hidrógeno en trazas.",
-     "enlace": "https://phys.org/news/2026-11-enables-highly-sensitive-hydrogen.html",
+     "titulo": "Iones confinados invierten la carga efectiva de canales subnanométricos",
+     "resumen": "Investigadores de la USTC reportaron un efecto de confinamiento de contraiones en canales subnanométricos. La inversión de carga permite un transporte selectivo de cationes.",
+     "enlace": "https://phys.org/news/2026-11-confined-ions-flip-effective-subnanometer.html",
      "fuente": "Phys.org",
-     "fecha": "2026-11-24T18:00+00:00"
+     "fecha": "2026-11-30T18:20+00:00"
     },
     {
-     "titulo": "Quitar el ruido de fondo permite enfocar mejor las propiedades celulares medidas por dispersión Raman",
-     "resumen": "La dispersión Raman, por la que C. V. Raman recibió el Nobel de Física de 1930, entrega huellas moleculares de los materiales; el estudio aborda cómo quitar el ruido de fondo en estas mediciones.",
-     "enlace": "https://phys.org/news/2026-11-background-noise-cellular-properties-focus.html",
+     "titulo": "El envejecimiento atmosférico abre vías químicas que favorecen partículas desde emisiones aromáticas",
+     "resumen": "Investigadores de las universidades de Tampere y Helsinki, junto con CEREA, hallaron vías químicas no reconocidas antes. Estas hacen más probable que emisiones aromáticas formen partículas en el aire.",
+     "enlace": "https://phys.org/news/2026-11-atmospheric-aging-unexpected-pathways-particle.html",
      "fuente": "Phys.org",
-     "fecha": "2026-11-25T15:40+00:00"
+     "fecha": "2026-11-30T22:10+00:00"
     },
     {
-     "titulo": "Líquidos circundantes controlarían la formación de una capa de agua sobre hielo sumergido",
-     "resumen": "Estudiar hielo sumergido en un líquido es más difícil que en vacío o vapor, porque los cambios de temperatura hacen que el hielo se disuelva o crezca, generando interfaces fluctuantes.",
-     "enlace": "https://phys.org/news/2026-11-liquids-layer-formation-submerged-ice.html",
+     "titulo": "Minerales de fuentes hidrotermales podrían aportar cianuro para la química prebiótica",
+     "resumen": "En varias teorías sobre el origen de la vida, el cianuro de hidrógeno (HCN) es una molécula central. Puede servir como material de partida para formar aminoácidos y nucleobases.",
+     "enlace": "https://phys.org/news/2026-11-hydrothermal-vent-minerals-source-cyanide.html",
      "fuente": "Phys.org",
-     "fecha": "2026-11-25T13:30+00:00"
+     "fecha": "2026-11-30T14:40+00:00"
+    },
+    {
+     "titulo": "Archaea de sedimentos del Mar Negro inspiran una versión de laboratorio que convierte metano en químicos",
+     "resumen": "Investigadores de Penn State y colaboradores usaron una enzima de estos microbios para mejorar la capacidad de archaea cultivadas en laboratorio de transformar metano en compuestos útiles.",
+     "enlace": "https://phys.org/news/2026-11-methane-microbes-black-sea-sediments.html",
+     "fuente": "Phys.org",
+     "fecha": "2026-11-30T21:40+00:00"
     }
    ]
   },
@@ -291,28 +326,21 @@
     "Phys.org",
     "ScienceDaily"
    ],
-   "actualizada": "2026-11-27",
+   "actualizada": "2026-12-01",
    "noticias": [
     {
-     "titulo": "El auge de la energía eólica podría dejar a países en desarrollo dependientes de tecnología extranjera",
-     "resumen": "Una investigación con participación de la Universidad de Manchester advierte que la transición global a energías renovables podría crear una nueva brecha entre países que controlan la tecnología verde y países que solo fabrican sus componentes.",
-     "enlace": "https://techxplore.com/news/2026-11-power-boom-countries-foreign-technology.html",
+     "titulo": "La taurina prolonga más de cinco veces la vida útil de celdas solares de perovskita en pruebas de laboratorio",
+     "resumen": "Un equipo de investigación usó taurina, un antioxidante natural, para mejorar el rendimiento y la durabilidad de celdas solares de perovskita de nueva generación. Los resultados provienen de pruebas de laboratorio.",
+     "enlace": "https://techxplore.com/news/2026-11-taurine-perovskite-solar-cells-lab.html",
      "fuente": "Phys.org",
-     "fecha": "2026-11-27T12:20+00:00"
+     "fecha": "2026-11-30T21:00+00:00"
     },
     {
-     "titulo": "Una batería de zinc con agua de lago salada sigue funcionando a −50 °C",
-     "resumen": "Investigadores desarrollaron una batería recargable de zinc que opera a −50 °C usando agua salada como electrolito, pese a que el frío puede congelar los líquidos y frenar el movimiento de los iones.",
-     "enlace": "https://techxplore.com/news/2026-11-salty-lake-zinc-battery-50c.html",
+     "titulo": "Un control preciso de la temperatura reemplaza aditivos costosos en baterías de ion litio más duraderas",
+     "resumen": "Investigadores de Skoltech, junto a científicos del Ideas Research Center y la Universidad Estatal de Moscú Lomonósov, desarrollaron una estrategia de tratamiento térmico para baterías de ion litio.",
+     "enlace": "https://techxplore.com/news/2026-11-precise-temperature-expensive-additives-lithium.html",
      "fuente": "Phys.org",
-     "fecha": "2026-11-27T14:30+00:00"
-    },
-    {
-     "titulo": "Un catalizador de boruro de tungsteno podría facilitar el transporte de hidrógeno limpio",
-     "resumen": "Investigadores de Skoltech identificaron boruros de tungsteno como catalizadores prometedores para descomponer amoníaco en hidrógeno y nitrógeno, reacción clave para un mercado global flexible de hidrógeno limpio.",
-     "enlace": "https://techxplore.com/news/2026-11-catalyst-key-hampering-hydrogen-fuel.html",
-     "fuente": "Phys.org",
-     "fecha": "2026-11-26T22:20+00:00"
+     "fecha": "2026-11-30T21:40+00:00"
     }
    ]
   },
@@ -324,21 +352,42 @@
     "Robotitus",
     "ScienceDaily"
    ],
-   "actualizada": "2026-11-27",
+   "actualizada": "2026-12-01",
    "noticias": [
     {
-     "titulo": "Un sistema de comercio de electricidad basado en blockchain reduciría los costos energéticos hasta un 56% en una microrred simulada",
-     "resumen": "Según una investigación publicada en el International Journal of Industrial and Systems Engineering, el sistema permite comprar y vender electricidad directamente entre hogares y empresas. También aumentaría los ingresos de los pequeños productores en casi un 150%.",
-     "enlace": "https://techxplore.com/news/2026-11-blockchain-power-energy-simulated-microgrid.html",
-     "fuente": "Phys.org",
-     "fecha": "2026-11-27T12:10+00:00"
+     "titulo": "Científicos de Princeton construyen una computadora con células cerebrales vivas",
+     "resumen": "Fusionaron decenas de miles de células cerebrales vivas con microelectrónica en un sistema 3D que aprendió a distinguir patrones de señales eléctricas.",
+     "enlace": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+     "fuente": "ScienceDaily",
+     "fecha": "2026-12-01T00:06+00:00"
     },
     {
-     "titulo": "La tecnología de videojuegos ayuda a científicos y cineastas, según un análisis sobre Grand Theft Auto 6",
-     "resumen": "El artículo señala que Grand Theft Auto 6, lanzado el 19 de noviembre, tiene entornos detallados que reflejan años de trabajo para acercar las experiencias digitales a la vida real. Esas técnicas se aplican también fuera del entretenimiento.",
-     "enlace": "https://techxplore.com/news/2026-11-grand-theft-auto-gaming-technology.html",
+     "titulo": "Una nueva tecnología de almacenamiento acelera la IA en dispositivos sin enviar datos a la nube",
+     "resumen": "Un equipo del KAIST desarrolló una tecnología que acelera las respuestas de IA en dispositivos personales, sin enviar historiales médicos ni documentos financieros a servidores externos.",
+     "enlace": "https://techxplore.com/news/2026-11-storage-technology-device-ai-faster.html",
      "fuente": "Phys.org",
-     "fecha": "2026-11-25T16:10+00:00"
+     "fecha": "2026-11-30T20:20+00:00"
+    },
+    {
+     "titulo": "La IA guiada por física ayuda a las redes 6G a entrenar modelos y atender usuarios a la vez",
+     "resumen": "Un estudio reciente aborda el diseño de redes 6G en las que el mismo canal de radio transporta videollamadas y entrena modelos de inteligencia artificial.",
+     "enlace": "https://techxplore.com/news/2026-11-physics-ai-6g-networks-users.html",
+     "fuente": "Phys.org",
+     "fecha": "2026-11-30T22:40+00:00"
+    },
+    {
+     "titulo": "Análisis evalúa si los centros de datos de IA en órbita pueden competir en precio con la Tierra",
+     "resumen": "Una serie de artículos del físico Slava Turyshev, del JPL de la NASA, analiza la viabilidad de estos centros de datos, sus costos de reemplazo y su posible energía nuclear.",
+     "enlace": "https://techxplore.com/news/2026-11-orbital-ai-centers-earth-price.html",
+     "fuente": "Phys.org",
+     "fecha": "2026-12-01T02:40+00:00"
+    },
+    {
+     "titulo": "Un nuevo diseño de chip 6G podría mantener conectadas a multitudes de decenas de miles de personas",
+     "resumen": "Investigadores presentan un diseño de chip para redes 6G pensado para multitudes como los cerca de 96.000 asistentes al concierto de 2024 en el Melbourne Cricket Ground.",
+     "enlace": "https://techxplore.com/news/2026-11-taylor-swiftsize-crowds-stay-6g.html",
+     "fuente": "Phys.org",
+     "fecha": "2026-11-30T12:10+00:00"
     }
    ]
   }
