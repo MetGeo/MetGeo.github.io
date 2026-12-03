@@ -1,6 +1,6 @@
 {
- "dia": "2026-12-02",
- "generado": "2026-12-02T08:42-03:00",
+ "dia": "2026-12-03",
+ "generado": "2026-12-03T11:02-03:00",
  "areas": [
   {
    "clave": "climatologia",
@@ -11,35 +11,42 @@
     "Phys.org",
     "ScienceDaily"
    ],
-   "actualizada": "2026-12-02",
+   "actualizada": "2026-12-03",
    "noticias": [
     {
-     "titulo": "El cambio climático hizo unas seis veces más probable un El Niño potencialmente récord en 2026",
-     "resumen": "Según nuevas investigaciones, el cambio climático de origen humano hizo unas seis veces más probable el El Niño de 2026, potencialmente récord, y más intenso que en un clima preindustrial.",
-     "enlace": "https://phys.org/news/2026-12-climate-potentially-el-nio.html",
-     "fuente": "Phys.org",
-     "fecha": "2026-12-01T21:50+00:00"
+     "titulo": "El cambio climático hizo que el súper El Niño en curso sea 6,5 veces más probable",
+     "resumen": "Según Carbon Brief, el calentamiento causado por humanos ha intensificado y aumentado la probabilidad del súper El Niño que se desarrolla en el océano Pacífico.",
+     "enlace": "https://www.carbonbrief.org/climate-change-has-made-powerful-el-nino-6-5-times-more-likely",
+     "fuente": "Carbon Brief",
+     "fecha": "2026-12-01T13:12+00:00"
     },
     {
-     "titulo": "El centroide estacional de la temperatura superficial global se estrecha con el calentamiento antropogénico",
-     "resumen": "Un estudio de Nature analiza cómo la trayectoria estacional del centroide de la temperatura superficial global se está estrechando bajo el calentamiento de origen humano.",
-     "enlace": "https://www.nature.com/articles/s41612-026-01602-6",
+     "titulo": "El calor récord de noviembre superó lo que los modelos climáticos esperaban para la década de 2030",
+     "resumen": "La temperatura media global de noviembre quebró un récord y alcanzó un nivel que muchos modelos climáticos no esperaban hasta dentro de siete u ocho años.",
+     "enlace": "https://phys.org/news/2026-12-crazy-november-2030s.html",
+     "fuente": "Phys.org",
+     "fecha": "2026-12-03T09:57+00:00"
+    },
+    {
+     "titulo": "Los extremos cálidos y húmedos pasan de mitigar a acelerar el derretimiento superficial de Groenlandia",
+     "resumen": "Un estudio publicado en Nature indica que los extremos cálidos y húmedos cambian su efecto y ahora aceleran el deshielo superficial de Groenlandia.",
+     "enlace": "https://www.nature.com/articles/s41561-026-02134-7",
      "fuente": "Nature",
-     "fecha": "2026-12-01T00:00+00:00"
+     "fecha": "2026-12-03T00:00+00:00"
     },
     {
-     "titulo": "Los anillos de árboles de Tasmania revelan 2.000 años de cambios en la temperatura estacional",
-     "resumen": "Investigadores reconstruyeron las temperaturas de Tasmania por casi 2.000 años y hallaron que las partes más cálidas y más frías del año no siempre siguieron el mismo patrón.",
-     "enlace": "https://phys.org/news/2026-12-tasmanian-tree-reveal-years-seasonal.html",
+     "titulo": "Hong Kong registró su día de diciembre más caluroso desde que existen registros",
+     "resumen": "La agencia meteorológica de la ciudad informó de su día de diciembre más cálido desde que hay registros, hace más de un siglo, y también de su otoño más cálido.",
+     "enlace": "https://phys.org/news/2026-12-hong-kong-hottest-december-day.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-01T18:00+00:00"
+     "fecha": "2026-12-03T10:20+00:00"
     },
     {
-     "titulo": "Lluvias extremas azotan el sur de California con inundaciones y deslizamientos de lodo",
-     "resumen": "Una tormenta intensificada por El Niño descargó lluvias extremas sobre Los Ángeles y zonas cercanas, convirtiendo calles en ríos rápidos y obligando a rescatar vehículos anegados.",
-     "enlace": "https://phys.org/news/2026-12-extreme-rainfall-slams-southern-california.html",
-     "fuente": "Phys.org",
-     "fecha": "2026-12-02T10:40+00:00"
+     "titulo": "Los sesgos en la escorrentía reducen la confianza en las proyecciones CMIP6 del caudal del río Colorado",
+     "resumen": "Un estudio publicado en Nature señala que los sesgos de escorrentía afectan la confianza en las proyecciones CMIP6 sobre el caudal del río Colorado.",
+     "enlace": "https://www.nature.com/articles/s43247-026-04181-9",
+     "fuente": "Nature",
+     "fecha": "2026-12-02T00:00+00:00"
     }
    ]
   },
@@ -68,14 +75,35 @@
     "Nature",
     "ScienceDaily"
    ],
-   "actualizada": "2026-12-02",
+   "actualizada": "2026-12-03",
    "noticias": [
     {
-     "titulo": "Aprendizaje automático revela factores que rigen la predictibilidad de la cresta termoclina Seychelles–Chagos",
-     "resumen": "Un estudio usa aprendizaje automático para separar los factores locales y remotos que determinan la predictibilidad de la cresta termoclina entre Seychelles y Chagos.",
-     "enlace": "https://www.nature.com/articles/s41598-026-82662-9",
+     "titulo": "El almacenamiento de carbono en aguas profundas explicaría las caídas glaciales de CO₂",
+     "resumen": "Un estudio de Nature propone que el carbono guardado en dos capas del océano profundo, junto con su redistribución entre el Pacífico y el Atlántico, impulsó las disminuciones glaciales de CO₂.",
+     "enlace": "https://www.nature.com/articles/s41467-026-79497-3",
      "fuente": "Nature",
-     "fecha": "2026-11-30T00:00+00:00"
+     "fecha": "2026-12-02T00:00+00:00"
+    },
+    {
+     "titulo": "Aprender el sesgo de los modelos oceánicos mejora la proyección del ENSO",
+     "resumen": "Nature reporta que incorporar el sesgo de los modelos oceánicos mejora las proyecciones de ENSO, el patrón climático asociado a El Niño y La Niña.",
+     "enlace": "https://www.nature.com/articles/s41612-026-01611-5",
+     "fuente": "Nature",
+     "fecha": "2026-12-02T00:00+00:00"
+    },
+    {
+     "titulo": "Los remolinos de mesoescala contribuyen a las inundaciones costeras recurrentes en Guadalupe",
+     "resumen": "Un estudio de Nature atribuye parte de las inundaciones recurrentes de baja severidad en la isla tropical de Guadalupe a remolinos de mesoescala del océano.",
+     "enlace": "https://www.nature.com/articles/s41598-026-82909-5",
+     "fuente": "Nature",
+     "fecha": "2026-12-02T00:00+00:00"
+    },
+    {
+     "titulo": "Nature publica un trabajo sobre los procesos submesoescalares oceánicos y sus impactos dinámicos",
+     "resumen": "El artículo aborda los procesos submesoescalares del océano y sus impactos sobre la dinámica oceánica.",
+     "enlace": "https://www.nature.com/articles/s43017-026-00855-2",
+     "fuente": "Nature",
+     "fecha": "2026-12-03T00:00+00:00"
     }
    ]
   },
@@ -87,35 +115,35 @@
     "Phys.org",
     "ScienceDaily"
    ],
-   "actualizada": "2026-12-02",
+   "actualizada": "2026-12-03",
    "noticias": [
     {
-     "titulo": "Nueva investigación amplía el conocimiento del peligro sísmico bajo la ciudad de Adelaida",
-     "resumen": "Un estudio sobre la falla Para, bajo el área metropolitana de Adelaida, halló evidencia de un gran terremoto prehistórico y una red de fallas más compleja que la conocida.",
-     "enlace": "https://phys.org/news/2026-12-earthquake-hazard-beneath-adelaide.html",
+     "titulo": "Nuevo estudio aporta detalles sobre la historia geológica de la Estructura Richat en el Sahara",
+     "resumen": "La Estructura Richat, conocida como Ojo de África, es una gran formación circular visible desde el espacio, en el noroeste de Mauritania. Su edad de formación aún no está clara, pero el estudio completa detalles de su geología.",
+     "enlace": "https://phys.org/news/2026-12-eye-africa-secrets-ancient.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-01T23:20+00:00"
+     "fecha": "2026-12-02T21:40+00:00"
     },
     {
-     "titulo": "El deshielo del suelo en Alaska se convierte en un problema de costo multimillonario",
-     "resumen": "El reportaje describe cómo el deshielo del terreno en Alaska, con remoción de escombros de laderas en la cordillera de Alaska, se está transformando en un problema económico de gran escala.",
-     "enlace": "https://phys.org/news/2026-12-alaska-ground-multibillion-dollar-problem.html",
+     "titulo": "Un marco de inteligencia artificial basado en la física de fallas de laderas mejora la alerta temprana de deslizamientos",
+     "resumen": "Investigadores desarrollaron un marco de inteligencia artificial para mejorar los sistemas de alerta temprana de deslizamientos en regiones montañosas muy vulnerables. Busca ayudar a las comunidades a prepararse.",
+     "enlace": "https://phys.org/news/2026-12-physics-slope-failure-ai-instability.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-01T16:50+00:00"
+     "fecha": "2026-12-02T13:20+00:00"
     },
     {
-     "titulo": "El deshielo del permafrost en altas latitudes genera problemas por remoción en masa",
-     "resumen": "Un estudio utiliza un mapa de concentraciones de remoción en masa en los Territorios del Noroeste de Canadá para analizar los efectos del deshielo del permafrost continuo.",
-     "enlace": "https://eos.org/thelandslideblog/permafrost-problems-1",
-     "fuente": "Eos",
-     "fecha": "2026-12-02T08:00+00:00"
+     "titulo": "La meteorización de rocas carbonatadas ayuda a los suelos a almacenar carbono de microorganismos muertos",
+     "resumen": "Un nuevo estudio encontró que la meteorización de rocas carbonatadas favorece la acumulación de necromasa microbiana en el suelo. Los microorganismos vivos descomponen el carbono vegetal complejo con mayor eficiencia.",
+     "enlace": "https://phys.org/news/2026-11-carbonate-weathering-soils-carbon-dead.html",
+     "fuente": "Phys.org",
+     "fecha": "2026-11-30T16:50+00:00"
     },
     {
-     "titulo": "Varios sismos recientes son coincidencia y no una señal de un terremoto mayor",
-     "resumen": "Quince sismos significativos ocurrieron en 11 días, incluidos dos separados por 10,5 horas. Según sismólogos, no es inusual y no anticipa un terremoto de mayor magnitud.",
-     "enlace": "https://phys.org/news/2026-12-earthquakes-coincidence-scientists.html",
+     "titulo": "Partículas de arcilla podrían haber conectado las reacciones químicas previas a la vida",
+     "resumen": "El artículo plantea cómo una molécula orgánica formada en aguas frías cerca de la superficie terrestre pudo llegar a un lugar donde continuar su reacción, con ayuda de minerales de arcilla.",
+     "enlace": "https://phys.org/news/2026-12-clay-particles-chemistry-life.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-01T08:58+00:00"
+     "fecha": "2026-12-03T00:20+00:00"
     }
    ]
   },
@@ -146,14 +174,14 @@
     "Nature",
     "ScienceDaily"
    ],
-   "actualizada": "2026-12-02",
+   "actualizada": "2026-12-03",
    "noticias": [
     {
-     "titulo": "Landsat 9 de la NASA capta el volcán ruso Shivelyuch y su caldera sobre un mar de nubes",
-     "resumen": "El satélite Landsat 9 de la NASA fotografió el volcán Shivelyuch, en Rusia, y su gran caldera en la cima. Sus domos de lava inestables pueden generar avalanchas de ceniza y roca, y erupciones potentes pueden interrumpir el transporte aéreo.",
-     "enlace": "https://www.sciencedaily.com/releases/2026/11/261129061042.htm",
-     "fuente": "ScienceDaily",
-     "fecha": "2026-12-02T04:37+00:00"
+     "titulo": "La fusión de piroxenita en el manto litosférico alimenta el volcanismo intraplaca de Arabia",
+     "resumen": "Un estudio atribuye el volcanismo intraplaca de la península arábiga a la fusión de piroxenita en el manto litosférico. El extracto disponible no incluye cifras adicionales.",
+     "enlace": "https://www.nature.com/articles/s41467-026-80041-6",
+     "fuente": "Nature",
+     "fecha": "2026-12-01T00:00+00:00"
     }
    ]
   },
@@ -165,42 +193,42 @@
     "Phys.org",
     "ScienceDaily"
    ],
-   "actualizada": "2026-12-02",
+   "actualizada": "2026-12-03",
    "noticias": [
     {
-     "titulo": "Estudio propone helio y litio como sistemas pequeños para investigar el plasma quark-gluón",
-     "resumen": "Investigadores de la Universidad de Ciudad del Cabo sugieren que futuros experimentos podrían buscar quenching de jets en sistemas tan pequeños como helio y litio.",
-     "enlace": "https://phys.org/news/2026-12-helium-smallest-collision-probing-quark.html",
+     "titulo": "Nuevas evidencias podrían resolver un misterio de 50 años sobre el nitrógeno sólido",
+     "resumen": "Investigadores hallaron evidencia que respalda una predicción teórica de larga data sobre la estructura cristalina del nitrógeno sólido. El resultado aporta luz sobre el comportamiento de la materia en condiciones extremas.",
+     "enlace": "https://www.sciencedaily.com/releases/2026/11/261129014730.htm",
+     "fuente": "ScienceDaily",
+     "fecha": "2026-12-03T10:12+00:00"
+    },
+    {
+     "titulo": "Experimentos de fusión alcanzan dos hitos de estabilidad y presión del plasma",
+     "resumen": "Las campañas recientes de Zap Energy lograron sus mejores resultados de estabilidad y compresión del plasma. Dos hitos del Departamento de Energía de EE. UU. fueron aceptados a partir de las plataformas FuZE.",
+     "enlace": "https://phys.org/news/2026-12-fusion-milestones-plasma-stability-pressure.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-01T22:10+00:00"
+     "fecha": "2026-12-02T19:20+00:00"
     },
     {
-     "titulo": "La materia oscura podría tener su propia tabla periódica según el modelo Mirror Twin Higgs",
-     "resumen": "El modelo Mirror Twin Higgs, propuesto originalmente para explicar la baja masa del bosón de Higgs, sugiere una posible naturaleza de la materia oscura, que se estima en cerca de 85% de la materia del universo.",
-     "enlace": "https://phys.org/news/2026-11-dark-periodic-table.html",
+     "titulo": "Científicos describen un material que desafía una regla básica de la energía solar",
+     "resumen": "Un semiconductor poco común absorbe fuertemente la luz solar y reduce en aproximadamente 75% la pérdida de carga eléctrica frente a materiales convencionales con absorción similar.",
+     "enlace": "https://www.sciencedaily.com/releases/2026/12/261202080901.htm",
+     "fuente": "ScienceDaily",
+     "fecha": "2026-12-03T03:23+00:00"
+    },
+    {
+     "titulo": "Berkeley Lab construye un imán superconductor de alta temperatura de récord",
+     "resumen": "El equipo construyó un dipolo superconductor de alta temperatura de clase 6 teslas, el más potente de su tipo. Ofrece un nuevo modelo para imanes avanzados en física de altas energías y fusión.",
+     "enlace": "https://phys.org/news/2026-12-magnet.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-01T12:40+00:00"
+     "fecha": "2026-12-02T22:10+00:00"
     },
     {
-     "titulo": "Un estudio sugiere que la gravedad podría invertirse en el ámbito cuántico",
-     "resumen": "Un artículo publicado el 1 de diciembre en Physical Review A plantea que la superposición cuántica podría permitir que la gravedad repela en lugar de atraer.",
-     "enlace": "https://phys.org/news/2026-12-gravity-flipped-quantum-realm.html",
+     "titulo": "Físicos transfieren el momento angular orbital de la luz a un superconductor",
+     "resumen": "Haces de luz con un patrón de onda retorcido pueden transportar momento angular orbital, propiedad ligada al movimiento rotacional de un sistema. Esto podría influir en la materia y alterar sus características.",
+     "enlace": "https://phys.org/news/2026-12-physicists-angular-momentum-superconductor.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-01T16:40+00:00"
-    },
-    {
-     "titulo": "Nueva técnica de interferometría ptychográfica obtiene imágenes atómicas 3D en un solo escaneo",
-     "resumen": "Un artículo de Nature describe la obtención de imágenes atómicas tridimensionales en un único escaneo mediante interferometría ptychográfica electrónica.",
-     "enlace": "https://www.nature.com/articles/s41563-026-02817-x",
-     "fuente": "Nature",
-     "fecha": "2026-12-01T00:00+00:00"
-    },
-    {
-     "titulo": "Superconductividad heterogénea surge de un estado de franjas de carga en redes kagome",
-     "resumen": "Un artículo de Nature describe superconductividad heterogénea que emerge de un estado de franjas de carga en redes kagome.",
-     "enlace": "https://www.nature.com/articles/s41467-026-79530-5",
-     "fuente": "Nature",
-     "fecha": "2026-11-30T00:00+00:00"
+     "fecha": "2026-12-03T11:40+00:00"
     }
    ]
   },
@@ -212,42 +240,42 @@
     "Phys.org",
     "ScienceDaily"
    ],
-   "actualizada": "2026-12-02",
+   "actualizada": "2026-12-03",
    "noticias": [
     {
-     "titulo": "El telescopio Gaia publica un mapa de la Vía Láctea con miles de millones de estrellas",
-     "resumen": "La nueva publicación de Gaia revela miles de millones de estrellas, miles de posibles nuevos mundos y decenas de agujeros negros sin luz visible.",
-     "enlace": "https://phys.org/news/2026-12-billions-stars-revealed-latest-milky.html",
+     "titulo": "Cientos de agujeros negros revelan secretos del universo mediante ondas gravitacionales",
+     "resumen": "Las ondas gravitacionales se generan cuando objetos muy densos, como los agujeros negros, orbitan y colisionan entre sí. Su detección permite estudiar esos fenómenos extremos.",
+     "enlace": "https://phys.org/news/2026-12-hundreds-black-holes-revealing-secrets.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-02T10:19+00:00"
+     "fecha": "2026-12-03T01:20+00:00"
     },
     {
-     "titulo": "Una estrella explotó hace unos 850 años y logró sobrevivir como remanente de supernova",
-     "resumen": "Astrónomos obtuvieron la vista más detallada hasta ahora de un remanente de supernova originado en una explosión observada en 1181. Sus estelas son cadenas de nudos de gas enormes.",
-     "enlace": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm",
+     "titulo": "El catálogo Gaia incorpora nuevas estrellas, exoplanetas y agujeros negros",
+     "resumen": "El telescopio espacial Gaia, lanzado en 2013 por la ESA, ha observado más de 2.000 millones de fuentes de luz para construir un mapa tridimensional de la Vía Láctea.",
+     "enlace": "https://phys.org/news/2026-12-gaia-stars-exoplanets-black-holes.html",
+     "fuente": "Phys.org",
+     "fecha": "2026-12-02T16:20+00:00"
+    },
+    {
+     "titulo": "Astrónomos hallan un sistema triple de estrellas que no debería existir a 28 años luz de la Tierra",
+     "resumen": "El sistema contiene dos estrellas muertas y una enana roja que sobrevivió a la transformación de su compañera estelar más cercana.",
+     "enlace": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm",
      "fuente": "ScienceDaily",
-     "fecha": "2026-12-01T13:26+00:00"
+     "fecha": "2026-12-03T09:34+00:00"
     },
     {
-     "titulo": "Un video muestra la onda de choque de la supernova de Tycho con datos del telescopio Chandra",
-     "resumen": "Cuatro siglos y medio después de la llegada de su luz, la onda expansiva se desplaza a unos 8 millones de kilómetros por hora, según el nuevo video.",
-     "enlace": "https://phys.org/news/2026-12-video-tracks-tycho-supernova-chandra.html",
+     "titulo": "La materia oscura podría esconderse en la reionización cósmica temprana",
+     "resumen": "Un estudio liderado por el Observatorio Astronómico de Shanghái vincula las propiedades de la materia oscura con la formación de galaxias tempranas y la reionización cósmica.",
+     "enlace": "https://phys.org/news/2026-12-dark-cosmic-reionization.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-01T19:20+00:00"
+     "fecha": "2026-12-02T22:20+00:00"
     },
     {
-     "titulo": "Astrónomos detectan un pequeño punto rojo que expulsa un viento rápido",
-     "resumen": "Los pequeños puntos rojos son objetos del universo temprano descubiertos por el telescopio James Webb. Ahora se identificó una galaxia de ese tipo con un viento veloz.",
-     "enlace": "https://phys.org/news/2026-11-astronomers-red-dot-blasting-fast.html",
+     "titulo": "Chandra revela detalles ocultos por polvo en un sistema binario de rayos X de alta masa",
+     "resumen": "Observaciones del telescopio Chandra muestran con detalle un sistema binario de rayos X de alta masa, oculto tras una nube de polvo cósmico.",
+     "enlace": "https://phys.org/news/2026-12-chandra-uncovers-shrouded-high-mass.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-01T14:00+00:00"
-    },
-    {
-     "titulo": "El telescopio Einstein podría detectar vibraciones de marea en estrellas de neutrones",
-     "resumen": "Las estrellas de neutrones contienen materia comprimida en condiciones imposibles de reproducir en laboratorio. Estudiarlas podría revelar cómo se comporta la materia bajo presión extrema.",
-     "enlace": "https://phys.org/news/2026-11-einstein-telescope-tidal-vibrations-neutron.html",
-     "fuente": "Phys.org",
-     "fecha": "2026-11-30T11:40+00:00"
+     "fecha": "2026-12-02T00:40+00:00"
     }
    ]
   },
@@ -258,42 +286,42 @@
     "Phys.org",
     "ScienceDaily"
    ],
-   "actualizada": "2026-12-02",
+   "actualizada": "2026-12-03",
    "noticias": [
     {
-     "titulo": "Una revisión describe la degradación sonoquímica del tetracloruro de carbono en agua",
-     "resumen": "Investigadores de la Universidad Metropolitana de Osaka revisaron las reacciones fundamentales de la sonólisis del tetracloruro de carbono en agua. La técnica usa ondas sonoras para tratar contaminantes orgánicos peligrosos.",
-     "enlace": "https://phys.org/news/2026-12-sonolysis-ccl-applications-treatment.html",
+     "titulo": "El cobre y el oxígeno dañan una proteína que impide la agregación de amiloide asociada al Alzheimer",
+     "resumen": "Un equipo liderado por KAIST descubrió que las reacciones entre cobre y oxígeno (O₂) provocan modificaciones químicas en una proteína que normalmente evita que el amiloide se agrupe.",
+     "enlace": "https://phys.org/news/2026-12-copper-oxygen-protein-amyloid-linked.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-02T04:00+00:00"
+     "fecha": "2026-12-03T03:00+00:00"
     },
     {
-     "titulo": "Invertir la quiralidad de un péptido mejora el ensamblaje de nanofibras para tratar tumores cerebrales",
-     "resumen": "Investigadores mostraron que cambiar la quiralidad molecular de un péptido modifica el momento y el lugar en que forma nanofibras dentro de las células. El hallazgo apunta a la obtención de imágenes y al tratamiento de tumores.",
-     "enlace": "https://phys.org/news/2026-11-chirality-boosts-peptide-nanofiber-brain.html",
+     "titulo": "Un método químico más barato y limpio permite reciclar nailon que es difícil de procesar",
+     "resumen": "Químicos de la Universidad Northwestern dieron un paso importante para llevar el reciclaje de nailon desde el laboratorio a grandes volúmenes de ropa, redes de pesca y alfombras desechadas.",
+     "enlace": "https://phys.org/news/2026-12-cheaper-cleaner-path-recycling-stubborn.html",
      "fuente": "Phys.org",
-     "fecha": "2026-11-30T19:50+00:00"
+     "fecha": "2026-12-02T15:00+00:00"
     },
     {
-     "titulo": "Una técnica de luz cuántica muestra cómo el entorno altera el comportamiento de una molécula",
-     "resumen": "Las interacciones de una molécula con su entorno pueden cambiar su comportamiento en escalas de femtosegundos. Una nueva técnica basada en luz cuántica permite observar ese efecto.",
-     "enlace": "https://phys.org/news/2026-12-quantum-technique-reveals-molecule-affect.html",
+     "titulo": "Las reacciones que rompen enlaces muestran una preferencia sorprendente por los bucles",
+     "resumen": "Químicos del MIT descubrieron que las esterasas, enzimas que degradan plásticos, son selectivas en qué enlaces éster rompen primero, con preferencia por estructuras en bucle.",
+     "enlace": "https://phys.org/news/2026-12-chemists-bond-reactions-loops.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-01T22:00+00:00"
+     "fecha": "2026-12-02T23:20+00:00"
     },
     {
-     "titulo": "Perlas a base de algas liberan micronutrientes cuando las plantas los necesitan",
-     "resumen": "La disponibilidad de zinc o hierro en el suelo depende de su acidez, y puede dejarlos fuera del alcance de las raíces. Investigadores desarrollaron perlas de algas que liberan esos micronutrientes según la necesidad de la planta.",
-     "enlace": "https://phys.org/news/2026-11-seaweed-based-beads-micronutrients.html",
+     "titulo": "Perder átomos puede ayudar a que los catalizadores duren más, según investigadores",
+     "resumen": "Un equipo internacional encontró que, en una estructura molecular diseñada, la pérdida inicial de átomos de cobalto ayuda al catalizador restante a resistir una degradación posterior.",
+     "enlace": "https://phys.org/news/2026-12-atoms-catalysts-longer-scientists.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-01T03:00+00:00"
+     "fecha": "2026-12-02T20:20+00:00"
     },
     {
-     "titulo": "Un semiconductor fluorado reduce la inestabilidad frente al aire en la electrónica orgánica",
-     "resumen": "Los semiconductores orgánicos, formados por moléculas de carbono, son ligeros, flexibles y potencialmente más baratos de fabricar. La fluoración aborda su inestabilidad frente al aire.",
-     "enlace": "https://phys.org/news/2026-12-fluorinated-semiconductor-tackles-air-instability.html",
+     "titulo": "Una diferencia de 6 grados en la forma molecular cambia el tamaño de los anillos moleculares",
+     "resumen": "Un nuevo estudio muestra que un cambio casi imperceptible en la forma molecular determina si las moléculas se ensamblan en anillos pequeños o grandes, abriendo opciones para diseñar estructuras precisas.",
+     "enlace": "https://phys.org/news/2026-12-degree-difference-size-molecular.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-02T09:40+00:00"
+     "fecha": "2026-12-02T17:20+00:00"
     }
    ]
   },
@@ -305,35 +333,21 @@
     "Phys.org",
     "ScienceDaily"
    ],
-   "actualizada": "2026-12-02",
+   "actualizada": "2026-12-03",
    "noticias": [
     {
-     "titulo": "Película solar imprimible podría instalarse en muros y techos livianos",
-     "resumen": "Power Roll presenta una película solar flexible fabricada en un proceso roll-to-roll, similar a la impresión, que logra un récord de eficiencia para su método en colaboración con el NPL, la Universidad de Sheffield, Diamond Light Source y la Universidad de Durham.",
-     "enlace": "https://techxplore.com/news/2026-12-printable-solar-technology-deployment-walls.html",
+     "titulo": "Capas ultrafinas ayudan a una celda solar de perovskita a convertir más luz azul en carga eléctrica",
+     "resumen": "Los paneles solares comerciales convierten solo cerca de un cuarto de la energía solar en electricidad. Un equipo con investigadores de Princeton desarrolla pasos clave que podrían mejorar la captura de luz azul.",
+     "enlace": "https://techxplore.com/news/2026-12-ultrathin-layers-perovskite-solar-cell.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-01T16:00+00:00"
+     "fecha": "2026-12-02T15:40+00:00"
     },
     {
-     "titulo": "Equipo del tamaño de una maleta podría generar hidrógeno en terreno",
-     "resumen": "El hidrógeno, con alto contenido energético y bajo peso, podría alimentar drones y operaciones industriales remotas, pero el equipo necesario para producirlo suele ser muy pesado.",
-     "enlace": "https://techxplore.com/news/2026-12-suitcase-sized-solution-generate-hydrogen.html",
+     "titulo": "El Laboratorio Nacional de las Rocosas evalúa el etanol como combustible para el transporte marítimo",
+     "resumen": "El estudio analiza el potencial del etanol para la creciente industria naviera mundial, con mayor flexibilidad de combustible y nuevas oportunidades para productores de etanol de maíz en Estados Unidos.",
+     "enlace": "https://techxplore.com/news/2026-12-exploring-ethanol-potential-marine-fuel.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-01T14:01+00:00"
-    },
-    {
-     "titulo": "Monitorean la carga de baterías de flujo de vanadio mediante el color del electrolito",
-     "resumen": "Investigadores de Skoltech y de la Universidad Estatal de Moscú Lomonósov proponen seguir el nivel de carga y el estado de salud de una batería de flujo de vanadio observando el cambio de color de su solución.",
-     "enlace": "https://techxplore.com/news/2026-12-scientists-vanadium-battery-based-electrolyte.html",
-     "fuente": "Phys.org",
-     "fecha": "2026-12-01T16:40+00:00"
-    },
-    {
-     "titulo": "La victoria de la derecha en España podría redefinir la política climática y energética",
-     "resumen": "Tras elecciones anticipadas, el gobierno de centroizquierda de Pedro Sánchez sería reemplazado, y Carbon Brief analiza las consecuencias para el clima y la energía.",
-     "enlace": "https://www.carbonbrief.org/qa-what-does-right-wing-victory-in-spain-mean-for-climate-and-energy",
-     "fuente": "Carbon Brief",
-     "fecha": "2026-11-30T16:53+00:00"
+     "fecha": "2026-12-03T00:40+00:00"
     }
    ]
   },
@@ -345,28 +359,35 @@
     "Robotitus",
     "ScienceDaily"
    ],
-   "actualizada": "2026-12-02",
+   "actualizada": "2026-12-03",
    "noticias": [
     {
-     "titulo": "Dispositivo electrónico miniaturizado imita el aprendizaje del cerebro y podría transformar la IA",
-     "resumen": "Investigadores desarrollaron componentes electrónicos inspirados en el cerebro que procesan información, almacenan memorias y se adaptan según su actividad previa. Usan materiales de óxido especiales para imitar neuronas y sinapsis.",
-     "enlace": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
+     "titulo": "Conmutadores ópticos programables podrían facilitar la adopción de fibras multinúcleo en redes",
+     "resumen": "Las fibras multinúcleo aumentan la capacidad de las redes ópticas, pero conectar fibras con distintas disposiciones de núcleos suele requerir hardware especializado. Un estudio propone conmutadores programables para reducir esa barrera.",
+     "enlace": "https://techxplore.com/news/2026-12-programmable-optical-network-easier-multicore.html",
+     "fuente": "Phys.org",
+     "fecha": "2026-12-01T18:00+00:00"
+    },
+    {
+     "titulo": "Simulaciones en supercomputadores se usan para abordar problemas sociales en la Universidad de Kobe",
+     "resumen": "En la Universidad de Kobe, las simulaciones en supercomputadores describen fenómenos de fluidos y ayudan a resolver problemas sociales. El trabajo está dirigido por TSUBOKURA Makoto, profesor de la Graduate School of System Informatics.",
+     "enlace": "https://techxplore.com/news/2026-12-qa-tackling-social-issues-supercomputer.html",
+     "fuente": "Phys.org",
+     "fecha": "2026-12-01T12:20+00:00"
+    },
+    {
+     "titulo": "Científicos de Yale desarrollan una interfaz cerebro-computadora para jugar videojuegos con la mente",
+     "resumen": "Investigadores de Yale crearon una tecnología que permite controlar videojuegos con la mente tras menos de una hora de entrenamiento. Aprovecha los patrones naturales de actividad cerebral para acelerar el aprendizaje.",
+     "enlace": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
      "fuente": "ScienceDaily",
-     "fecha": "2026-12-01T12:25+00:00"
+     "fecha": "2026-12-02T11:57+00:00"
     },
     {
-     "titulo": "Un marco de autogestión mantiene la respuesta de los servicios en la nube durante picos de demanda",
-     "resumen": "Investigadores presentan un sistema que se gestiona solo para que los servicios en la nube sigan respondiendo cuando llega mucha gente a la vez. El problema ocurre cuando el servicio se queda sin capacidad.",
-     "enlace": "https://techxplore.com/news/2026-12-framework-cloud-responsive-demand-surges.html",
+     "titulo": "Una herramienta de edición de video señala cambios de fracciones de segundo para probar más cortes",
+     "resumen": "El montaje de una película implica cientos o miles de decisiones, y muchas son ajustes de detalle. La herramienta señala cambios de fracciones de segundo para que los editores prueben más cortes.",
+     "enlace": "https://techxplore.com/news/2026-12-tool-flags-editors.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-01T14:20+00:00"
-    },
-    {
-     "titulo": "Europa construye herramientas digitales compartidas que Australia podría usar para depender menos de Estados Unidos",
-     "resumen": "El 13 de noviembre, los servicios de correo y colaboración de Microsoft dejaron de funcionar a nivel mundial. Europa desarrolla herramientas digitales compartidas que Australia podría emplear para reducir su dependencia de tecnología estadounidense.",
-     "enlace": "https://techxplore.com/news/2026-11-europe-digital-tools-australia-reliance.html",
-     "fuente": "Phys.org",
-     "fecha": "2026-11-30T12:40+00:00"
+     "fecha": "2026-12-02T20:40+00:00"
     }
    ]
   }
