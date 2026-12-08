@@ -1,6 +1,6 @@
 {
- "dia": "2026-12-04",
- "generado": "2026-12-04T11:14-03:00",
+ "dia": "2026-12-08",
+ "generado": "2026-12-08T20:33-03:00",
  "areas": [
   {
    "clave": "climatologia",
@@ -11,42 +11,42 @@
     "Phys.org",
     "ScienceDaily"
    ],
-   "actualizada": "2026-12-04",
+   "actualizada": "2026-12-08",
    "noticias": [
     {
-     "titulo": "La agencia meteorológica y climática de la ONU afirma que El Niño actual es el más intenso jamás registrado",
-     "resumen": "El patrón de calentamiento de El Niño es el más fuerte registrado hasta ahora, y se prevé que se extienda hasta bien entrado 2027.",
-     "enlace": "https://phys.org/news/2026-12-el-nio-strongest.html",
+     "titulo": "Hay altas probabilidades de un El Niño histórico que superaría la intensidad de todos los eventos desde 1950",
+     "resumen": "El Centro de Predicción Climática del Servicio Meteorológico Nacional de EE. UU. informó en octubre altas probabilidades de un super El Niño hasta marzo de 2027. Los modelos sugieren que superaría a todos los eventos desde 1950.",
+     "enlace": "https://phys.org/news/2026-12-qa-corals-survive-oceans.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-04T10:20+00:00"
+     "fecha": "2026-12-08T13:50+00:00"
     },
     {
-     "titulo": "Un El Niño récord intensifica los eventos extremos mientras el calentamiento global avanza",
-     "resumen": "Un El Niño sin precedentes está modificando los patrones meteorológicos en todo el planeta, y su pico aún no ha llegado.",
-     "enlace": "https://phys.org/news/2026-12-el-nio-fuels-extremes-global.html",
-     "fuente": "Phys.org",
-     "fecha": "2026-12-04T10:40+00:00"
+     "titulo": "Al menos un tercio del suelo seguro en atolones tropicales podría volverse inseguro para 2100",
+     "resumen": "Más de un tercio de las tierras consideradas seguras en atolones tropicales podría volverse inseguro para 2100 debido al alza del nivel del mar, según un estudio reseñado por Carbon Brief.",
+     "enlace": "https://www.carbonbrief.org/sea-level-rise-at-least-one-third-of-land-on-tropical-atolls-to-become-unsafe-by-2100",
+     "fuente": "Carbon Brief",
+     "fecha": "2026-12-07T20:00+00:00"
     },
     {
-     "titulo": "Reconstrucción de seis siglos de nieve muestra que la temporada de nieve en Europa se está acortando",
-     "resumen": "Un estudio que reconstruye seis siglos de datos de nieve muestra que la temporada de nieve en Europa se está reduciendo.",
-     "enlace": "https://phys.org/news/2026-12-reconstructing-centuries-europe-season.html",
-     "fuente": "Phys.org",
-     "fecha": "2026-12-03T17:40+00:00"
+     "titulo": "Los gases de efecto invernadero superan a los aerosoles en la variabilidad del calor húmedo sobre India",
+     "resumen": "Durante el monzón de verano, los gases de efecto invernadero explican más la variabilidad del calor húmedo en India que los aerosoles, según un estudio publicado en Nature.",
+     "enlace": "https://www.nature.com/articles/s43247-026-04182-8",
+     "fuente": "Nature",
+     "fecha": "2026-12-08T00:00+00:00"
     },
     {
-     "titulo": "Grandes erupciones volcánicas podrían retrasar años o décadas el cumplimiento de metas climáticas",
-     "resumen": "Simulaciones climáticas de investigadores de Tübingen indican que las erupciones volcánicas de gran magnitud podrían retrasar el cumplimiento de metas climáticas globales.",
-     "enlace": "https://phys.org/news/2026-12-volcanic-eruptions-hard-factor-climate.html",
+     "titulo": "Tokio central registra un récord anual de lluvias en 2026, superando el máximo fijado en 1938",
+     "resumen": "La agencia meteorológica de Japón informó que la lluvia acumulada en el centro de Tokio durante 2026 superó el registro previo de 1938.",
+     "enlace": "https://phys.org/news/2026-12-central-tokyo-annual-rainfall.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-03T23:10+00:00"
+     "fecha": "2026-12-08T10:40+00:00"
     },
     {
-     "titulo": "Sedimentos de una cueva indican que la inundación de Henan de 2021 fue inédita en 7.200 años",
-     "resumen": "Un depósito de sedimentos de unos 7 centímetros de espesor en la cueva Gaozhuang, en la provincia china de Henan, sugiere que la inundación del 20 de julio de 2021 no tiene precedentes en 7.200 años.",
-     "enlace": "https://phys.org/news/2026-12-cave-sediments-henan-unprecedented-years.html",
-     "fuente": "Phys.org",
-     "fecha": "2026-12-04T13:30+00:00"
+     "titulo": "La erosividad de la lluvia en el noreste de China muestra cambios de largo plazo entre 1901 y 2024",
+     "resumen": "Un estudio publicado en Nature analiza los cambios a escala secular y la variabilidad espacial de la erosividad de la lluvia en el noreste de China entre 1901 y 2024.",
+     "enlace": "https://www.nature.com/articles/s41598-026-83822-7",
+     "fuente": "Nature",
+     "fecha": "2026-12-07T00:00+00:00"
     }
    ]
   },
@@ -57,14 +57,28 @@
     "Eos",
     "ScienceDaily"
    ],
-   "actualizada": "2026-12-04",
+   "actualizada": "2026-12-08",
    "noticias": [
     {
-     "titulo": "El deshielo de Groenlandia llega al océano y afecta el hielo marino",
-     "resumen": "Una investigación examina cómo el agua de deshielo de la capa de hielo de Groenlandia influye en el hielo marino y en el océano. El tema es oceanográfico y criosférico, no meteorológico.",
-     "enlace": "https://eos.org/research-spotlights/where-does-meltwater-from-greenlands-ice-sheet-end-up",
+     "titulo": "El Informe del Ártico 2026 registra aguas y temperaturas del aire anómalamente cálidas",
+     "resumen": "Partes del océano Ártico presentaron aguas y aire con temperaturas anómalamente altas en 2026. Nunavut, Canadá, tuvo un otoño más cálido de lo habitual.",
+     "enlace": "https://eos.org/articles/the-2026-arctic-report-card-shows-regional-contrasts-and-grim-milestones",
      "fuente": "Eos",
-     "fecha": "2026-12-03T14:10+00:00"
+     "fecha": "2026-12-08T19:00+00:00"
+    },
+    {
+     "titulo": "Granos de arena de dunas podrían revelar la velocidad del viento de hace miles de millones de años",
+     "resumen": "Investigadores de Stanford hallaron que las dunas funcionan como velocímetros naturales del viento, ya que su tamaño de grano indica qué tan rápido soplaba. Podría revelar historia climática en la Tierra y Marte.",
+     "enlace": "https://www.sciencedaily.com/releases/2026/12/261202080918.htm",
+     "fuente": "ScienceDaily",
+     "fecha": "2026-12-08T12:49+00:00"
+    },
+    {
+     "titulo": "Los sistemas ferroviarios de Estados Unidos deberán adaptarse al aumento de las olas de calor",
+     "resumen": "Las olas de calor son cada vez más frecuentes y la infraestructura ferroviaria de Estados Unidos podría sufrir más interrupciones.",
+     "enlace": "https://eos.org/articles/u-s-rail-system-will-need-to-adapt-as-heat-waves-increase",
+     "fuente": "Eos",
+     "fecha": "2026-12-08T14:06+00:00"
     }
    ]
   },
@@ -75,35 +89,42 @@
     "Nature",
     "ScienceDaily"
    ],
-   "actualizada": "2026-12-04",
+   "actualizada": "2026-12-08",
    "noticias": [
     {
-     "titulo": "El fitoplancton del océano Ártico central despliega estrategias para sobrevivir el invierno",
-     "resumen": "Un estudio de Nature examina cómo el fitoplancton del océano Ártico central logra sobrevivir al invierno, cuando la luz solar es escasa.",
-     "enlace": "https://www.nature.com/articles/s41559-026-03234-8",
+     "titulo": "Las olas de calor marinas contribuyen a episodios de calor en el norte de Europa mediante bloqueos atmosféricos",
+     "resumen": "Las olas de calor marinas alimentan episodios de calor en el norte de Europa a través del bloqueo atmosférico.",
+     "enlace": "https://www.nature.com/articles/s41467-026-80276-3",
      "fuente": "Nature",
-     "fecha": "2026-12-04T00:00+00:00"
+     "fecha": "2026-12-07T00:00+00:00"
     },
     {
-     "titulo": "Los aportes terrestres moldean la estructura de las comunidades planctónicas en costas árticas con permafrost",
-     "resumen": "Un estudio de Nature muestra que los aportes desde el continente influyen en la composición de las comunidades planctónicas a lo largo de costas árticas con permafrost.",
-     "enlace": "https://www.nature.com/articles/s41598-026-82705-1",
+     "titulo": "La estructura térmica del océano antes de la tormenta modula el calor subsuperficial en ciclones tropicales",
+     "resumen": "La estructura térmica oceánica previa a la tormenta influye en la redistribución de calor subsuperficial asociada a la lluvia durante ciclones tropicales.",
+     "enlace": "https://www.nature.com/articles/s41612-026-01609-z",
      "fuente": "Nature",
-     "fecha": "2026-12-02T00:00+00:00"
+     "fecha": "2026-12-08T00:00+00:00"
     },
     {
-     "titulo": "Un hábitat bajo el hielo permite que el zooplancton ártico sobreviva la noche polar",
-     "resumen": "Un estudio de Nature señala que el zooplancton del Ártico sobrevive la noche polar gracias al hábitat que le ofrece el hielo.",
-     "enlace": "https://www.nature.com/articles/s41559-026-03220-0",
+     "titulo": "La producción de carbono orgánico disuelto mejora la captura de carbono en un giro subtropical",
+     "resumen": "El carbono orgánico disuelto producido en un giro subtropical aumenta el secuestro de carbono en el océano.",
+     "enlace": "https://www.nature.com/articles/s41467-026-79514-5",
      "fuente": "Nature",
-     "fecha": "2026-12-04T00:00+00:00"
+     "fecha": "2026-12-08T00:00+00:00"
     },
     {
-     "titulo": "La protección de los arrecifes de coral frente a tsunamis se debilita con el cambio climático",
-     "resumen": "Un estudio sobre el atolón Norte de Malé, en Maldivas, indica que la capacidad de los arrecifes de coral para amortiguar tsunamis disminuye bajo el cambio climático.",
-     "enlace": "https://www.nature.com/articles/s41598-026-82687-0",
+     "titulo": "El calentamiento del Atlántico Norte junto con El Niño marcó los récords de temperatura global de 2023 y 2024",
+     "resumen": "Un calentamiento excepcional del Atlántico Norte, sumado a El Niño, estableció las temperaturas globales récord de 2023 y 2024.",
+     "enlace": "https://www.nature.com/articles/s41612-026-01598-z",
      "fuente": "Nature",
-     "fecha": "2026-12-02T00:00+00:00"
+     "fecha": "2026-12-07T00:00+00:00"
+    },
+    {
+     "titulo": "El sargazo oceánico fija carbono de forma eficiente incluso en condiciones de bajos nutrientes",
+     "resumen": "La fijación de carbono por sargazo en mar abierto es eficiente aun con bajos niveles de nutrientes.",
+     "enlace": "https://www.nature.com/articles/s44458-026-00195-8",
+     "fuente": "Nature",
+     "fecha": "2026-12-08T00:00+00:00"
     }
    ]
   },
@@ -115,35 +136,35 @@
     "Phys.org",
     "ScienceDaily"
    ],
-   "actualizada": "2026-12-04",
+   "actualizada": "2026-12-08",
    "noticias": [
     {
-     "titulo": "Circones de las colinas Jack Hills aportan información sobre la Tierra hadeana",
-     "resumen": "El cuarzito Jack Hills contiene los minerales datados más antiguos de la Tierra. Un estudio usa estos circones para caracterizar la Tierra hadeana.",
-     "enlace": "https://eos.org/articles/hadean-earth-illuminated-by-lunar-zircons",
+     "titulo": "Mega-terremotos de la zona de subducción de Cascadia alteran el lecho marino del Pacífico noroeste",
+     "resumen": "Un equipo del USGS y MBARI combinó imágenes sísmicas de alta resolución tomadas desde barco con mapas detallados del fondo marino de la zona de subducción de Cascadia, que se extiende desde California del Norte hasta Columbia Británica.",
+     "enlace": "https://phys.org/news/2026-12-mega-earthquakes-seafloor-pacific-northwest.html",
+     "fuente": "Phys.org",
+     "fecha": "2026-12-06T18:00+00:00"
+    },
+    {
+     "titulo": "Científicos hallan rastros ocultos de una antigua cadena montañosa mayor que cualquier relieve actual",
+     "resumen": "Investigadores detectaron trazas de una antigua cordillera más grande que cualquier cadena montañosa actual de la Tierra, según un estudio informado por Phys.org.",
+     "enlace": "https://phys.org/news/2026-12-scientists-hidden-ancient-mountain-range.html",
+     "fuente": "Phys.org",
+     "fecha": "2026-12-07T19:20+00:00"
+    },
+    {
+     "titulo": "Imágenes satelitales de alta resolución registran el deslizamiento de Langtang Lirung de agosto de 2026",
+     "resumen": "Imágenes satelitales tomadas antes y después del colapso muestran la zona de origen del deslizamiento, ocurrido el 26 de agosto de 2026. Las fechas de las imágenes son el 17 de junio y el 27 de agosto de 2026.",
+     "enlace": "https://eos.org/thelandslideblog/langtang-lirung-landslide-imagery",
      "fuente": "Eos",
-     "fecha": "2026-12-04T13:58+00:00"
+     "fecha": "2026-12-08T07:49+00:00"
     },
     {
-     "titulo": "Ruido ambiental revela la composición del supervolcán Toba",
-     "resumen": "Hace unos 74.000 años, la erupción de Toba, en Sumatra, expulsó unos 5.300 kilómetros cúbicos de magma, la mayor del Cuaternario. El estudio usa ruido ambiental para inferir su composición.",
-     "enlace": "https://phys.org/news/2026-12-ambient-noise-reveals-toba-supervolcano.html",
+     "titulo": "Erupciones volcánicas en la China actual habrían retrasado la recuperación de la vida tras extinción masiva",
+     "resumen": "Erupciones volcánicas explosivas pudieron alterar el clima y frenar la recuperación de la vida tras una extinción masiva ocurrida hace millones de años, según científicos.",
+     "enlace": "https://phys.org/news/2026-12-eruptions-china-life-millions-years.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-03T19:00+00:00"
-    },
-    {
-     "titulo": "Científicos prueban cable de fibra óptica para monitorear un volcán submarino frente a Grecia",
-     "resumen": "La expedición HYDROSENSE, a bordo del buque Gaia Blu, evalúa si la detección acústica distribuida sirve para vigilar este volcán submarino.",
-     "enlace": "https://phys.org/news/2026-12-scientists-fiber-optic-cable-underwater.html",
-     "fuente": "Phys.org",
-     "fecha": "2026-12-03T22:20+00:00"
-    },
-    {
-     "titulo": "Un aviso de una hora podría evitar casi todas las muertes por inundaciones de lagos glaciares",
-     "resumen": "En el Himalaya nepalí, lagos formados tras el retroceso de los glaciares podrían causar inundaciones que matarían a cientos de personas. Una alerta de una hora evitaría casi todas las muertes.",
-     "enlace": "https://phys.org/news/2026-12-himalayan-lakes-hundreds-hour-avert.html",
-     "fuente": "Phys.org",
-     "fecha": "2026-12-03T23:30+00:00"
+     "fecha": "2026-12-07T23:40+00:00"
     }
    ]
   },
@@ -174,14 +195,21 @@
     "Nature",
     "ScienceDaily"
    ],
-   "actualizada": "2026-12-03",
+   "actualizada": "2026-12-08",
    "noticias": [
     {
-     "titulo": "La fusión de piroxenita en el manto litosférico alimenta el volcanismo intraplaca de Arabia",
-     "resumen": "Un estudio atribuye el volcanismo intraplaca de la península arábiga a la fusión de piroxenita en el manto litosférico. El extracto disponible no incluye cifras adicionales.",
-     "enlace": "https://www.nature.com/articles/s41467-026-80041-6",
+     "titulo": "Hallan una reserva oculta de magma bajo un supervolcán",
+     "resumen": "Un artículo de Nature informa el hallazgo de una acumulación de magma oculta en un supervolcán. El extracto disponible no entrega más datos.",
+     "enlace": "https://www.nature.com/articles/d41586-026-03983-3",
      "fuente": "Nature",
-     "fecha": "2026-12-01T00:00+00:00"
+     "fecha": "2026-12-08T00:00+00:00"
+    },
+    {
+     "titulo": "Sensado con fibra óptica registra fases tempranas de deformación en el volcán Etna",
+     "resumen": "Un estudio de Nature usa sensado distribuido de deformación con fibra óptica para detectar fases de deformación ultrapequeñas durante la agitación del volcán Etna.",
+     "enlace": "https://www.nature.com/articles/s43247-026-04251-y",
+     "fuente": "Nature",
+     "fecha": "2026-12-08T00:00+00:00"
     }
    ]
   },
@@ -193,42 +221,42 @@
     "Phys.org",
     "ScienceDaily"
    ],
-   "actualizada": "2026-12-04",
+   "actualizada": "2026-12-08",
    "noticias": [
     {
-     "titulo": "Un púlsar de milisegundos forma parte de un sistema binario de estrellas de neutrones de órbita muy excéntrica",
-     "resumen": "Se describe un púlsar de milisegundos en un sistema doble de estrellas de neutrones con una órbita extremadamente excéntrica. El hallazgo fue publicado en Nature.",
-     "enlace": "https://www.nature.com/articles/s41567-026-03535-6",
-     "fuente": "Nature",
-     "fecha": "2026-12-04T00:00+00:00"
-    },
-    {
-     "titulo": "Se observa entrelazamiento cuántico a temperatura ambiente en un material de van der Waals",
-     "resumen": "Un estudio reporta entrelazamiento cuántico a temperatura ambiente en un material de van der Waals. El trabajo fue publicado en Nature.",
-     "enlace": "https://www.nature.com/articles/s41563-026-02805-1",
-     "fuente": "Nature",
-     "fecha": "2026-12-04T00:00+00:00"
-    },
-    {
-     "titulo": "Físicos crean cristales supersólidos a partir de excitones que interactúan fuertemente",
-     "resumen": "Los supersólidos combinan propiedades de sólido y de líquido a nivel cuántico. Los investigadores los obtuvieron con excitones que interactúan fuertemente.",
-     "enlace": "https://phys.org/news/2026-12-physicists-supersolid-crystals-strongly-interacting.html",
+     "titulo": "El Nobel de Física 2026 reconoce el trabajo de Francis Halzen con un kilómetro cúbico de hielo antártico",
+     "resumen": "Francis Halzen, de la Universidad de Wisconsin-Madison, recibió el Nobel de Física 2026 por su trabajo que usa 1 km³ de hielo antártico para explorar el universo.",
+     "enlace": "https://phys.org/news/2026-12-decoding-nobel-prize-physics-exploring.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-04T12:20+00:00"
+     "fecha": "2026-12-08T19:20+00:00"
     },
     {
-     "titulo": "Las fluctuaciones térmicas aleatorias pueden reforzar la superconductividad, según un estudio teórico",
-     "resumen": "Investigadores de la Universidad de Heidelberg y del ETH Zúrich muestran que el desorden térmico no destruye un estado cuántico ordenado y puede potenciarlo.",
-     "enlace": "https://phys.org/news/2026-12-random-thermal-fluctuations-superconductivity-theoretical.html",
+     "titulo": "ATLAS logra la medición más precisa hasta ahora de la desintegración rara del bosón de Higgs en dos muones",
+     "resumen": "La colaboración ATLAS usó todos los datos desde 2015, incluidos los de 2026, para medir con mayor precisión que antes cómo el bosón de Higgs interactúa con los muones.",
+     "enlace": "https://phys.org/news/2026-12-atlas-case-mass.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-04T08:13+00:00"
+     "fecha": "2026-12-08T18:20+00:00"
     },
     {
-     "titulo": "Científicos demuestran las ondas de choque de rarefacción predichas hace más de 80 años",
-     "resumen": "Las ondas de choque de compresión, como las que se forman en aviones supersónicos, son conocidas. Ahora se demuestran las de rarefacción, predichas hace más de ochenta años.",
-     "enlace": "https://phys.org/news/2026-12-scientists-elusive-rarefaction-years.html",
-     "fuente": "Phys.org",
-     "fecha": "2026-12-03T17:20+00:00"
+     "titulo": "Una nueva teoría de EPFL busca estabilizar el plasma en la fusión nuclear",
+     "resumen": "Investigadores de EPFL desarrollaron una teoría para mantener estable el plasma sobrecalentado, uno de los mayores desafíos para producir energía eficiente por fusión nuclear.",
+     "enlace": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
+     "fuente": "ScienceDaily",
+     "fecha": "2026-12-05T21:29+00:00"
+    },
+    {
+     "titulo": "La física que mantiene unida la materia podría explicar la energía oscura que acelera el universo",
+     "resumen": "Investigadores de la Universidad de British Columbia y de la Universidad de Sheffield proponen que la energía oscura, responsable de la expansión acelerada del universo, tendría una explicación familiar.",
+     "enlace": "https://www.sciencedaily.com/releases/2026/12/261201005902.htm",
+     "fuente": "ScienceDaily",
+     "fecha": "2026-12-06T07:34+00:00"
+    },
+    {
+     "titulo": "Electrones quedan atrapados dentro de un metal extraño, confirmando una predicción cuántica de casi un siglo",
+     "resumen": "Científicos de la Universidad de Columbia confinaron por primera vez ondas de electrones dentro de un metal, pese a tener muchas rutas de escape, porque sus ondas se cancelan por interferencia.",
+     "enlace": "https://www.sciencedaily.com/releases/2026/12/261201200727.htm",
+     "fuente": "ScienceDaily",
+     "fecha": "2026-12-06T22:57+00:00"
     }
    ]
   },
@@ -240,42 +268,42 @@
     "Phys.org",
     "ScienceDaily"
    ],
-   "actualizada": "2026-12-04",
+   "actualizada": "2026-12-08",
    "noticias": [
     {
-     "titulo": "El Hera de la ESA muestra el cráter dejado por DART en el asteroide Dimorphos",
-     "resumen": "Las fotografías de la sonda Hera muestran un cráter de tamaño similar al hemisferio impactado por DART. El choque de 2022 redujo la órbita de Dimorphos en 33 minutos.",
-     "enlace": "https://phys.org/news/2026-12-dart-minutes-dimorphos-orbit-hera.html",
+     "titulo": "Gaia publica el mapa más detallado de la Vía Láctea hasta la fecha",
+     "resumen": "El mapa incluye dos mil millones de estrellas, agujeros negros ocultos y miles de nuevos exoplanetas. Permite estudiar el movimiento de estrellas en galaxias a millones de años luz.",
+     "enlace": "https://phys.org/news/2026-12-gaia-movements-galaxies-millions-years.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-02T18:20+00:00"
+     "fecha": "2026-12-06T21:20+00:00"
     },
     {
-     "titulo": "La sonda Europa Clipper de la NASA sobrevuela la Tierra rumbo a Júpiter y su luna helada",
-     "resumen": "La sonda tomó impulso con un sobrevuelo terrestre rumbo a Júpiter y su luna Europa, donde un océano subterráneo podría contener ingredientes para la vida.",
-     "enlace": "https://phys.org/news/2026-12-nasa-europa-clipper-earth-jupiter.html",
+     "titulo": "El Telescopio Roman captura 300 millones de estrellas cerca del centro de la Vía Láctea en menos de un día",
+     "resumen": "La nueva imagen es un mosaico de una gran sección de la banda de la Vía Láctea vista de canto. Es una muestra de las futuras películas de la galaxia que realizará el telescopio.",
+     "enlace": "https://phys.org/news/2026-12-roman-space-telescope-captures-million.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-04T09:19+00:00"
+     "fecha": "2026-12-08T17:00+00:00"
     },
     {
-     "titulo": "Astrónomos presentan el mapa 3D de la Vía Láctea más preciso compilado hasta hoy",
-     "resumen": "La Vía Láctea, con más de 100 mil millones de estrellas, es el objeto de un mapa tridimensional que busca explicar su formación tras el Big Bang.",
-     "enlace": "https://phys.org/news/2026-12-astronomers-unveil-precise-3d-milky.html",
+     "titulo": "Astrónomos hallan un grupo de galaxias en el que una galaxia dejó de formar estrellas hace 12.500 millones de años",
+     "resumen": "El grupo existió en el universo temprano y contenía una galaxia en estado quiescente que ya había dejado de formar estrellas. El equipo también mostró que estas galaxias son más comunes en regiones densas.",
+     "enlace": "https://phys.org/news/2026-12-astronomers-galaxy-stars-billion-years.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-02T18:20+00:00"
+     "fecha": "2026-12-08T19:20+00:00"
     },
     {
-     "titulo": "Simulaciones sugieren que Mercurio perdió gran parte de su manto tras un impacto antiguo",
-     "resumen": "Un equipo británico liderado por Tuhin Ghosh, de la Universidad de Cambridge, estima que Mercurio fue antes mucho más masivo y perdió buena parte de su manto.",
-     "enlace": "https://phys.org/news/2026-12-simulations-reveal-fate-mercury-ejected.html",
+     "titulo": "MeerKAT mapea el corazón de la Vía Láctea y descubre nuevos púlsares",
+     "resumen": "El centro galáctico, a unos 27.000 años luz de la Tierra, alberga el agujero negro supermasivo Sagitario A*, cúmulos estelares densos y fuertes campos magnéticos. El polvo denso dificulta la observación óptica.",
+     "enlace": "https://phys.org/news/2026-12-meerkat-milky-heart-pulsars.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-03T18:10+00:00"
+     "fecha": "2026-12-08T15:40+00:00"
     },
     {
-     "titulo": "Una explosión parcial de una enana blanca habría producido la supernova más tenue conocida",
-     "resumen": "Un estudio publicado en Nature atribuye a la explosión parcial de una enana blanca la supernova más débil registrada hasta ahora.",
-     "enlace": "https://www.nature.com/articles/s41550-026-03026-x",
-     "fuente": "Nature",
-     "fecha": "2026-12-03T00:00+00:00"
+     "titulo": "El Sol contiene un 55% más de plata de lo estimado, lo que resuelve un misterio cósmico",
+     "resumen": "Los científicos habían subestimado en 55% la cantidad de plata presente en el Sol. El hallazgo ayuda a explicar cómo se crean y distribuyen los elementos preciosos en la galaxia.",
+     "enlace": "https://www.sciencedaily.com/releases/2026/12/261202080905.htm",
+     "fuente": "ScienceDaily",
+     "fecha": "2026-12-08T12:19+00:00"
     }
    ]
   },
@@ -286,42 +314,42 @@
     "Phys.org",
     "ScienceDaily"
    ],
-   "actualizada": "2026-12-04",
+   "actualizada": "2026-12-08",
    "noticias": [
     {
-     "titulo": "Recubrimientos ultrafinos hacen más rápidos y duraderos los catalizadores de electrólisis del agua",
-     "resumen": "Un recubrimiento superficial de unos 5 nm de espesor mejora el rendimiento y la durabilidad de los catalizadores de electrólisis del agua mediante un tratamiento superficial simple.",
-     "enlace": "https://phys.org/news/2026-12-ultrathin-coatings-enable-faster-longer.html",
-     "fuente": "Phys.org",
-     "fecha": "2026-12-03T20:40+00:00"
+     "titulo": "Un nuevo método con nanopartículas de paladio e hidrógeno destruye los PFAS, los llamados químicos eternos",
+     "resumen": "La tecnología eliminó más del 90% de seis compuestos PFAS probados y desmanteló químicamente gran parte de su estructura de enlaces carbono-flúor.",
+     "enlace": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm",
+     "fuente": "ScienceDaily",
+     "fecha": "2026-12-08T03:20+00:00"
     },
     {
-     "titulo": "Nuevos cálculos refutan una suposición de hace 50 años sobre cómo los sensores miden concentraciones químicas",
-     "resumen": "Farshid Jafarpour detectó que una suposición que enseñaba a sus estudiantes era errónea. Nuevos cálculos muestran que el principio usado para medir concentraciones químicas no se sostiene.",
-     "enlace": "https://phys.org/news/2026-12-overturn-year-assumption-sensors-chemical.html",
+     "titulo": "Dos catalizadores de níquel permiten unir más tipos de bloques de carbono para fabricar químicos útiles",
+     "resumen": "Un estudio publicado el 3 de diciembre en Science presenta un marco que busca superar obstáculos que retrasan el desarrollo de productos en varias industrias.",
+     "enlace": "https://phys.org/news/2026-12-pairing-nickel-catalysts-chemists-kinds.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-04T08:40+00:00"
+     "fecha": "2026-12-08T22:40+00:00"
     },
     {
-     "titulo": "Un nuevo método químico vuelve la madera más densa, resistente, transparente y flexible",
-     "resumen": "Investigadores de la Universidad de Linköping, en Suecia, desarrollaron un método químico que densifica la madera y la vuelve transparente y flexible, con potencial para reemplazar ciertos plásticos.",
-     "enlace": "https://phys.org/news/2026-12-wood-strong-flexible-transparent-chemical.html",
+     "titulo": "Un nuevo catalizador podría hacer las pilas de combustible de hidrógeno más potentes y baratas",
+     "resumen": "El catalizador busca mejorar la conversión de la energía del hidrógeno en electricidad, mientras que los motores a gasolina convierten solo entre 20% y 30% de su energía en potencia útil.",
+     "enlace": "https://phys.org/news/2026-12-catalyst-hydrogen-fuel-cells-powerful.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-02T23:40+00:00"
+     "fecha": "2026-12-08T09:47+00:00"
     },
     {
-     "titulo": "Conchas de piña de mar ayudan a convertir dióxido de carbono en combustible",
-     "resumen": "Las conchas de la piña de mar, un desecho habitual, se aprovechan como material que contribuye a transformar dióxido de carbono en combustible.",
-     "enlace": "https://phys.org/news/2026-12-worth-sea-pineapple-shells-carbon.html",
+     "titulo": "Tres moléculas de agua podrían formar el núcleo de un protón hidratado",
+     "resumen": "El hallazgo aborda el transporte de protones en agua, una reacción química básica que sustenta procesos biológicos y la eficiencia de las pilas de hidrógeno.",
+     "enlace": "https://phys.org/news/2026-12-molecules-core-hydrated-proton.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-03T23:20+00:00"
+     "fecha": "2026-12-08T02:40+00:00"
     },
     {
-     "titulo": "La luz solar transforma el petróleo derramado en el mar, y su estructura molecular explica cómo",
-     "resumen": "El crudo de derrames oceánicos de gran escala cambia al exponerse a la luz solar, de forma similar a como el aceite de cocina se enrancia al sol. La estructura molecular ayuda a explicar el proceso.",
-     "enlace": "https://phys.org/news/2026-12-sunlight-reshapes-oil-molecular.html",
+     "titulo": "Un proceso catalítico convierte syngas directamente en compuestos químicos como alternativa aceite de palma",
+     "resumen": "El método permite obtener ingredientes químicos usados en shampoos, detergentes y fragancias, que hoy dependen del aceite de palma o de materias primas petroquímicas.",
+     "enlace": "https://phys.org/news/2026-12-catalytic-enables-conversion-syngas-chemical.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-03T17:00+00:00"
+     "fecha": "2026-12-07T17:00+00:00"
     }
    ]
   },
@@ -333,21 +361,28 @@
     "Phys.org",
     "ScienceDaily"
    ],
-   "actualizada": "2026-12-04",
+   "actualizada": "2026-12-08",
    "noticias": [
     {
-     "titulo": "Trump firma ley para acelerar proyectos energéticos que podrían impulsar las renovables que rechaza",
-     "resumen": "El presidente Donald Trump firmó una ley que agiliza la aprobación de proyectos energéticos e de infraestructura. Es un acuerdo bipartidista que superó reparos demócratas sobre recortes a leyes ambientales federales.",
-     "enlace": "https://techxplore.com/news/2026-12-trump-law-energy-boost-renewables.html",
+     "titulo": "Nuevo electrolito de relleno extiende la vida útil de baterías de estado sólido sin alta presión",
+     "resumen": "Una nueva tecnología aborda desafíos de larga data en baterías de estado sólido totalmente sólidas y logra una vida útil de carga-descarga considerada líder a nivel mundial.",
+     "enlace": "https://techxplore.com/news/2026-12-gap-electrolyte-solid-state-batteries.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-04T11:40+00:00"
+     "fecha": "2026-12-08T21:20+00:00"
     },
     {
-     "titulo": "Un dron de la Armada de Estados Unidos vuela con combustible de origen biológico de alto rendimiento",
-     "resumen": "El 24 de junio, investigadores del Centro de Guerra Aérea Naval, División de Armas (NAWCWD), realizaron un vuelo de prueba con un dron VTOL Clase III alimentado por ese combustible.",
-     "enlace": "https://techxplore.com/news/2026-12-biosynthetic-fuel-boost-navy.html",
+     "titulo": "La ONU documenta un aumento masivo de baterías desechadas por el auge de vehículos eléctricos y renovables",
+     "resumen": "El primer Monitor Global de Baterías de la ONU advierte que el mundo lucha por seguir el ritmo de la creciente ola de residuos de baterías, impulsada por vehículos eléctricos, energías renovables y tecnologías digitales.",
+     "enlace": "https://techxplore.com/news/2026-12-documents-huge-surge-batteries-evs.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-04T04:20+00:00"
+     "fecha": "2026-12-07T17:20+00:00"
+    },
+    {
+     "titulo": "Dos sales de bajo costo descartadas para electrodos de baterías pueden almacenar energía en conjunto",
+     "resumen": "Investigadores convirtieron químicos industriales comunes en materiales de batería de alta energía, con potencial para almacenamiento en red, integración de energías renovables y vehículos eléctricos más baratos.",
+     "enlace": "https://techxplore.com/news/2026-12-salts-battery-electrodes-energy.html",
+     "fuente": "Phys.org",
+     "fecha": "2026-12-07T18:20+00:00"
     }
    ]
   },
@@ -359,28 +394,28 @@
     "Robotitus",
     "ScienceDaily"
    ],
-   "actualizada": "2026-12-04",
+   "actualizada": "2026-12-08",
    "noticias": [
     {
-     "titulo": "Un modelo de IA con ayuda humana permite a computadoras en red alcanzar consenso más rápido",
-     "resumen": "El consenso es la capacidad de varias máquinas para acordar con rapidez incluso si algunas fallan, uno de los desafíos más antiguos de la computación distribuida. El nuevo enfoque lo acelera de forma significativa.",
-     "enlace": "https://techxplore.com/news/2026-12-human-ai-networked-consensus-significantly.html",
+     "titulo": "Nuevas técnicas de redes aceleran el entrenamiento de IA y reducen esperas en centros de datos",
+     "resumen": "Se desarrollaron tecnologías que mitigan las demoras en el entrenamiento de IA causadas por retrasos temporales de unidades GPU individuales y reducen los tiempos de espera en la transmisión de datos.",
+     "enlace": "https://techxplore.com/news/2026-12-networking-techniques-ai-center-delays.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-03T16:00+00:00"
+     "fecha": "2026-12-08T21:40+00:00"
     },
     {
-     "titulo": "Investigadores crean un modelo de aprendizaje por refuerzo para prevenir fallas en redes",
-     "resumen": "El modelo busca identificar nodos críticos, es decir, puntos potenciales de falla en sistemas complejos, donde los métodos habituales presentan limitaciones importantes.",
-     "enlace": "https://techxplore.com/news/2026-12-scientists-network-failures.html",
+     "titulo": "Un lector de códigos de barras alcanza 99,4% de precisión incluso en escaneos difíciles",
+     "resumen": "Según un estudio publicado en International Journal of Critical Infrastructures, el sistema podría mejorar la captura automática de datos en salud, comercio minorista y logística. Usa un kit de desarrollo de LEADTOOLS.",
+     "enlace": "https://techxplore.com/news/2026-12-barcode-reader-accuracy-toughest-scans.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-03T21:00+00:00"
+     "fecha": "2026-12-07T17:50+00:00"
     },
     {
-     "titulo": "Una tesis doctoral propone hacer los supercomputadores más rápidos y sostenibles",
-     "resumen": "La tesis de Floris-Jan Willemsen, de la Universidad de Leiden, aborda cómo acelerar los supercomputadores de forma más sostenible. Fue nominada al premio C.J. Kok 2026 a la mejor tesis.",
-     "enlace": "https://techxplore.com/news/2026-12-supercomputer-faster-sustainable.html",
+     "titulo": "Grandes empresas tecnológicas buscan lanzar centros de datos de IA a órbita",
+     "resumen": "Google, SpaceX y Starcloud, respaldada por NVIDIA, planean poner centros de datos de IA en órbita para no presionar las redes eléctricas terrestres. Un artículo sostiene que estos centros no pueden sostener el auge de la IA.",
+     "enlace": "https://techxplore.com/news/2026-12-space-centers-fuel-ai-boom.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-03T16:20+00:00"
+     "fecha": "2026-12-07T19:20+00:00"
     }
    ]
   }
