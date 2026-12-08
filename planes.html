@@ -1,0 +1,486 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Planes · MetGeo Spa</title>
+<meta name="description" content="Planes de MetGeo con alcance definido: estudios de lluvia e inundación, amenazas climáticas para planes comunales, alerta de crecidas, pronóstico para acuicultura, índices para seguros paramétricos, peligro de incendios forestales y capacitación técnica.">
+<link rel="icon" type="image/png" href="assets/icono.png" sizes="32x32">
+<link rel="icon" type="image/svg+xml" href="assets/icono.svg">
+<link rel="apple-touch-icon" href="assets/icono.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/planes.css">
+<script src="assets/config.js"></script>
+<script src="assets/site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<canvas class="net" aria-hidden="true"></canvas>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="index.html"><img src="assets/logo.png" alt="MetGeo Spa, inicio" width="480" height="123"></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><span class="bars" aria-hidden="true"></span><span class="txt">Menú</span></button>
+    <nav class="nav" id="menu" aria-label="Principal">
+      <a href="nosotros.html">Nosotros</a>
+      <a href="servicios.html">Servicios</a>
+      <a href="planes.html" aria-current="page">Planes</a>
+      <a href="monitor.html">Monitores</a>
+      <a href="noticias.html">Noticias</a>
+      <a class="nav-cta" href="contacto.html">Contacto</a>
+    </nav>
+  </div>
+  <div class="accent"></div>
+</header>
+
+<main id="main">
+  <section class="hero hero-sm">
+    <canvas class="geo" aria-hidden="true"></canvas>
+    <div class="wrap">
+      <div class="hero-copy">
+        <p class="eyebrow">Planes</p>
+        <h1>Planes con alcance claro, de un estudio puntual a un servicio operacional</h1>
+        <p class="lead">Elige el tamaño que necesitas hoy y crece después. Cada plan dice <strong>qué se entrega</strong>. El precio lo fijamos <strong>por escrito</strong>, después de conocer tu caso.</p>
+        <div class="btns">
+          <a class="btn btn-sky" href="#lineas">Ver los planes <span class="arr" aria-hidden="true">&darr;</span></a>
+          <a class="btn btn-ghost" href="contacto.html">Pedir una propuesta</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="resumen">
+    <div class="wrap">
+      <p class="kicker">En corto</p>
+      <p class="band-statement" id="resumen">Siete líneas de trabajo, <em>tres o cuatro planes cada una</em> y una reunión de alcance sin costo antes de cotizar.</p>
+    </div>
+  </section>
+
+  <div class="wrap" id="lineas">
+    <nav class="jump-nav" aria-label="Líneas de servicio en esta página">
+      <ul class="jump">
+        <li><a href="#inundacion">01 · Lluvia e inundación</a></li>
+        <li><a href="#comunal">02 · Planes comunales</a></li>
+        <li><a href="#alerta">03 · Alerta de crecidas</a></li>
+        <li><a href="#acuicultura">04 · Acuicultura</a></li>
+        <li><a href="#seguros">05 · Seguros paramétricos</a></li>
+        <li><a href="#incendios">06 · Incendios forestales</a></li>
+        <li><a href="#capacitacion">07 · Capacitación</a></li>
+      </ul>
+    </nav>
+
+    <!-- 01 -->
+    <section class="line" id="inundacion" aria-labelledby="h-inundacion">
+      <div class="line-head">
+        <div>
+          <p class="kicker">01 · Municipios, Serviu y consultoras</p>
+          <h2 id="h-inundacion">Estudios de lluvia e inundación</h2>
+          <div class="rule"></div>
+          <p>Precipitación de diseño, curvas IDF, caudales y <strong>mapas de inundación</strong> para <strong>estudios fundados de riesgo</strong> (DDU 510 y artículo 2.1.17 de la OGUC).</p>
+        </div>
+        <p class="note">¿Eres consultora y ya tienes el estudio? El módulo hidrológico se entrega <strong>en el formato de tu informe</strong>.</p>
+      </div>
+      <div class="plans">
+        <article class="plan">
+          <h3>Módulo para consultoras</h3>
+          <p class="per"><strong>pago único</strong> · un sector</p>
+          <ul class="gets">
+            <li>Precipitación de diseño y curvas IDF</li>
+            <li>Caudales para 50, 100 y 200 años</li>
+            <li>Formato listo para insertar en tu informe</li>
+            <li>Metodología documentada</li>
+          </ul>
+          <a class="more" href="contacto.html?servicio=modelacion">Cotizar este plan &rarr;</a>
+        </article>
+        <article class="plan is-feat">
+          <span class="flag">Recomendado</span>
+          <h3>Estudio estándar</h3>
+          <p class="per"><strong>pago único</strong> · un cauce o quebrada</p>
+          <ul class="gets">
+            <li class="inc"><strong>Todo el módulo hidrológico</strong>, más:</li>
+            <li>Modelación hidráulica del cauce</li>
+            <li>Mapas de inundación a 50, 100 y 200 años</li>
+            <li>Informe técnico firmado</li>
+          </ul>
+          <a class="btn btn-solid" href="contacto.html?servicio=modelacion">Cotizar este plan <span class="arr" aria-hidden="true">&rarr;</span></a>
+        </article>
+        <article class="plan">
+          <h3>Estudio ampliado</h3>
+          <p class="per"><strong>pago único</strong> · hasta 3 sectores</p>
+          <ul class="gets">
+            <li class="inc"><strong>Todo el estudio estándar</strong>, más:</li>
+            <li>Detalle bidimensional por sector</li>
+            <li>Escenarios de cambio climático</li>
+            <li>Taller técnico con tu equipo</li>
+          </ul>
+          <a class="more" href="contacto.html?servicio=modelacion">Cotizar este plan &rarr;</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- 02 -->
+    <section class="line" id="comunal" aria-labelledby="h-comunal">
+      <div class="line-head">
+        <div>
+          <p class="kicker">02 · Consultoras y municipios</p>
+          <h2 id="h-comunal">Amenazas climáticas para planes comunales</h2>
+          <div class="rule"></div>
+          <p>Escenarios CMIP6 de <strong>precipitación, sequía y calor por comuna</strong>, en mapas y tablas listos para un <strong>plan de acción comunal de cambio climático</strong> o un plan de riesgo.</p>
+        </div>
+        <p class="note">Mientras más comunas incluyas, <strong>menor es el valor por comuna</strong>.</p>
+      </div>
+      <div class="plans">
+        <article class="plan">
+          <h3>Una comuna</h3>
+          <p class="per"><strong>pago único</strong> · una comuna</p>
+          <ul class="gets">
+            <li>Línea base y escenarios CMIP6</li>
+            <li>Precipitación, sequía y calor</li>
+            <li>Mapas y tablas listos para el plan</li>
+            <li>Metodología documentada</li>
+          </ul>
+          <a class="more" href="contacto.html?servicio=ambiental">Cotizar este plan &rarr;</a>
+        </article>
+        <article class="plan is-feat">
+          <span class="flag">Recomendado</span>
+          <h3>Hasta 5 comunas</h3>
+          <p class="per"><strong>pago único</strong> · menor valor por comuna</p>
+          <ul class="gets">
+            <li class="inc"><strong>Lo mismo para cada comuna</strong>, más:</li>
+            <li>Un informe comparativo entre comunas</li>
+          </ul>
+          <a class="btn btn-solid" href="contacto.html?servicio=ambiental">Cotizar este plan <span class="arr" aria-hidden="true">&rarr;</span></a>
+        </article>
+        <article class="plan">
+          <h3>Hasta 15 comunas</h3>
+          <p class="per"><strong>pago único</strong> · el menor valor por comuna</p>
+          <ul class="gets">
+            <li class="inc"><strong>Lo mismo para cada comuna</strong>, más:</li>
+            <li>Capa común para la provincia o región</li>
+            <li>Entrega en SIG</li>
+          </ul>
+          <a class="more" href="contacto.html?servicio=ambiental">Cotizar este plan &rarr;</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- 03 -->
+    <section class="line" id="alerta" aria-labelledby="h-alerta">
+      <div class="line-head">
+        <div>
+          <p class="kicker">03 · Municipios y protección civil</p>
+          <h2 id="h-alerta">Alerta temprana de crecidas y aluviones</h2>
+          <div class="rule"></div>
+          <p>Pronóstico de lluvia por cuenca, umbrales por quebrada, un panel web y <strong>avisos por WhatsApp y correo con horas de anticipación</strong>. Usa la misma plataforma de nuestros <a href="monitor.html">monitores</a>.</p>
+        </div>
+        <p class="note">Puedes partir con una comuna y sumar cuencas después: la plataforma es la misma y <strong>no se paga de nuevo la puesta en marcha</strong>.</p>
+      </div>
+      <div class="plans">
+        <article class="plan">
+          <h3>Alerta básica</h3>
+          <p class="per"><strong>puesta en marcha + mensualidad</strong></p>
+          <ul class="gets">
+            <li>Una comuna, hasta 2 cuencas</li>
+            <li>Umbrales por quebrada</li>
+            <li>Avisos por WhatsApp y correo</li>
+            <li>Informe tras cada evento</li>
+          </ul>
+          <a class="more" href="contacto.html?servicio=modelacion">Cotizar este plan &rarr;</a>
+        </article>
+        <article class="plan is-feat">
+          <span class="flag">Recomendado</span>
+          <h3>Alerta comunal</h3>
+          <p class="per"><strong>puesta en marcha + mensualidad</strong></p>
+          <ul class="gets">
+            <li>Hasta 5 cuencas</li>
+            <li>Calibración con datos observados</li>
+            <li>Boletín antes de cada sistema frontal</li>
+            <li>Capacitación a Protección Civil</li>
+          </ul>
+          <a class="btn btn-solid" href="contacto.html?servicio=modelacion">Cotizar este plan <span class="arr" aria-hidden="true">&rarr;</span></a>
+        </article>
+        <article class="plan">
+          <h3>Alerta integral</h3>
+          <p class="per"><strong>puesta en marcha + mensualidad</strong></p>
+          <ul class="gets">
+            <li class="inc"><strong>Todo el plan comunal</strong>, más:</li>
+            <li>Integración con sensores de terceros</li>
+            <li>Varias comunas</li>
+            <li>Soporte durante la emergencia</li>
+          </ul>
+          <a class="more" href="contacto.html?servicio=modelacion">Cotizar este plan &rarr;</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- 04 -->
+    <section class="line" id="acuicultura" aria-labelledby="h-acuicultura">
+      <div class="line-head">
+        <div>
+          <p class="kicker">04 · Salmoneras, mitilicultores y pisciculturas</p>
+          <h2 id="h-acuicultura">Pronóstico meteo-oceanográfico para acuicultura</h2>
+          <div class="rule"></div>
+          <p>Viento, oleaje, corrientes y estratificación <strong>por centro de cultivo</strong>, para <strong>decidir a tiempo</strong> si reforzar la vigilancia, airear o adelantar una cosecha.</p>
+        </div>
+        <p class="note">Es un insumo para decidir: entrega las condiciones físicas del mar, <strong>no predice floraciones algales</strong>.</p>
+      </div>
+      <div class="plans">
+        <article class="plan">
+          <h3>Boletín El Niño 2026-27</h3>
+          <p class="per"><strong>mensual</strong> · contrato mínimo de 6 meses</p>
+          <ul class="gets">
+            <li>Boletín quincenal por agrupación</li>
+            <li>Viento, oleaje y estratificación</li>
+            <li>Alerta anticipada por correo</li>
+          </ul>
+          <a class="more" href="contacto.html?servicio=modelacion">Cotizar este plan &rarr;</a>
+        </article>
+        <article class="plan is-feat">
+          <span class="flag">Recomendado</span>
+          <h3>Pronóstico por centro</h3>
+          <p class="per"><strong>puesta en marcha + mensualidad</strong></p>
+          <ul class="gets">
+            <li>Pronóstico diario a 7 días por centro</li>
+            <li>Alerta de condiciones de riesgo</li>
+            <li>Verificación con tus mediciones</li>
+            <li>Panel web</li>
+          </ul>
+          <a class="btn btn-solid" href="contacto.html?servicio=modelacion">Cotizar este plan <span class="arr" aria-hidden="true">&rarr;</span></a>
+        </article>
+        <article class="plan">
+          <h3>Sistema operacional</h3>
+          <p class="per">según área y resolución</p>
+          <ul class="gets">
+            <li>WRF a 1 km, WAVEWATCH III, SWAN y CROCO</li>
+            <li>Corrección con observaciones</li>
+            <li>Boletín diario y alertas de falla</li>
+            <li>API y aplicación, opcionales</li>
+          </ul>
+          <a class="more" href="contacto.html?servicio=modelacion">Pedir una propuesta &rarr;</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- 05 -->
+    <section class="line" id="seguros" aria-labelledby="h-seguros">
+      <div class="line-head">
+        <div>
+          <p class="kicker">05 · Aseguradoras, corredoras y programas de fomento</p>
+          <h2 id="h-seguros">Datos e índices para seguros paramétricos</h2>
+          <div class="rule"></div>
+          <p>Probamos un índice de lluvia, helada, viento u oleaje con <strong>30 años de datos</strong>, medimos su <strong>riesgo de base</strong> y verificamos cada mes si se activó.</p>
+        </div>
+        <p class="note">Somos <strong>proveedores independientes</strong> de datos y verificación. No emitimos ni vendemos seguros.</p>
+      </div>
+      <div class="plans">
+        <article class="plan">
+          <h3>Prueba de un índice</h3>
+          <p class="per"><strong>pago único</strong> · un sitio</p>
+          <ul class="gets">
+            <li>Una variable: lluvia, helada, viento u oleaje</li>
+            <li>30 años de CR2MET y estaciones</li>
+            <li>Riesgo de base del sitio</li>
+            <li>Informe técnico auditable</li>
+          </ul>
+          <a class="more" href="contacto.html?servicio=eventos">Cotizar este plan &rarr;</a>
+        </article>
+        <article class="plan is-feat">
+          <span class="flag">Recomendado</span>
+          <h3>Cartera de sitios</h3>
+          <p class="per"><strong>pago único</strong> · hasta 10 sitios o predios</p>
+          <ul class="gets">
+            <li>Riesgo de base por sitio</li>
+            <li>Comparación de umbrales</li>
+            <li>Informe y tabla de calibración</li>
+          </ul>
+          <a class="btn btn-solid" href="contacto.html?servicio=eventos">Cotizar este plan <span class="arr" aria-hidden="true">&rarr;</span></a>
+        </article>
+        <article class="plan">
+          <h3>Verificación mensual</h3>
+          <p class="per"><strong>puesta en marcha + mensualidad</strong></p>
+          <ul class="gets">
+            <li>Datos independientes para la póliza</li>
+            <li>Verificación mensual de eventos</li>
+            <li>Informe para el pago en 15 días hábiles</li>
+            <li>Auditoría de la serie</li>
+          </ul>
+          <a class="more" href="contacto.html?servicio=eventos">Cotizar este plan &rarr;</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- 06 -->
+    <section class="line" id="incendios" aria-labelledby="h-incendios">
+      <div class="line-head">
+        <div>
+          <p class="kicker">06 · Forestales, municipios, predios y eléctricas</p>
+          <h2 id="h-incendios">Peligro meteorológico de incendios forestales</h2>
+          <div class="rule"></div>
+          <p>Índice FWI, olas de calor y horas críticas de calor, sequedad y viento, con <strong>pronóstico a 10 días</strong> y la probabilidad de un ensamble de 143 miembros. Los umbrales están calibrados con <strong>13 años de cicatrices</strong> de MapBiomas Fuego en el Biobío.</p>
+        </div>
+        <p class="note">Estimamos <strong>cuándo el tiempo favorece la propagación</strong>, no dónde se iniciará un incendio. Complementa, no reemplaza, los pronósticos de CONAF ni las alertas de SENAPRED.</p>
+      </div>
+      <div class="plans">
+        <article class="plan">
+          <h3>Informe de un incendio</h3>
+          <p class="per"><strong>pago único</strong> · un evento</p>
+          <ul class="gets">
+            <li>Viento, humedad y temperatura hora a hora</li>
+            <li>FWI y días secos previos al evento</li>
+            <li>Qué tan excepcional fue el día</li>
+            <li>Informe firmado para seguros o tribunales</li>
+          </ul>
+          <a class="more" href="contacto.html?servicio=eventos">Cotizar este plan &rarr;</a>
+        </article>
+        <article class="plan">
+          <h3>Diagnóstico de peligro</h3>
+          <p class="per"><strong>pago único</strong> · hasta 10 predios o sectores</p>
+          <ul class="gets">
+            <li>FWI histórico de cada sitio desde 2012</li>
+            <li>Cruce con las cicatrices de incendios</li>
+            <li>Umbral local de peligro por sitio</li>
+            <li>Calendario de días críticos por temporada</li>
+          </ul>
+          <a class="more" href="contacto.html?servicio=modelacion">Cotizar este plan &rarr;</a>
+        </article>
+        <article class="plan is-feat">
+          <span class="flag">Recomendado</span>
+          <h3>Alerta de temporada</h3>
+          <p class="per"><strong>puesta en marcha + mensualidad</strong> · diciembre a marzo</p>
+          <ul class="gets">
+            <li>Pronóstico diario a 10 días para tus sitios</li>
+            <li>Probabilidad de FWI alto y de ola de calor</li>
+            <li>Aviso por WhatsApp y correo ante peligro extremo</li>
+            <li>Boletín semanal para planificar brigadas y faenas</li>
+          </ul>
+          <a class="btn btn-solid" href="contacto.html?servicio=modelacion">Cotizar este plan <span class="arr" aria-hidden="true">&rarr;</span></a>
+        </article>
+        <article class="plan">
+          <h3>Panel propio</h3>
+          <p class="per"><strong>puesta en marcha + mensualidad</strong></p>
+          <ul class="gets">
+            <li>Monitor web con tus predios y zonas</li>
+            <li>Calibración con tus registros de incendios</li>
+            <li>Mapa de peligro por sitio y por día</li>
+            <li>Capacitación a tu equipo</li>
+          </ul>
+          <a class="more" href="contacto.html?servicio=modelacion">Cotizar este plan &rarr;</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- 07 -->
+    <section class="line" id="capacitacion" aria-labelledby="h-capacitacion">
+      <div class="line-head">
+        <div>
+          <p class="kicker">07 · Instituciones públicas, empresas y equipos técnicos</p>
+          <h2 id="h-capacitacion">Capacitación y formación técnica</h2>
+          <div class="rule"></div>
+          <p>Cursos y programas en ciencias de la Tierra y del medio ambiente, con teoría y aplicaciones prácticas, <strong>adaptados a lo que necesita tu equipo</strong>.</p>
+        </div>
+        <p class="note">Áreas: hidrología, hidrogeología, hidráulica, meteorología y oceanografía; análisis de datos y programación; modelación numérica; SIG y teledetección; IA generativa aplicada a las geociencias.</p>
+      </div>
+      <div class="plans">
+        <article class="plan">
+          <h3>Curso a la medida</h3>
+          <p class="per"><strong>pago único</strong> · un tema</p>
+          <ul class="gets">
+            <li>Un área a elección</li>
+            <li>Teoría y ejercicios prácticos</li>
+            <li>Material del curso</li>
+          </ul>
+          <a class="more" href="contacto.html?servicio=capacitaciones">Cotizar este plan &rarr;</a>
+        </article>
+        <article class="plan is-feat">
+          <span class="flag">Recomendado</span>
+          <h3>Programa por módulos</h3>
+          <p class="per"><strong>pago único</strong> · varios temas en secuencia</p>
+          <ul class="gets">
+            <li>Módulos que avanzan en dificultad</li>
+            <li>Ejercicios con los datos de tu equipo</li>
+            <li>Proyecto aplicado final</li>
+          </ul>
+          <a class="btn btn-solid" href="contacto.html?servicio=capacitaciones">Cotizar este plan <span class="arr" aria-hidden="true">&rarr;</span></a>
+        </article>
+        <article class="plan">
+          <h3>Programa institucional</h3>
+          <p class="per">según número de equipos y niveles</p>
+          <ul class="gets">
+            <li>Diagnóstico de necesidades</li>
+            <li>Plan de formación por equipo o nivel</li>
+            <li>Seguimiento después de los cursos</li>
+          </ul>
+          <a class="more" href="contacto.html?servicio=capacitaciones">Pedir una propuesta &rarr;</a>
+        </article>
+      </div>
+      <p class="fine">Cotizamos cada plan <strong>por escrito</strong>, después de una reunión para ajustar el alcance. Los planes con mensualidad <strong>se facturan mes a mes</strong>.</p>
+    </section>
+  </div>
+
+  <section class="sec" aria-labelledby="como">
+    <div class="wrap">
+      <p class="kicker">Cómo funciona</p>
+      <h2 id="como">De la primera conversación a la entrega</h2>
+      <div class="rule"></div>
+      <div class="features">
+        <div class="feature"><span class="n">01</span><h3>Reunión de alcance</h3><p>Sin costo. Revisamos tu pregunta, los datos que tienes y el plazo.</p></div>
+        <div class="feature"><span class="n">02</span><h3>Propuesta con precio fijo</h3><p>Plan, entregables y <strong>precio en UF por escrito</strong>, antes de empezar.</p></div>
+        <div class="feature"><span class="n">03</span><h3>Entrega trazable</h3><p>Informe, mapas o panel, <strong>con la metodología</strong> para que tu equipo la revise.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="cta">
+    <div class="wrap band-cta">
+      <div>
+        <h2 id="cta">¿No sabes qué plan te sirve?</h2>
+        <p>Cuéntanos el problema y te recomendamos uno, o armamos una propuesta a la medida.</p>
+      </div>
+      <div class="btns">
+        <a class="btn btn-light" href="contacto.html">Escríbenos <span class="arr" aria-hidden="true">&rarr;</span></a>
+        <a class="btn btn-line" href="servicios.html">Ver los servicios</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div>
+      <img class="foot-logo" src="assets/logo-claro.svg" alt="MetGeo Spa" width="780" height="200">
+      <p>Consultora geofísica en Concepción, Región del Biobío. Modelación numérica, análisis de datos, asesoría técnica y consultoría.</p>
+    </div>
+    <nav aria-label="Mapa del sitio">
+      <p class="foot-h">Sitio</p>
+      <ul class="foot-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="planes.html">Planes</a></li>
+        <li><a href="monitor.html">Monitores</a></li>
+        <li><a href="noticias.html">Noticias científicas</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+    <div>
+      <p class="foot-h">Contacto</p>
+      <ul class="foot-links">
+        <li><a href="mailto:metgeo.spa@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>metgeo.spa@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/company/metgeo-spa/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>LinkedIn · MetGeo SpA</a></li>
+        <li><a href="https://www.instagram.com/metgeo.spa/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5v.01"/></svg>Instagram · @metgeo.spa</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-legal">
+    <div class="wrap">
+      <p>© 2026 MetGeo SpA · Concepción, Chile</p>
+    </div>
+  </div>
+</footer>
+<script src="assets/fondo.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+/* Pestaña «Planes»: una sección por línea de servicio y sus planes en tarjetas.
+   Usa los mismos tokens de style.css, así que hereda el modo oscuro. */
+.line { padding-block: 64px; scroll-margin-top: 100px; }
+.line + .line { border-top: 1px solid var(--line); }
+.line-head { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 12px 48px; align-items: end; }
+.line-head p:not(.kicker) { margin: 0; max-width: 62ch; color: var(--ink); }
+.line-head .rule { margin-bottom: 18px; }
+.line .note { margin: 0; padding: 12px 14px; background: var(--mist); border-left: 3px solid var(--sky); border-radius: 4px; font-size: 15px; color: var(--muted); }
+
+.plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 20px; margin-top: 34px; }
+.plan { position: relative; display: flex; flex-direction: column; gap: 10px; padding: 26px 22px 22px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; box-shadow: var(--shadow); }
+.plan.is-feat { border: 2px solid var(--sky); box-shadow: var(--shadow-lift); }
+.plan .flag { position: absolute; top: -12px; left: 20px; padding: 3px 10px; border-radius: 999px; background: var(--btn-bg); color: var(--btn-ink); font: 600 11px/1.5 var(--f-mono); letter-spacing: .1em; text-transform: uppercase; }
+.plan h3 { margin: 0; font: 700 18px / 1.3 var(--f-head); color: var(--heading); }
+.plan .per { margin: -4px 0 6px; font: 13px / 1.4 var(--f-mono); color: var(--muted); }
+.plan .gets { font-size: 15px; }
+.plan .more { margin-top: auto; padding-top: 12px; }
+
+/* Palabras destacadas: una o dos por bloque, para leer en diagonal. */
+.line-head p strong, .line .note strong, .plan .gets strong, .features p strong, #lineas .fine strong { font-weight: 700; color: var(--heading); }
+.hero .lead strong { font-weight: 700; color: #00295B; }
+.plan .per strong { font-weight: 700; color: var(--ink); }
+/* «Todo el plan anterior, más:» abre la lista y la separa de lo nuevo. */
+.plan .gets .inc { padding-bottom: 8px; margin-bottom: 4px; border-bottom: 1px dashed var(--line); }
+/* El plan recomendado lleva la acción principal como botón. */
+.plan .btn { margin-top: auto; align-self: flex-start; }
+
+@media (max-width: 900px) {
+  .line-head { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 640px) {
+  .line { padding-block: 48px; }
+}
