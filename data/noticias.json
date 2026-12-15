@@ -1,6 +1,6 @@
 {
- "dia": "2026-12-14",
- "generado": "2026-12-14T08:56-03:00",
+ "dia": "2026-12-15",
+ "generado": "2026-12-15T08:41-03:00",
  "areas": [
   {
    "clave": "climatologia",
@@ -11,35 +11,42 @@
     "Phys.org",
     "ScienceDaily"
    ],
-   "actualizada": "2026-12-14",
+   "actualizada": "2026-12-15",
    "noticias": [
     {
-     "titulo": "Una caída inesperada del carbón convertido en químicos redujo las emisiones de CO2 de China",
-     "resumen": "Las emisiones de CO2 de China bajaron con más rapidez en el tercer trimestre de 2026, en parte por un descenso sorpresivo de la producción de carbón para químicos.",
-     "enlace": "https://www.carbonbrief.org/analysis-how-a-surprise-downturn-in-coal-to-chemicals-helped-cut-chinas-co2",
-     "fuente": "Carbon Brief",
-     "fecha": "2026-12-14T01:01+00:00"
+     "titulo": "Australia se calentará con certeza en los próximos años, agravando incendios y sequías",
+     "resumen": "Un informe climático advierte que Australia se calentará en los próximos años, lo que alargará los incendios forestales y agravará las sequías y las olas de calor marinas que dañan los arrecifes de coral.",
+     "enlace": "https://phys.org/news/2026-12-hotter-australia-drought.html",
+     "fuente": "Phys.org",
+     "fecha": "2026-12-15T11:20+00:00"
     },
     {
-     "titulo": "El calentamiento podría llevar a las dos mayores plataformas de hielo antárticas a puntos de inflexión",
-     "resumen": "Un nuevo estudio estima cuánto calentamiento provocaría cambios drásticos bajo las plataformas Ross y Filchner-Ronne, con riesgo de alza del nivel del mar.",
-     "enlace": "https://phys.org/news/2026-12-reveal-antarctica-largest-ice-shelves.html",
+     "titulo": "El Niño alcanzaría su máximo en diciembre y podría ser uno de los más intensos registrados",
+     "resumen": "El Niño que se intensifica en el Pacífico tropical llegaría a su punto máximo en diciembre y podría ser uno de los más fuertes desde que existen registros.",
+     "enlace": "https://phys.org/news/2026-12-strongest-el-nios-peak-science.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-11T18:40+00:00"
+     "fecha": "2026-12-14T13:40+00:00"
     },
     {
-     "titulo": "El Ártico registró un reverdecimiento récord y la acidificación oceánica empeoró en 2026",
-     "resumen": "Por primera vez, una cuenca oceánica completa alcanzó niveles extensamente corrosivos. El calentamiento sigue impulsado por la quema de combustibles fósiles.",
-     "enlace": "https://phys.org/news/2026-12-arctic-greening-worsening-ocean-acidification.html",
+     "titulo": "Un súper El Niño podría duplicar la probabilidad de La Niña al año siguiente",
+     "resumen": "Este El Niño, considerado uno de los más fuertes registrados, podría duplicar la probabilidad de La Niña al año siguiente, lo que elevaría el riesgo de huracanes en el Atlántico de Estados Unidos. Se prevé que termine a inicios de 2027.",
+     "enlace": "https://phys.org/news/2026-12-super-el-nio-chance-la.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-13T23:30+00:00"
+     "fecha": "2026-12-14T18:10+00:00"
     },
     {
-     "titulo": "Las olas de calor marinas que amenazan arrecifes de coral pueden pronosticarse con años de anticipación",
-     "resumen": "Un estudio en Nature Communications de científicos de Pusan y del ICCP, Corea del Sur, muestra que estos eventos pueden predecirse con meses a años de antelación.",
-     "enlace": "https://phys.org/news/2026-12-marine-threaten-coral-reefs-years.html",
+     "titulo": "Más nubes nocturnas y menos diurnas en los trópicos contribuyen al calentamiento global",
+     "resumen": "Un cambio en la nubosidad tropical, con más nubes de noche y menos de día, agrega calentamiento al planeta. Los trópicos cubren cerca de la mitad del globo.",
+     "enlace": "https://phys.org/news/2026-12-clouds-dark-day-tropical-shift.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-13T18:40+00:00"
+     "fecha": "2026-12-15T10:00+00:00"
+    },
+    {
+     "titulo": "Una localidad de Fiyi no registró lluvia en noviembre por primera vez en 100 años",
+     "resumen": "Algunas zonas de Fiyi registraron los menores totales de lluvia de noviembre en 100 años, en el marco de una severa sequía asociada a El Niño.",
+     "enlace": "https://phys.org/news/2026-12-fiji-town-november-years.html",
+     "fuente": "Phys.org",
+     "fecha": "2026-12-15T10:40+00:00"
     }
    ]
   },
@@ -50,14 +57,14 @@
     "Eos",
     "ScienceDaily"
    ],
-   "actualizada": "2026-12-11",
+   "actualizada": "2026-12-15",
    "noticias": [
     {
-     "titulo": "Investigadores que miden el balance de radiación terrestre enfrentan una discontinuidad en sus datos",
-     "resumen": "Científicos que miden el balance de radiación de la Tierra enfrentan una discontinuidad en sus datos, según reporta Eos. El extracto disponible no entrega más detalles.",
-     "enlace": "https://eos.org/research-and-developments/scientists-measuring-earths-radiation-budget-face-a-data-discontinuity",
+     "titulo": "Imágenes ultravioleta de rayos revelan un nuevo comportamiento de las descargas eléctricas",
+     "resumen": "Las imágenes en el rango ultravioleta, mucho más raras que las visibles, aportan nuevos antecedentes sobre el comportamiento de los rayos.",
+     "enlace": "https://eos.org/research-spotlights/rare-uv-images-reveal-a-new-lightning-behavior",
      "fuente": "Eos",
-     "fecha": "2026-12-09T21:44+00:00"
+     "fecha": "2026-12-14T14:18+00:00"
     }
    ]
   },
@@ -68,42 +75,21 @@
     "Nature",
     "ScienceDaily"
    ],
-   "actualizada": "2026-12-14",
+   "actualizada": "2026-12-15",
    "noticias": [
     {
-     "titulo": "Una reconstrucción biogeoquímica revela desviaciones de la estequiometría de Redfield en el océano Austral",
-     "resumen": "El estudio usa una reconstrucción biogeoquímica restringida por datos para identificar apartamientos sistemáticos respecto de la relación de Redfield en el océano Austral.",
-     "enlace": "https://www.nature.com/articles/s41598-026-84337-x",
-     "fuente": "Nature",
-     "fecha": "2026-12-12T00:00+00:00"
-    },
-    {
-     "titulo": "La luz solar impulsa emisiones abióticas sustanciales de óxido nitroso desde el océano global",
-     "resumen": "Un estudio señala que la radiación solar natural genera emisiones abióticas importantes de óxido nitroso desde el océano global, sin intervención de organismos.",
-     "enlace": "https://www.nature.com/articles/s41467-026-80032-7",
-     "fuente": "Nature",
-     "fecha": "2026-12-11T00:00+00:00"
-    },
-    {
-     "titulo": "La variabilidad del Modo Meridional del Pacífico Norte se reconcilia entre su forzamiento y sus efectos",
-     "resumen": "Una investigación analiza de forma conjunta el forzamiento y los efectos de la variabilidad del Modo Meridional del Pacífico Norte, conciliando ambas perspectivas.",
-     "enlace": "https://www.nature.com/articles/s41612-026-01619-x",
+     "titulo": "La variación natural del tiempo impulsa cambios en la biodiversidad del bentos abisal en zonas de minería",
+     "resumen": "Un estudio indica que la variación temporal natural impulsa cambios en la biodiversidad y en los ecosistemas acoplados del bentos abisal, una zona considerada para minería submarina.",
+     "enlace": "https://www.nature.com/articles/s41467-026-79807-9",
      "fuente": "Nature",
      "fecha": "2026-12-14T00:00+00:00"
     },
     {
-     "titulo": "Corrientes de turbidez transportan microplásticos por el Cañón del Congo hasta el mar profundo",
-     "resumen": "Múltiples corrientes de turbidez transportan flujos de microplásticos a través del Cañón del Congo hasta el mar profundo, según un estudio publicado en Nature.",
-     "enlace": "https://www.nature.com/articles/s43247-026-04259-4",
+     "titulo": "Un enfoque multisectorial busca escalar la remoción de carbono marino en costas del Sur Global",
+     "resumen": "El estudio analiza cómo escalar la remoción costera de carbono marino mediante soluciones basadas en la naturaleza en países del Sur Global.",
+     "enlace": "https://www.nature.com/articles/s44183-026-00257-3",
      "fuente": "Nature",
      "fecha": "2026-12-14T00:00+00:00"
-    },
-    {
-     "titulo": "La variabilidad climática influye en las marejadas de tormenta a escala global",
-     "resumen": "Un estudio evalúa cómo la variabilidad climática afecta las marejadas de tormenta a escala global, un factor relevante para las zonas costeras.",
-     "enlace": "https://www.nature.com/articles/s44304-026-00301-9",
-     "fuente": "Nature",
-     "fecha": "2026-12-13T00:00+00:00"
     }
    ]
   },
@@ -115,28 +101,28 @@
     "Phys.org",
     "ScienceDaily"
    ],
-   "actualizada": "2026-12-14",
+   "actualizada": "2026-12-15",
    "noticias": [
     {
-     "titulo": "Los tsunamis redibujan costas, ríos y fronteras al actuar como fuerzas geológicas",
-     "resumen": "Además de sus efectos devastadores, los tsunamis alteran de forma significativa el paisaje costero, como ocurrió hace miles de años y sigue ocurriendo hoy. Así lo expone un análisis de Phys.org.",
-     "enlace": "https://phys.org/news/2026-12-tsunamis-redraw-coastlines-rivers-borders.html",
+     "titulo": "Investigadores hallan evidencia de erupciones volcánicas explosivas en las profundidades del Pacífico",
+     "resumen": "Las erupciones explosivas son poco probables bajo el agua por la alta presión. El hallazgo muestra evidencia de este tipo de erupciones en el fondo del océano Pacífico.",
+     "enlace": "https://phys.org/news/2026-12-evidence-explosive-volcanic-eruptions-deep.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-10T21:50+00:00"
+     "fecha": "2026-12-14T22:40+00:00"
     },
     {
-     "titulo": "Sedimentos de un lago suizo ayudan a identificar señales de vida microbiana de hace 2.700 millones de años",
-     "resumen": "Los sedimentos del fondo de lagos actuales permiten inferir cómo respiraban los microorganismos en océanos con muy poco oxígeno, mediante el uso de sulfato disuelto en el agua.",
-     "enlace": "https://phys.org/news/2026-12-swiss-lake-mud-uncover-microbial.html",
-     "fuente": "Phys.org",
-     "fecha": "2026-12-11T21:20+00:00"
+     "titulo": "Un deslizamiento secundario sigue al desborde glaciar del lago Sintaphu en Bután",
+     "resumen": "Eos describe un deslizamiento secundario originado por el desborde glaciar (GLOF) del lago Sintaphu, en Bután, ocurrido el 30 de octubre de 2026.",
+     "enlace": "https://eos.org/thelandslideblog/sintaphu-glof-landslide-1",
+     "fuente": "Eos",
+     "fecha": "2026-12-15T08:15+00:00"
     },
     {
-     "titulo": "El ADN microbiano de un estalagmita de Laos registra la edad de sus capas durante 38.000 años",
-     "resumen": "Un estudio de la Universidad Friedrich Schiller de Jena, publicado en Nature Communications, muestra que el daño en el ADN microbiano de una estalagmita de Laos sigue la edad de sus capas.",
-     "enlace": "https://phys.org/news/2026-12-microbial-dna-tracks-layer-age.html",
+     "titulo": "Científicos construyen un río dentro de un edificio universitario para estudiar la evolución de los cauces",
+     "resumen": "En un laboratorio de la Universidad de Tulane, un sistema controlado simula crecidas en un río de arena y mide con precisión cómo se mueve el agua.",
+     "enlace": "https://phys.org/news/2026-12-scientists-river-campus-waterways-evolve.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-11T21:00+00:00"
+     "fecha": "2026-12-12T16:00+00:00"
     }
    ]
   },
@@ -148,14 +134,14 @@
     "Nature",
     "ScienceDaily"
    ],
-   "actualizada": "2026-12-11",
+   "actualizada": "2026-12-15",
    "noticias": [
     {
-     "titulo": "Un estudio en Nature atribuye el agrupamiento espacial de sismos profundos al transporte de agua",
-     "resumen": "Una investigación publicada en Nature sostiene que el agrupamiento espacial de terremotos profundos está controlado por un mecanismo de transporte de agua. El extracto disponible no entrega más datos.",
-     "enlace": "https://www.nature.com/articles/s41467-026-80266-5",
-     "fuente": "Nature",
-     "fecha": "2026-12-10T00:00+00:00"
+     "titulo": "Imágenes del lecho marino sugieren cómo podrían deslizarse los futuros terremotos de Cascadia",
+     "resumen": "Un estudio basado en imágenes del fondo marino entrega pistas sobre la manera en que los futuros sismos de Cascadia podrían deslizarse.",
+     "enlace": "https://eos.org/editor-highlights/seafloor-imaging-hints-at-how-future-cascadia-earthquakes-may-slip",
+     "fuente": "Eos",
+     "fecha": "2026-12-14T18:53+00:00"
     }
    ]
   },
@@ -186,42 +172,35 @@
     "Phys.org",
     "ScienceDaily"
    ],
-   "actualizada": "2026-12-14",
+   "actualizada": "2026-12-15",
    "noticias": [
     {
-     "titulo": "Físicos hallan su evidencia más sólida de una desintegración muy rara del bosón de Higgs",
-     "resumen": "Investigadores reportan la evidencia más fuerte hasta ahora de una desintegración del bosón de Higgs excepcionalmente rara, de una en 5.000. Los resultados refuerzan el Modelo Estándar.",
-     "enlace": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm",
+     "titulo": "Un físico cuestiona un supuesto de larga data sobre la materia oscura",
+     "resumen": "Un físico cuestiona una suposición de décadas sobre la materia oscura: algunos modelos de agujeros negros primordiales resultan más naturales que las teorías de partículas más aceptadas. Esto podría reabrir vías prometedoras de búsqueda.",
+     "enlace": "https://www.sciencedaily.com/releases/2026/12/261211205701.htm",
      "fuente": "ScienceDaily",
-     "fecha": "2026-12-12T13:45+00:00"
+     "fecha": "2026-12-15T04:26+00:00"
     },
     {
-     "titulo": "El tiempo mismo podría tener una imprecisión que ningún reloj puede evitar",
-     "resumen": "Dos teorías cuánticas no convencionales sugieren que fluctuaciones en el espaciotiempo impondrían un límite fundamental a la precisión de cualquier reloj, incluso ideal.",
-     "enlace": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm",
-     "fuente": "ScienceDaily",
-     "fecha": "2026-12-13T13:13+00:00"
-    },
-    {
-     "titulo": "La presión acerca la superconductividad del níquelato al punto de ebullición del nitrógeno líquido",
-     "resumen": "Un equipo con investigadores de Stanford y SLAC aplicó presión extrema a una película ultrafina de níquelato para mejorar su superconductividad, usando dos diamantes para comprimirla.",
-     "enlace": "https://phys.org/news/2026-12-pressure-nickelate-superconductivity-liquid-nitrogen.html",
+     "titulo": "Un experimento contradice una teoría de 125 años sobre la reflexión de la luz en metales",
+     "resumen": "Un experimento dirigido por Umar Mohideen, de UC Riverside, muestra que la fórmula de 125 años que predice la reflexión de la luz en superficies metálicas falla bajo condiciones específicas. Se publicó en Physical Review A.",
+     "enlace": "https://phys.org/news/2026-12-year-theory-metals.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-11T19:20+00:00"
+     "fecha": "2026-12-14T18:40+00:00"
     },
     {
-     "titulo": "Electrones en grafeno simulado adquieren un límite de velocidad al enfriarse bajo 10 kelvin",
-     "resumen": "Los físicos Lukas Janssen y Zi Hong Liu simularon grafeno de doble capa. Al enfriarlo bajo 10 kelvin, sus electrones quedan sujetos a un límite de velocidad.",
-     "enlace": "https://phys.org/news/2026-12-electrons-gain-limit-simulated-graphene.html",
+     "titulo": "Átomos de cobalto aportan nueva evidencia de corrientes de lazo en un metal cuántico",
+     "resumen": "Un estudio con átomos de cobalto entrega nueva evidencia de estados de corrientes de lazo, en los que los electrones forman bucles de corriente microscópicos que generan campos magnéticos.",
+     "enlace": "https://phys.org/news/2026-12-cobalt-atoms-uncover-evidence-loop.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-11T20:40+00:00"
+     "fecha": "2026-12-14T16:20+00:00"
     },
     {
-     "titulo": "Sistemas cuánticos caóticos podrían construir los cronómetros más precisos",
-     "resumen": "En sistemas cuánticos con muchas partículas que interactúan, la información se dispersa y se vuelve muy difícil de recuperar desde una sola zona, rasgo del caos cuántico.",
-     "enlace": "https://phys.org/news/2026-12-chaotic-quantum-precise-stopwatches.html",
+     "titulo": "Científicos registran los primeros instantes del movimiento de electrones en líquidos",
+     "resumen": "Un equipo internacional logró seguir electrones que se desplazan por agua y otros líquidos tras ser liberados por la luz, durante los primeros instantes posteriores a su liberación.",
+     "enlace": "https://phys.org/news/2026-12-scientists-capture-moments-electron-motion.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-11T20:20+00:00"
+     "fecha": "2026-12-13T22:40+00:00"
     }
    ]
   },
@@ -233,42 +212,35 @@
     "Phys.org",
     "ScienceDaily"
    ],
-   "actualizada": "2026-12-14",
+   "actualizada": "2026-12-15",
    "noticias": [
     {
-     "titulo": "Chandra detecta el par más cercano de agujeros negros supermasivos de los primeros dos mil millones de años",
-     "resumen": "El Observatorio de rayos X Chandra de la NASA identificó el par confirmado más cercano de agujeros negros supermasivos de esa época, separados por 570 años luz. Podrían acabar fusionándose.",
-     "enlace": "https://www.sciencedaily.com/releases/2026/12/261209235644.htm",
-     "fuente": "ScienceDaily",
-     "fecha": "2026-12-13T12:14+00:00"
-    },
-    {
-     "titulo": "El telescopio Roman de la NASA captura más de 10 millones de estrellas en una galaxia vecina",
-     "resumen": "Roman registró estrellas que se iluminan y atenúan de forma rítmica en una galaxia vecina. Al seguir estas variaciones, los astrónomos podrían medir mejor el universo.",
-     "enlace": "https://www.sciencedaily.com/releases/2026/12/261212012810.htm",
-     "fuente": "ScienceDaily",
-     "fecha": "2026-12-13T12:28+00:00"
-    },
-    {
-     "titulo": "Tormentas magnéticas en la gigante roja Mira revelan un mecanismo de dispersión de materia pasado por alto",
-     "resumen": "Fuertes tormentas magnéticas y una gran erupción en la estrella Mira revelan un mecanismo no considerado antes para esparcir los bloques de construcción de estrellas, planetas y vida por la galaxia.",
-     "enlace": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm",
-     "fuente": "ScienceDaily",
-     "fecha": "2026-12-11T11:19+00:00"
-    },
-    {
-     "titulo": "Un pequeño objeto rojo lenteado revela un agujero negro envuelto en capas de gas",
-     "resumen": "Los llamados pequeños puntos rojos son objetos muy rojos y compactos cuya naturaleza se debate. Se sospecha que son agujeros negros rodeados por una densa capa de gas.",
-     "enlace": "https://phys.org/news/2026-12-lensed-red-dot-reveals-black.html",
+     "titulo": "Las primeras imágenes del telescopio Roman muestran el cosmos lejano con un detalle inédito",
+     "resumen": "NASA publicó imágenes del telescopio espacial Nancy Grace Roman que, según el reporte, ofrecen la mejor fotografía de gran angular del universo lejano obtenida hasta ahora.",
+     "enlace": "https://phys.org/news/2026-12-images-nasa-roman-telescope-distant.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-10T12:20+00:00"
+     "fecha": "2026-12-13T22:00+00:00"
     },
     {
-     "titulo": "Una estrella que cruza el disco de gas de un agujero negro podría causar destellos de rayos X recurrentes",
-     "resumen": "Simulaciones numéricas avanzadas sugieren que el paso de una estrella por el disco de gas de un agujero negro explicaría las ráfagas intermitentes de rayos X detectadas desde centros galácticos.",
-     "enlace": "https://phys.org/news/2026-12-star-black-hole-gas-disk.html",
+     "titulo": "Un estallido de rayos gamma inusual desafía la distinción entre estallidos largos y cortos",
+     "resumen": "El estallido GRB 261010A tiene una larga duración que sugiere el colapso de una estrella masiva, pero sus propiedades apuntan a una posible fusión de objetos compactos.",
+     "enlace": "https://phys.org/news/2026-12-unusual-gamma-ray-distinction-short.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-11T14:20+00:00"
+     "fecha": "2026-12-13T14:40+00:00"
+    },
+    {
+     "titulo": "Astrónomos identifican 6.200 nuevos candidatos a asteroides y cometas en datos del Observatorio Rubin",
+     "resumen": "Un programa automatizado revisó millones de observaciones del Observatorio Vera C. Rubin realizadas en un solo mes y permitió agregar 6.200 objetos a la lista de posibles asteroides y cometas nuevos.",
+     "enlace": "https://phys.org/news/2026-12-asteroid-sleuths-prospects-rubin-observatory.html",
+     "fuente": "Phys.org",
+     "fecha": "2026-12-11T21:00+00:00"
+    },
+    {
+     "titulo": "Simulaciones sugieren un planeta de hasta el doble de la masa terrestre más allá de Neptuno",
+     "resumen": "Simulaciones por computador indican que un planeta oculto, denominado Planet X2, podría explicar las órbitas inusuales de objetos helados lejanos. Se trata de una hipótesis aún no confirmada.",
+     "enlace": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm",
+     "fuente": "ScienceDaily",
+     "fecha": "2026-12-14T13:02+00:00"
     }
    ]
   },
@@ -279,42 +251,35 @@
     "Phys.org",
     "ScienceDaily"
    ],
-   "actualizada": "2026-12-14",
+   "actualizada": "2026-12-15",
    "noticias": [
     {
-     "titulo": "Una reacción superficial explica por qué el olivino captura CO₂ más rápido de lo que predicen los modelos",
-     "resumen": "La mineralización de carbono en rocas, como el olivino, reacciona con el CO₂ más rápido en los experimentos que en los modelos. Un proceso en la superficie del mineral explica esa diferencia.",
-     "enlace": "https://phys.org/news/2026-12-surface-reaction-olivine-faster.html",
-     "fuente": "Phys.org",
-     "fecha": "2026-12-11T16:40+00:00"
+     "titulo": "Un modelo computacional cuestiona el efecto inductivo, concepto de química enseñado hace casi un siglo",
+     "resumen": "Un equipo de Australia y Reino Unido usó modelado computacional moderno para cuestionar la explicación tradicional del comportamiento de los electrones en las moléculas, conocida como efecto inductivo. Los libros de texto podrían requerir revisión.",
+     "enlace": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
+     "fuente": "ScienceDaily",
+     "fecha": "2026-12-15T02:53+00:00"
     },
     {
-     "titulo": "Un hidrogel Janus de dos caras prolonga la vida de baterías de zinc al retener el agua donde conviene",
-     "resumen": "En el cátodo el agua mejora el rendimiento, pero en el ánodo corroe el metal. Investigadores de Corea del Sur crearon un hidrogel de dos caras que mantiene el agua en la zona útil.",
-     "enlace": "https://phys.org/news/2026-12-janus-gel-zinc-batteries-longer.html",
+     "titulo": "Reciclar botellas PET puede producir químicos de alto valor e hidrógeno limpio",
+     "resumen": "Un proceso de reciclaje desarrollado por el Imperial College London, con la Universidad de Surrey, transforma botellas plásticas usadas en químicos de alto valor e hidrógeno limpio.",
+     "enlace": "https://phys.org/news/2026-12-bottles-plastic-pet-recycling-yields.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-11T15:00+00:00"
+     "fecha": "2026-12-14T19:40+00:00"
     },
     {
-     "titulo": "Un método basado en luz detecta pesticidas neonicotinoides en alimentos y agua en 15 minutos",
-     "resumen": "Investigadores usaron reacciones químicas que emiten luz para detectar residuos de neonicotinoides. El estudio fue publicado el 11 de diciembre en la revista iScience.",
-     "enlace": "https://phys.org/news/2026-12-based-pesticides-food-minutes.html",
+     "titulo": "Un estado no enhebrado puede controlar el rendimiento de máquinas moleculares tipo rotaxano",
+     "resumen": "Investigadores muestran que un estado no enhebrado influye en el rendimiento de la formación de rotaxanos, moléculas unidas mecánicamente. El Nobel de Química 2016 premió el desarrollo de este tipo de moléculas.",
+     "enlace": "https://phys.org/news/2026-12-rethinking-rotaxane-formation-threaded-state.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-11T16:00+00:00"
+     "fecha": "2026-12-14T17:20+00:00"
     },
     {
-     "titulo": "Una estrategia química permite controlar la orientación magnética en materiales sólidos",
-     "resumen": "La anisotropía magnética determina la dirección preferida de los momentos magnéticos atómicos. Controlar esa orientación es clave para dispositivos de memoria y sensores.",
-     "enlace": "https://phys.org/news/2026-12-chemical-strategy-magnetic-solid-state.html",
+     "titulo": "Un método basado en selenio simplifica la modificación de moléculas complejas para investigación farmacéutica",
+     "resumen": "Químicos de la Universidad de Viena desarrollaron un método que simplifica la preparación de variantes de una misma molécula compleja, usando un reactivo de selenio, para comparar cómo cambios pequeños afectan sus propiedades.",
+     "enlace": "https://phys.org/news/2026-12-selenium-based-method-simpler-complex.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-11T10:00+00:00"
-    },
-    {
-     "titulo": "Químicos de Yale reorientan las señales internas de una enzima al modificar sus subunidades",
-     "resumen": "Los cambios dirigidos entre subunidades alteran la eficiencia y la funcionalidad de la enzima. El hallazgo ofrece un enfoque para personalizar proteínas con fines farmacéuticos y biotecnológicos.",
-     "enlace": "https://phys.org/news/2026-12-enzyme-subunits-rewire.html",
-     "fuente": "Phys.org",
-     "fecha": "2026-12-10T23:20+00:00"
+     "fecha": "2026-12-14T16:20+00:00"
     }
    ]
   },
@@ -326,35 +291,14 @@
     "Phys.org",
     "ScienceDaily"
    ],
-   "actualizada": "2026-12-14",
+   "actualizada": "2026-12-15",
    "noticias": [
     {
-     "titulo": "Combinar dos tipos de celdas solares podría sumar miles de kilómetros anuales a los autos eléctricos",
-     "resumen": "Instalar paneles solares en autos eléctricos podría extender la autonomía entre cargas. El principal obstáculo es el espacio limitado que tienen los vehículos para ubicarlos.",
-     "enlace": "https://techxplore.com/news/2026-12-solar-cells-electric-vehicles-thousands.html",
+     "titulo": "Un aditivo de doble sitio estabiliza celdas solares de perovskita al unir iones de litio",
+     "resumen": "Investigadores describieron un aditivo de doble sitio que estabiliza las celdas solares de perovskita al unir iones de litio. La mayoría de las celdas solares comerciales se basa en silicio, y las de perovskita son una alternativa en estudio.",
+     "enlace": "https://techxplore.com/news/2026-12-dual-site-additive-stabilizes-perovskite.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-12T13:00+00:00"
-    },
-    {
-     "titulo": "Tecnología de celdas solares podría flexibilizar una regla clave en el diseño de fotoelectrodos",
-     "resumen": "Un estudio de HZB muestra que conceptos de los contactos selectivos de carga, usados en fotovoltaica, amplían las opciones para fotoelectrodos de nueva generación.",
-     "enlace": "https://techxplore.com/news/2026-12-solar-cells-loosen-powered-electrodes.html",
-     "fuente": "Phys.org",
-     "fecha": "2026-12-11T19:00+00:00"
-    },
-    {
-     "titulo": "Las necesidades energéticas de los camiones pueden pesar más que los precios de la electricidad y el hidrógeno",
-     "resumen": "Descarbonizar el transporte pesado en Europa y Suecia exige decisiones sobre hidrógeno y baterías. El consumo energético de los camiones puede ser un factor más determinante que sus precios.",
-     "enlace": "https://techxplore.com/news/2026-12-trucks-energy-electricity-hydrogen-prices.html",
-     "fuente": "Phys.org",
-     "fecha": "2026-12-10T16:00+00:00"
-    },
-    {
-     "titulo": "Las emisiones fósiles mundiales bajarían en 2026, pero el aumento por cambio de uso del suelo las eleva",
-     "resumen": "Se espera que las emisiones de combustibles fósiles caigan en 2026, aunque las emisiones por cambio de uso del suelo llevan el total de CO2 más arriba. Las tecnologías limpias en expansión podrían revertir la tendencia.",
-     "enlace": "https://www.sciencedaily.com/releases/2026/12/261208005303.htm",
-     "fuente": "ScienceDaily",
-     "fecha": "2026-12-13T13:10+00:00"
+     "fecha": "2026-12-14T18:20+00:00"
     }
    ]
   },
@@ -366,28 +310,28 @@
     "Robotitus",
     "ScienceDaily"
    ],
-   "actualizada": "2026-12-14",
+   "actualizada": "2026-12-15",
    "noticias": [
     {
-     "titulo": "La IA potencia la imaginación y los humanos preservan la diversidad en tareas creativas",
-     "resumen": "Un estudio halló que humanos e IA aportan fortalezas complementarias en tareas creativas. Trabajando juntos lograron un equilibrio entre creatividad y originalidad que ninguno alcanzó por separado.",
-     "enlace": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm",
+     "titulo": "Cables de fosfuro de niobio conducen mejor la electricidad al reducir su tamaño",
+     "resumen": "Investigadores de Stanford descubrieron que el fosfuro de niobio mejora su conductividad al achicarse, superando al cobre. Podría permitir chips de computador más pequeños, potentes y eficientes en energía.",
+     "enlace": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
      "fuente": "ScienceDaily",
-     "fecha": "2026-12-11T12:54+00:00"
+     "fecha": "2026-12-14T11:31+00:00"
     },
     {
-     "titulo": "Estados Unidos propone controles de exportación para software y equipos de computación cuántica",
-     "resumen": "El Departamento de Comercio de EE. UU. propuso nuevas restricciones de exportación sobre software y ciertos equipos vinculados a la computación cuántica, por razones de seguridad nacional.",
-     "enlace": "https://techxplore.com/news/2026-12-impose-export-quantum-technology.html",
+     "titulo": "La inteligencia artificial está transformando la criptografía y el futuro de la computación",
+     "resumen": "Un experto analiza cómo la inteligencia artificial cambia los fundamentos de la industria y la sociedad, con efectos en la criptografía, la ciencia de codificar información para dificultar su descifrado.",
+     "enlace": "https://techxplore.com/news/2026-12-ai-cryptography-future-colliding-expert.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-12T10:20+00:00"
+     "fecha": "2026-12-14T15:40+00:00"
     },
     {
-     "titulo": "Australia tiene vacíos en sus normas de planificación para centros de datos",
-     "resumen": "Australia tiene unos 165 centros de datos en operación y otros 225 proyectados, sobre todo en el oeste de Sídney y Melbourne. Un nuevo análisis advierte que las normas vigentes limitan la evaluación de sus impactos.",
-     "enlace": "https://techxplore.com/news/2026-12-australia-center-boom-exposes-gaps.html",
+     "titulo": "Centros de datos de IA sin regulación podrían trasladar costos a la población australiana",
+     "resumen": "Un estudio de universidades australianas advierte que el rápido despliegue de centros de datos de IA traslada costos sociales, ambientales y de salud al público, mientras los beneficios van a pocas empresas, en su mayoría extranjeras.",
+     "enlace": "https://techxplore.com/news/2026-12-unregulated-centers-australians.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-07T15:20+00:00"
+     "fecha": "2026-12-07T15:00+00:00"
     }
    ]
   }
