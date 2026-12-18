@@ -1,6 +1,6 @@
 {
- "dia": "2026-12-17",
- "generado": "2026-12-17T09:53-03:00",
+ "dia": "2026-12-18",
+ "generado": "2026-12-18T08:55-03:00",
  "areas": [
   {
    "clave": "climatologia",
@@ -11,35 +11,42 @@
     "Phys.org",
     "ScienceDaily"
    ],
-   "actualizada": "2026-12-17",
+   "actualizada": "2026-12-18",
    "noticias": [
     {
-     "titulo": "Los incendios forestales impulsaron un récord de aumento del CO₂ atmosférico en 2024",
-     "resumen": "Un estudio publicado en Science Advances indica que las emisiones de incendios provocaron un salto récord del CO₂ atmosférico en 2024, el año más cálido registrado, mientras las emisiones fósiles se mantuvieron relativamente estables.",
-     "enlace": "https://phys.org/news/2026-12-wildfires-drove-atmospheric-carbon-dioxide.html",
-     "fuente": "Phys.org",
-     "fecha": "2026-12-16T19:22+00:00"
+     "titulo": "El cambio climático provocará un blanqueamiento masivo y catastrófico de corales en los próximos seis meses",
+     "resumen": "Según Carbon Brief, los arrecifes de coral enfrentarán un evento de blanqueamiento masivo en los próximos seis meses, con daños descritos como catastróficos.",
+     "enlace": "https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months",
+     "fuente": "Carbon Brief",
+     "fecha": "2026-12-16T23:01+00:00"
     },
     {
-     "titulo": "Científicos advierten que los arrecifes de coral están al borde de un nuevo evento de blanqueamiento",
-     "resumen": "Se prevé que un nuevo blanqueamiento global afecte a más del 90% de los arrecifes de coral tropicales, por la combinación del cambio climático y El Niño, que elevan las temperaturas oceánicas.",
-     "enlace": "https://phys.org/news/2026-12-scientists-coral-reefs-brink-event.html",
+     "titulo": "Los sistemas meteorológicos aumentan a nivel mundial la liberación de calor del océano a la atmósfera",
+     "resumen": "Phys.org informa que las zonas donde convergen corrientes cálidas y frías presentan intercambios de calor océano-atmósfera especialmente intensos, un proceso clave en la regulación del clima.",
+     "enlace": "https://phys.org/news/2026-12-weather-ocean-atmosphere-worldwide.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-17T10:21+00:00"
+     "fecha": "2026-12-17T16:20+00:00"
     },
     {
-     "titulo": "Las olas de calor y los caudales bajos de los ríos coinciden cada vez más en partes de Europa",
-     "resumen": "Un estudio del centro GERICS, del Helmholtz-Zentrum Hereon, muestra que los eventos extremos compuestos de calor y bajo nivel de ríos son cada vez más frecuentes en Europa.",
-     "enlace": "https://phys.org/news/2026-12-river-coincide-europe.html",
+     "titulo": "Un fuerte El Niño anticipa un verano más cálido de lo habitual en Australia",
+     "resumen": "La Oficina de Meteorología de Australia estima en más de 80% la probabilidad de temperaturas diurnas y nocturnas sobre el promedio en casi todo el país.",
+     "enlace": "https://phys.org/news/2026-12-el-nio-summer-extreme-energy.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-16T20:20+00:00"
+     "fecha": "2026-12-17T19:00+00:00"
     },
     {
-     "titulo": "Acelerar la protección de la naturaleza podría acortar el tiempo por encima de 1,5 °C de calentamiento",
-     "resumen": "Una investigación indica que mejorar la protección y restauración de la naturaleza, y el manejo de tierras productivas, podría reducir de forma significativa el tiempo que el planeta permanece sobre 1,5 °C.",
-     "enlace": "https://phys.org/news/2026-12-nature-shorten-15c-climate-overshoot.html",
+     "titulo": "Un patrón del Pacífico similar a La Niña se vincula con el crecimiento de incendios en el oeste de EE. UU.",
+     "resumen": "Desde comienzos de los años 1980, el área quemada anualmente por incendios en el oeste de Estados Unidos aumentó más de 300%, según un estudio que la relaciona con cambios en el Pacífico tropical.",
+     "enlace": "https://phys.org/news/2026-12-links-la-nia-pacific-ocean.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-16T21:20+00:00"
+     "fecha": "2026-12-17T18:20+00:00"
+    },
+    {
+     "titulo": "Una gran erupción volcánica al inicio del Younger Dryas se acota con núcleos de hielo de Groenlandia",
+     "resumen": "Investigación de Nature que acota, mediante núcleos de hielo de Groenlandia, una gran erupción volcánica ocurrida al inicio del Younger Dryas.",
+     "enlace": "https://www.nature.com/articles/s41467-026-79916-5",
+     "fuente": "Nature",
+     "fecha": "2026-12-16T00:00+00:00"
     }
    ]
   },
@@ -50,28 +57,14 @@
     "Eos",
     "ScienceDaily"
    ],
-   "actualizada": "2026-12-17",
+   "actualizada": "2026-12-18",
    "noticias": [
     {
-     "titulo": "El Niño persistente está aumentando los casos de dengue en algunas regiones",
-     "resumen": "El dengue, una enfermedad transmitida por mosquitos, se vuelve más frecuente en algunas regiones mientras El Niño se mantiene. El extracto no incluye cifras.",
-     "enlace": "https://eos.org/research-and-developments/in-some-regions-el-nino-is-dramatically-driving-up-dengue-cases",
-     "fuente": "Eos",
-     "fecha": "2026-12-16T17:02+00:00"
-    },
-    {
-     "titulo": "Los cambios en las temporadas de crecimiento modulan el cambio climático",
-     "resumen": "Eos informa que las variaciones en las temporadas de crecimiento influyen en el cambio climático. El extracto disponible no incluye datos adicionales.",
-     "enlace": "https://eos.org/editor-highlights/shifting-growing-seasons-modulate-climate-change",
-     "fuente": "Eos",
-     "fecha": "2026-12-14T18:42+00:00"
-    },
-    {
-     "titulo": "Los paneles solares pueden enfriar tanto los cultivos como a los trabajadores",
-     "resumen": "Eos reporta que los paneles solares pueden reducir la temperatura de cultivos y trabajadores. El extracto disponible no incluye cifras.",
-     "enlace": "https://eos.org/research-spotlights/solar-panels-can-cool-crops-and-workers-chinese",
-     "fuente": "Eos",
-     "fecha": "2026-12-15T14:06+00:00"
+     "titulo": "Granos de arena de dunas podrían revelar la velocidad del viento en el pasado de Marte y la Tierra",
+     "resumen": "Investigadores de Stanford hallaron que el tamaño de los granos de las dunas indica la velocidad de los vientos que las formaron. El hallazgo permitiría reconstruir miles de millones de años de historia climática en la Tierra y en otros planetas.",
+     "enlace": "https://www.sciencedaily.com/releases/2026/12/261202080918.htm",
+     "fuente": "ScienceDaily",
+     "fecha": "2026-12-08T12:49+00:00"
     }
    ]
   },
@@ -82,35 +75,14 @@
     "Nature",
     "ScienceDaily"
    ],
-   "actualizada": "2026-12-17",
+   "actualizada": "2026-12-18",
    "noticias": [
     {
-     "titulo": "El debilitamiento proyectado de la circulación AMOC se vincula a la mezcla numérica",
-     "resumen": "Un artículo de Nature asocia la proyección de debilitamiento de la AMOC con la mezcla numérica de los modelos, más que con la mezcla física. El extracto no incluye cifras.",
-     "enlace": "https://www.nature.com/articles/s41586-026-11446-y",
-     "fuente": "Nature",
-     "fecha": "2026-12-16T00:00+00:00"
-    },
-    {
-     "titulo": "Se identifica un atajo en la circulación de vuelco del Atlántico",
-     "resumen": "Nature publica un hallazgo sobre una vía más corta en la circulación de vuelco del Atlántico. El extracto disponible no incluye detalles adicionales.",
-     "enlace": "https://www.nature.com/articles/s41586-026-11426-2",
-     "fuente": "Nature",
-     "fecha": "2026-12-16T00:00+00:00"
-    },
-    {
-     "titulo": "El calor y el carbono almacenados en el océano podrían llegar a la superficie por una vía más corta",
-     "resumen": "Un artículo de Nature sugiere que el calor y el carbono acumulados en el océano podrían ascender a la superficie mediante una ruta más directa. El extracto no incluye cifras.",
-     "enlace": "https://www.nature.com/articles/d41586-026-03856-9",
-     "fuente": "Nature",
-     "fecha": "2026-12-16T00:00+00:00"
-    },
-    {
-     "titulo": "Adaptar modelos con registros cortos mejora la transferibilidad de pronósticos de marejadas",
-     "resumen": "Un estudio de Nature muestra que adaptar modelos con series de datos cortas mejora sustancialmente su transferibilidad en el pronóstico de marejadas. El extracto no incluye cifras.",
-     "enlace": "https://www.nature.com/articles/s44304-026-00300-w",
-     "fuente": "Nature",
-     "fecha": "2026-12-16T00:00+00:00"
+     "titulo": "Los parques eólicos marinos están redistribuyendo el lecho oceánico del Mar del Norte a gran escala",
+     "resumen": "Los parques eólicos offshore redistribuyen hasta 1,5 millones de toneladas de lodo y carbono asociado al año en el Mar del Norte. Científicos advierten efectos crecientes en los ecosistemas marinos y la estabilidad costera.",
+     "enlace": "https://www.sciencedaily.com/releases/2026/12/261213004712.htm",
+     "fuente": "ScienceDaily",
+     "fecha": "2026-12-17T11:24+00:00"
     }
    ]
   },
@@ -122,35 +94,35 @@
     "Phys.org",
     "ScienceDaily"
    ],
-   "actualizada": "2026-12-17",
+   "actualizada": "2026-12-18",
    "noticias": [
     {
-     "titulo": "Hallan una rampa carbonatada del Ordovícico en Chuzhou, China",
-     "resumen": "Investigadores identificaron una rampa carbonatada del Ordovícico en Chuzhou, provincia de Anhui. El hallazgo cuestiona la idea de que la zona formaba parte de la plataforma de Yangtsé, de aguas someras.",
-     "enlace": "https://phys.org/news/2026-12-distinct-ordovician-carbonate-ramp-china.html",
+     "titulo": "Un sismo de magnitud 5,0 frente a Manhattan Beach mostró cómo el suelo blando redirige las ondas sísmicas",
+     "resumen": "El terremoto del 28 de noviembre, de magnitud 5,0 y con epicentro frente a la costa de California, fue analizado en sus primeros 90 segundos. Los datos muestran cómo el suelo blando modificó la sacudida.",
+     "enlace": "https://phys.org/news/2026-12-seconds-manhattan-beach-quake-soft.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-16T21:20+00:00"
+     "fecha": "2026-12-17T14:20+00:00"
     },
     {
-     "titulo": "El océano profundo comenzó a oxigenarse hace unos 600 millones de años",
-     "resumen": "Un estudio publicado en PNAS muestra, a partir de rocas antiguas del fondo marino, que la oxigenación profunda inició hace unos 600 millones de años, en paralelo al aumento del oxígeno atmosférico.",
-     "enlace": "https://phys.org/news/2026-12-deep-ocean-began-oxygenating-million.html",
+     "titulo": "El clima moldea los ríos excavados en roca más que la tectónica, según un estudio global",
+     "resumen": "Una nueva investigación sugiere que los ríos de lecho rocoso que tallan colinas y montañas están modelados principalmente por el clima y no por la tectónica.",
+     "enlace": "https://phys.org/news/2026-12-climate-bedrock-rivers-tectonics-global.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-16T20:00+00:00"
+     "fecha": "2026-12-17T19:00+00:00"
     },
     {
-     "titulo": "Desprendimiento de roca en la I-64 de Virginia y actualización del deslizamiento en Mount Maunganui",
-     "resumen": "Se informa un desprendimiento de roca en la I-64 de Virginia, cuyo sitio probable del 17 de diciembre de 2026 se identifica con imágenes de Street View, además de una actualización sobre el deslizamiento de Mount Maunganui, en Nueva Zelanda.",
-     "enlace": "https://eos.org/thelandslideblog/mount-maunganui-and-i-64",
-     "fuente": "Eos",
-     "fecha": "2026-12-17T08:21+00:00"
+     "titulo": "Un relato oral tongano sobre piedras lanzadas a un ave gigante lleva a señales de tsunamis pasados",
+     "resumen": "Una historia transmitida por generaciones en Tonga llevó a científicos a hallar evidencias de tsunamis antiguos a lo largo de las costas de Tongatapu.",
+     "enlace": "https://phys.org/news/2026-12-tongan-tale-stones-hurled-giant.html",
+     "fuente": "Phys.org",
+     "fecha": "2026-12-17T19:40+00:00"
     },
     {
-     "titulo": "El sitio MADE en Mississippi revela rutas ocultas de contaminación del agua subterránea",
-     "resumen": "El experimento MADE, en Columbus, Mississippi, usa pozos de muestreo de trazadores para estudiar cómo se dispersan los contaminantes en el subsuelo.",
-     "enlace": "https://eos.org/editors-vox/the-hidden-paths-of-groundwater-pollution",
-     "fuente": "Eos",
-     "fecha": "2026-12-14T20:22+00:00"
+     "titulo": "Un proyecto fotogramétrico mapea los glaciares tropicales de Puncak Jaya, que están por desaparecer",
+     "resumen": "El explorador Klaus Thymann y su equipo usaron fotogrametría para mapear los glaciares tropicales de Puncak Jaya, la montaña más alta de Oceanía, en Indonesia.",
+     "enlace": "https://phys.org/news/2026-12-oceania-eternity-glaciers-ice.html",
+     "fuente": "Phys.org",
+     "fecha": "2026-12-16T02:20+00:00"
     }
    ]
   },
@@ -181,14 +153,14 @@
     "Nature",
     "ScienceDaily"
    ],
-   "actualizada": "2026-12-17",
+   "actualizada": "2026-12-18",
    "noticias": [
     {
-     "titulo": "Explosiones atmosféricas en Venus revelan parte de su historia volcánica",
-     "resumen": "Un estudio de Austin et al. (2026) describe las etapas de la morfología de las cicatrices dejadas por explosiones atmosféricas en Venus. Estas cicatrices aportan información sobre la historia volcánica del planeta.",
-     "enlace": "https://eos.org/research-spotlights/atmospheric-explosions-reveal-venusian-volcanic-history",
-     "fuente": "Eos",
-     "fecha": "2026-12-16T14:07+00:00"
+     "titulo": "Cristales de apatito revelan respuestas volátiles a escala de minutos en procesos del conducto volcánico",
+     "resumen": "Estudio publicado en Nature que utiliza apatito para registrar respuestas de los volátiles a procesos del conducto volcánico a escala de minutos.",
+     "enlace": "https://www.nature.com/articles/s41467-026-79978-5",
+     "fuente": "Nature",
+     "fecha": "2026-12-18T00:00+00:00"
     }
    ]
   },
@@ -200,42 +172,42 @@
     "Phys.org",
     "ScienceDaily"
    ],
-   "actualizada": "2026-12-17",
+   "actualizada": "2026-12-18",
    "noticias": [
     {
-     "titulo": "Confirman superconductividad en hidruros a alta presión cerca del punto de congelación del agua",
-     "resumen": "Investigadores confirmaron superconductividad en hidruros sometidos a alta presión, a temperaturas cercanas al punto de hielo. Este fenómeno suele ocurrir muy por debajo de la temperatura ambiente.",
-     "enlace": "https://phys.org/news/2026-12-superconductivity-high-pressure-hydrides-ice.html",
-     "fuente": "Phys.org",
-     "fecha": "2026-12-16T23:40+00:00"
+     "titulo": "Superconductores alcanzan un hito de temperatura tras décadas sin avances",
+     "resumen": "Un artículo publicado en Nature informa que los superconductores alcanzaron un hito de temperatura tras décadas. El extracto disponible no entrega cifras.",
+     "enlace": "https://www.nature.com/articles/d41586-026-04102-y",
+     "fuente": "Nature",
+     "fecha": "2026-12-16T00:00+00:00"
     },
     {
-     "titulo": "Simulaciones en un supercomputador aclaran si ciertas partículas de la fusión ayudan a mantener el plasma",
-     "resumen": "Un estudio con simulaciones en un supercomputador de última generación analiza si ciertas partículas liberadas por la fusión favorecen o dificultan que la reacción se sostenga. Era una pregunta abierta por décadas.",
-     "enlace": "https://phys.org/news/2026-12-frontier-supercomputer-secret-fusion-plasma.html",
+     "titulo": "Un nuevo estudio muestra contextualidad cuántica a gran escala",
+     "resumen": "Investigadores reportan evidencia experimental de contextualidad cuántica a gran escala, la idea de que el resultado de una medición depende del contexto en que se realiza.",
+     "enlace": "https://phys.org/news/2026-12-quantum-contextuality-large-scale.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-16T20:40+00:00"
+     "fecha": "2026-12-17T14:40+00:00"
     },
     {
-     "titulo": "SuperSUN alcanza la mayor densidad de neutrones ultrafríos registrada hasta hoy",
-     "resumen": "La nueva fuente de neutrones ultrafríos, desarrollada en el Institut Laue-Langevin, alcanza 273 neutrones/cm³. Es la densidad más alta lograda y demostró operación continua con un haz de neutrones fríos.",
-     "enlace": "https://phys.org/news/2026-12-supersun-high-density-source-ultracold.html",
+     "titulo": "La microscopía de efecto túnel revela cuatro efectos de espín acoplados en un altermagneto",
+     "resumen": "Investigadores en China usaron imagen nueva para describir cuatro efectos de simetría de espín acoplados en altermagnetos, materiales descubiertos hace pocos años. El estudio fue publicado en Nature.",
+     "enlace": "https://phys.org/news/2026-12-scanning-tunneling-microscopy-reveals-quadruple.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-16T23:00+00:00"
+     "fecha": "2026-12-17T18:30+00:00"
     },
     {
-     "titulo": "Un equilibrio entre tres capas podría favorecer la superconductividad a alta temperatura",
-     "resumen": "Investigadores proponen que capas separadas lo justo para conservar sus propiedades, pero lo bastante cercanas para interactuar, podrían impulsar la superconductividad a alta temperatura en ciertos materiales.",
-     "enlace": "https://phys.org/news/2026-12-high-temperature-superconductivity-virtuous-cooperation.html",
+     "titulo": "Un avance en frío extremo permite avanzar hacia computadores cuánticos interconectados",
+     "resumen": "Investigadores presentan un avance en enfriamiento extremo para interconectar sistemas cuánticos, necesario para que los computadores cuánticos alcancen un tamaño mayor.",
+     "enlace": "https://phys.org/news/2026-12-extreme-cold-advance-paves-interconnected.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-16T22:00+00:00"
+     "fecha": "2026-12-17T22:00+00:00"
     },
     {
-     "titulo": "La electricidad estática hace que las superficies se deslicen con menos facilidad",
-     "resumen": "Un estudio muestra que la electricidad generada al deslizar dos superficies puede influir en qué tan fácilmente se deslizan entre sí.",
-     "enlace": "https://phys.org/news/2026-12-static-electricity-surfaces-slippery.html",
-     "fuente": "Phys.org",
-     "fecha": "2026-12-16T22:10+00:00"
+     "titulo": "Grafeno con campos magnéticos y voltajes podría captar luz infrarroja que los paneles solares pierden",
+     "resumen": "Investigadores proponen un método para convertir el grafeno en un material más eficiente para captar luz, usando campos magnéticos y voltajes eléctricos. Apunta a la luz infrarroja que el silicio no aprovecha.",
+     "enlace": "https://www.sciencedaily.com/releases/2026/12/261212075343.htm",
+     "fuente": "ScienceDaily",
+     "fecha": "2026-12-17T04:21+00:00"
     }
    ]
   },
@@ -247,42 +219,42 @@
     "Phys.org",
     "ScienceDaily"
    ],
-   "actualizada": "2026-12-17",
+   "actualizada": "2026-12-18",
    "noticias": [
     {
-     "titulo": "Hallan la galaxia prístina más antigua observada, con pistas sobre la formación de las primeras estrellas",
-     "resumen": "Un equipo liderado por Sarah Bosman y Frederick Davies, del Instituto Max Planck de Astronomía, descubrió la galaxia más prístina observada en el universo temprano. Los hallazgos se publicaron en Nature.",
-     "enlace": "https://phys.org/news/2026-12-pristine-galaxy-insights-star-formation.html",
+     "titulo": "La colaboración LIGO-Virgo-KAGRA reporta 490 detecciones de ondas gravitacionales en total",
+     "resumen": "Los resultados de su run de observación más reciente incluyen 100 eventos nuevos, que elevan el total de detecciones a 490. Se publicaron en un catálogo usado por la comunidad científica.",
+     "enlace": "https://phys.org/news/2026-12-ligo-virgo-kagra-gravitational.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-16T16:00+00:00"
+     "fecha": "2026-12-17T17:20+00:00"
     },
     {
-     "titulo": "Nuevo estudio halla la evidencia más clara de la última gran colisión galáctica de la Vía Láctea",
-     "resumen": "Hace unos 11.000 millones de años, la Vía Láctea colisionó con la galaxia Gaia-Sausage-Enceladus. Un estudio publicado en Monthly Notices of the Royal Astronomical Society reporta nueva evidencia de ese evento.",
-     "enlace": "https://phys.org/news/2026-12-clearest-evidence-milky-galactic-firework.html",
-     "fuente": "Phys.org",
-     "fecha": "2026-12-16T17:00+00:00"
-    },
-    {
-     "titulo": "Agujero negro durmiente más pesado conocido podría ser reliquia de la joven Vía Láctea",
-     "resumen": "La mayoría de los agujeros negros de masa estelar de la Vía Láctea absorben material de estrellas compañeras y se detectan por su emisión de rayos X. Este agujero negro inactivo es el más pesado conocido de su tipo.",
-     "enlace": "https://phys.org/news/2026-12-heaviest-black-hole-relic-young.html",
-     "fuente": "Phys.org",
-     "fecha": "2026-12-17T12:40+00:00"
-    },
-    {
-     "titulo": "Detectan una señal de radio inesperada desde una estrella con planetas cercana a la Tierra",
-     "resumen": "Astrónomos observaron GJ 725A, a 11,5 años luz de la Tierra, a 45 megahercios con el telescopio LOFAR. El equipo internacional fue liderado por el instituto neerlandés ASTRON.",
-     "enlace": "https://phys.org/news/2026-12-unexpected-radio-nearest-planet-hosting.html",
-     "fuente": "Phys.org",
-     "fecha": "2026-12-16T17:20+00:00"
-    },
-    {
-     "titulo": "Telescopio Roman de la NASA captura miles de galaxias en una sola imagen de historia cósmica",
-     "resumen": "La imagen muestra galaxias que abarcan miles de millones de años luz, con colisiones cósmicas, galaxias antiguas y distorsiones de la luz causadas por la gravedad.",
-     "enlace": "https://www.sciencedaily.com/releases/2026/12/261212012817.htm",
+     "titulo": "Astrónomos descubren por accidente la galaxia químicamente más primitiva observada hasta ahora",
+     "resumen": "La galaxia contiene casi solo hidrógeno y helio, restos del Big Bang. El hallazgo podría revelar cómo se formaron las primeras estrellas del universo joven.",
+     "enlace": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
      "fuente": "ScienceDaily",
-     "fecha": "2026-12-14T12:54+00:00"
+     "fecha": "2026-12-17T08:16+00:00"
+    },
+    {
+     "titulo": "Astrónomos afirman haber detectado tres exolunas que orbitan un planeta lejano",
+     "resumen": "El hallazgo, publicado en The Astrophysical Journal Letters, aún debe confirmarse. Si se confirma, mostraría que las lunas de planetas no se limitan al Sistema Solar.",
+     "enlace": "https://phys.org/news/2026-12-exomoons-thought-orbit-planets-solar.html",
+     "fuente": "Phys.org",
+     "fecha": "2026-12-18T00:40+00:00"
+    },
+    {
+     "titulo": "Una estrella de más de 13.000 millones de años presenta una mezcla inesperada de elementos",
+     "resumen": "La estrella DESI 1917 fue identificada con telescopios como el VLT de ESO. Contiene menos de una millonésima parte del hierro del Sol.",
+     "enlace": "https://phys.org/news/2026-12-star-billion-years-reveals-unexpected.html",
+     "fuente": "Phys.org",
+     "fecha": "2026-12-18T11:00+00:00"
+    },
+    {
+     "titulo": "Un nuevo modelo estelar explica una galaxia imposible observada por el telescopio JWST",
+     "resumen": "Las observaciones del JWST parecían mostrar una galaxia muy evolucionada en una etapa temprana de la historia del universo. El modelo propuesto ofrece una solución prometedora.",
+     "enlace": "https://phys.org/news/2026-12-stellar-impossible-galaxy.html",
+     "fuente": "Phys.org",
+     "fecha": "2026-12-17T13:40+00:00"
     }
    ]
   },
@@ -293,42 +265,42 @@
     "Phys.org",
     "ScienceDaily"
    ],
-   "actualizada": "2026-12-17",
+   "actualizada": "2026-12-18",
    "noticias": [
     {
-     "titulo": "Hierro y grafito permiten producir amoniaco en condiciones mucho más suaves que el proceso industrial actual",
-     "resumen": "El amoniaco es materia prima de fertilizantes y se considera una fuente de energía prometedora. Investigadores describen un método que lo produce con hierro y grafito en condiciones más moderadas que el proceso Haber-Bosch.",
-     "enlace": "https://phys.org/news/2026-12-iron-graphite-ammonia-milder-conditions.html",
+     "titulo": "Científicos convierten CO₂ del aire en plástico que se endurece al impactar",
+     "resumen": "Un estudio publicado en Science el 17 de diciembre, liderado por Takuzo Aida del RIKEN Center for Emergent Matter Science en Japón, usa CO₂ como bloque de construcción de plásticos a temperatura ambiente.",
+     "enlace": "https://phys.org/news/2026-12-scientists-thin-air-plastic-stiffens.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-16T18:40+00:00"
+     "fecha": "2026-12-17T21:10+00:00"
     },
     {
-     "titulo": "Una capa molecular de oro determina si el oxígeno se reduce a agua o a peróxido de hidrógeno",
-     "resumen": "La reducción del oxígeno es central para las pilas de combustible y la química verde. Si la reacción se detiene a medio camino, produce peróxido de hidrógeno, un químico muy usado como desinfectante.",
-     "enlace": "https://phys.org/news/2026-12-gold-hidden-molecular-coat-oxygen.html",
+     "titulo": "Nanorobots de ARN ganan una armadura química que los protege de las enzimas",
+     "resumen": "Investigadores de la Universidad de Aarhus crearon una versión de nanorobots de ARN con una capa química que evita que las enzimas de la sangre los fragmenten, lo que aumenta su estabilidad en el cuerpo.",
+     "enlace": "https://phys.org/news/2026-12-rna-robot-gains-chemical-armor.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-16T15:00+00:00"
+     "fecha": "2026-12-16T16:20+00:00"
     },
     {
-     "titulo": "Agregar un solo electrón a iones de cobre crea un catalizador que se mantiene estable incluso en agua",
-     "resumen": "Un equipo del DGIST, liderado por el profesor Nak Cheon Jeong, transformó un material poroso sensible al agua (MOF) en un catalizador sólido que puede reutilizarse en reacciones químicas.",
-     "enlace": "https://phys.org/news/2026-12-adding-electron-copper-ions-versatile.html",
+     "titulo": "Un estándar de referencia reúne 14 aminoácidos en una sola solución",
+     "resumen": "El Instituto Coreano de Investigación en Normas y Ciencia (KRISS) desarrolló una solución estándar con 14 aminoácidos en PBS, marcadores clave de nutrición y metabolismo, y ya la distribuye.",
+     "enlace": "https://phys.org/news/2026-12-standard-solution-amino-acids-bottle.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-17T00:40+00:00"
+     "fecha": "2026-12-16T17:10+00:00"
     },
     {
-     "titulo": "Un catalizador de cobalto podría convertir gases del biogás en químicos industriales",
-     "resumen": "El biogás, compuesto principalmente de metano y dióxido de carbono, puede transformarse mediante reformado en gas de síntesis. El estudio propone un catalizador de cobalto para ese proceso.",
-     "enlace": "https://phys.org/news/2026-12-cattle-dung-industrial-chemicals-cobalt.html",
+     "titulo": "Simulaciones revelan la estructura de sales fundidas para reactores nucleares avanzados",
+     "resumen": "Simulaciones en el supercomputador Frontier, validadas con datos espectroscópicos, permiten a investigadores del ORNL describir con la mayor precisión hasta ahora la estructura de las sales fundidas.",
+     "enlace": "https://phys.org/news/2026-12-simulations-reveal-molten-salt-advanced.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-16T20:30+00:00"
+     "fecha": "2026-12-17T19:40+00:00"
     },
     {
-     "titulo": "Un nuevo descubrimiento explica cómo funciona un catalizador de refinación de gasolina muy utilizado",
-     "resumen": "Investigadores de la Universidad de Oklahoma y Phillips 66 describen un hallazgo sobre la producción de combustibles que apoya futuras innovaciones en la refinación de gasolina.",
-     "enlace": "https://phys.org/news/2026-12-widely-gasoline-refining-catalyst.html",
+     "titulo": "Un diseño propone materiales orgánicos luminosos como alternativa a las pinturas con tierras raras",
+     "resumen": "Las pinturas luminosas actuales son inorgánicas y contienen tierras raras, cuya extracción es costosa y tiene impacto ambiental. El nuevo diseño busca materiales orgánicos más eficientes para señalética de emergencia.",
+     "enlace": "https://phys.org/news/2026-12-blueprint-efficient-dark-materials.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-17T00:20+00:00"
+     "fecha": "2026-12-17T21:40+00:00"
     }
    ]
   },
@@ -340,14 +312,28 @@
     "Phys.org",
     "ScienceDaily"
    ],
-   "actualizada": "2026-12-15",
+   "actualizada": "2026-12-18",
    "noticias": [
     {
-     "titulo": "Un aditivo de doble sitio estabiliza celdas solares de perovskita al unir iones de litio",
-     "resumen": "Investigadores describieron un aditivo de doble sitio que estabiliza las celdas solares de perovskita al unir iones de litio. La mayoría de las celdas solares comerciales se basa en silicio, y las de perovskita son una alternativa en estudio.",
-     "enlace": "https://techxplore.com/news/2026-12-dual-site-additive-stabilizes-perovskite.html",
+     "titulo": "Pulsos láser revelan cómo los electrones liberan energía en celdas solares en funcionamiento",
+     "resumen": "Investigadores de Lund usaron pulsos láser ultracortos y la corriente eléctrica de la propia celda para seguir lo que ocurre en los primeros billonésimos de segundo tras absorber luz.",
+     "enlace": "https://techxplore.com/news/2026-12-laser-pulses-reveal-electrons-energy.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-14T18:20+00:00"
+     "fecha": "2026-12-17T20:20+00:00"
+    },
+    {
+     "titulo": "Turbina eólica portátil diseñada para zonas de desastre nace de un proyecto espacial",
+     "resumen": "Investigadores de Uppsala, Victor Mendoza y Hans Bernhoff, desarrollan una turbina que cabe en una caja y se instala rápidamente donde se necesite, tras una consulta del sector espacial.",
+     "enlace": "https://techxplore.com/news/2026-12-mars-turbine-aims-power-disaster.html",
+     "fuente": "Phys.org",
+     "fecha": "2026-12-17T16:00+00:00"
+    },
+    {
+     "titulo": "Cocina mejorada convierte residuos agrícolas en combustible de bajo humo para hogares rurales africanos",
+     "resumen": "Más de 2.000 millones de personas no tienen acceso a cocinas modernas; en zonas rurales al sur del Sahara, más del 45 % cocina con fuego abierto o con estufas de arcilla y carbón.",
+     "enlace": "https://techxplore.com/news/2026-12-cookstove-farm-fuel-rural-african.html",
+     "fuente": "Phys.org",
+     "fecha": "2026-12-17T17:00+00:00"
     }
    ]
   },
@@ -359,28 +345,28 @@
     "Robotitus",
     "ScienceDaily"
    ],
-   "actualizada": "2026-12-17",
+   "actualizada": "2026-12-18",
    "noticias": [
     {
-     "titulo": "Un informe de Metr indica que la IA avanza más rápido de lo esperado",
-     "resumen": "Anthropic usa inteligencia artificial para desarrollar sistemas de IA más potentes, lo que acelera sus avances a un ritmo mucho mayor que el que esperaban muchos especialistas.",
-     "enlace": "https://robotitus.com/un-informe-metr-reporta-que-la-ia-esta-avanzando-mas-rapido-de-lo-pensado/",
-     "fuente": "Robotitus",
-     "fecha": "2026-12-16T23:08+00:00"
-    },
-    {
-     "titulo": "La teoría de juegos podría hacer los autos autónomos más seguros al trabajar en red",
-     "resumen": "Según una investigación de Virginia Tech, vehículos autónomos conectados entre sí pueden recibir recompensas por ayudarse a mantener una velocidad deseada y optimizar incorporaciones.",
-     "enlace": "https://techxplore.com/news/2026-12-game-theory-cars-safer.html",
+     "titulo": "Una falla en la nube de Microsoft interrumpe servicios en todo el mundo y expone la fragilidad de la infraestructura digital",
+     "resumen": "Una falla en la infraestructura de nube Azure de Microsoft afectó servicios en todo el mundo el 13 de diciembre de 2026. Al día siguiente, la aerolínea IndiGo canceló 287 vuelos.",
+     "enlace": "https://techxplore.com/news/2026-12-tech-failures-inevitable-disruptions-dont.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-16T18:10+00:00"
+     "fecha": "2026-12-17T16:20+00:00"
     },
     {
-     "titulo": "Investigadores de Sharjah crean una IA que detecta uranio enriquecido",
-     "resumen": "Científicos de la Universidad de Sharjah, en Emiratos Árabes Unidos, desarrollaron un sistema de inteligencia artificial que estima con gran precisión el enriquecimiento del uranio e identifica distintos tipos de material nuclear.",
-     "enlace": "https://robotitus.com/nuevo-modelo-de-ia-logra-detectar-uranio-enriquecido/",
-     "fuente": "Robotitus",
-     "fecha": "2026-12-17T03:34+00:00"
+     "titulo": "La internet cuántica se acerca y tendrá funciones propias que justifican su desarrollo",
+     "resumen": "El artículo describe qué hará la internet cuántica y por qué se necesita, a partir de la transformación que la internet actual ha producido en tres décadas.",
+     "enlace": "https://techxplore.com/news/2026-12-quantum-internet.html",
+     "fuente": "Phys.org",
+     "fecha": "2026-12-17T15:00+00:00"
+    },
+    {
+     "titulo": "Una técnica de proyección dinámica mantiene colores y texturas alineados sobre objetos en movimiento",
+     "resumen": "La proyección mapeada dinámica ajusta las imágenes proyectadas para seguir a un objeto que se desplaza, manteniendo sus colores y texturas originales.",
+     "enlace": "https://techxplore.com/news/2026-12-dynamic-technique-textures-aligned.html",
+     "fuente": "Phys.org",
+     "fecha": "2026-12-17T17:40+00:00"
     }
    ]
   }
