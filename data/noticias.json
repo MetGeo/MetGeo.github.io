@@ -1,6 +1,6 @@
 {
- "dia": "2026-12-22",
- "generado": "2026-12-22T08:51-03:00",
+ "dia": "2026-12-23",
+ "generado": "2026-12-23T10:33-03:00",
  "areas": [
   {
    "clave": "climatologia",
@@ -11,28 +11,42 @@
     "Phys.org",
     "ScienceDaily"
    ],
-   "actualizada": "2026-12-22",
+   "actualizada": "2026-12-23",
    "noticias": [
     {
-     "titulo": "Inundaciones en Ecuador y Tanzania y sequía en Fiji ilustran el impacto del El Niño récord",
-     "resumen": "Inundaciones mortales en Ecuador y Tanzania, una emergencia por sequía en Fiji y calor inusual en Tailandia se asocian a este El Niño récord, según Phys.org.",
-     "enlace": "https://phys.org/news/2026-12-el-nio-impacts-world-week.html",
-     "fuente": "Phys.org",
-     "fecha": "2026-12-22T07:40+00:00"
+     "titulo": "La intensificación de ciclones tropicales aumentó en la última década por el calentamiento oceánico",
+     "resumen": "Un estudio publicado en Nature vincula el aumento reciente en la intensificación de ciclones tropicales con el rápido calentamiento de la capa superior del océano.",
+     "enlace": "https://www.nature.com/articles/s41612-026-01686-0",
+     "fuente": "Nature",
+     "fecha": "2026-12-23T00:00+00:00"
     },
     {
-     "titulo": "La pérdida de hielo marino antártico reconfigura los ecosistemas marinos y la pesca de kril",
-     "resumen": "La pérdida de hielo marino en la Antártida altera los ecosistemas marinos mientras la pesquería de kril se desplaza, con efectos sobre la regulación climática global.",
-     "enlace": "https://phys.org/news/2026-12-antarctic-sea-ice-loss-reshapes.html",
+     "titulo": "El Niño alcanzaría su máximo en enero y se mantendría intenso durante los próximos tres meses",
+     "resumen": "La Organización Meteorológica Mundial prevé que El Niño llegue a su máximo en enero y advierte que el fenómeno seguirá muy intenso en los próximos tres meses.",
+     "enlace": "https://phys.org/news/2026-12-el-nio-peak-january-stay.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-21T15:00+00:00"
+     "fecha": "2026-12-22T15:09+00:00"
     },
     {
-     "titulo": "La deforestación amazónica puede aumentar la lluvia local pero reducirla en áreas más extensas",
-     "resumen": "Los árboles liberan humedad a la atmósfera y parte de ella cae como lluvia cerca o lejos; la deforestación altera ese ciclo del agua, según Phys.org.",
-     "enlace": "https://phys.org/news/2026-12-amazon-deforestation-locally-larger-areas.html",
+     "titulo": "Las olas de calor récord pueden predecirse hasta con un año de anticipación según un nuevo estudio",
+     "resumen": "Un nuevo estudio muestra que los eventos de calor extremo que superan los registros históricos pueden anticiparse hasta doce meses antes, con impactos en salud, ecosistemas y cultivos.",
+     "enlace": "https://phys.org/news/2026-12-events-year-advance.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-21T18:20+00:00"
+     "fecha": "2026-12-22T21:40+00:00"
+    },
+    {
+     "titulo": "Los tornados en Estados Unidos podrían aumentar cerca de 30% hacia mitad de siglo bajo altas emisiones",
+     "resumen": "Una simulación climática proyecta un aumento promedio de 30% en la ocurrencia de tornados en 2040–2059, con más tormentas en el sureste de Estados Unidos.",
+     "enlace": "https://phys.org/news/2026-12-tornadoes-frequent-midcentury-high-emissions.html",
+     "fuente": "Phys.org",
+     "fecha": "2026-12-23T00:20+00:00"
+    },
+    {
+     "titulo": "Varias ciudades canadienses han recibido bastante menos nieve de lo habitual en este invierno",
+     "resumen": "Un análisis muestra que muchas ciudades de Canadá registran menos nieve que lo usual, pese a las nevadas intensas recientes en Newfoundland, Alberta, Saskatchewan y Nova Scotia.",
+     "enlace": "https://phys.org/news/2026-12-canada-hidden-drought-winter-great.html",
+     "fuente": "Phys.org",
+     "fecha": "2026-12-23T13:20+00:00"
     }
    ]
   },
@@ -68,14 +82,35 @@
     "Nature",
     "ScienceDaily"
    ],
-   "actualizada": "2026-12-22",
+   "actualizada": "2026-12-23",
    "noticias": [
     {
-     "titulo": "Agua salada transforma tierras agrícolas costeras en marismas casi al doble de rápido que los bosques",
-     "resumen": "Investigadores hallaron que la intrusión de agua salada, asociada al aumento del nivel del mar, convierte cultivos costeros en marismas casi al doble de la tasa observada en bosques.",
-     "enlace": "https://www.sciencedaily.com/releases/2026/12/261213035457.htm",
-     "fuente": "ScienceDaily",
-     "fecha": "2026-12-19T15:04+00:00"
+     "titulo": "La corriente de Kuroshio se reorganiza lentamente hacia la costa a lo largo de tres décadas",
+     "resumen": "Un estudio publicado en Nature documenta una reorganización lenta de la corriente de Kuroshio hacia la costa, observada a lo largo de tres décadas.",
+     "enlace": "https://www.nature.com/articles/s43247-026-04343-9",
+     "fuente": "Nature",
+     "fecha": "2026-12-21T00:00+00:00"
+    },
+    {
+     "titulo": "Primeros registros acústicos de mamíferos marinos en el océano Ártico central a 85° N",
+     "resumen": "Un estudio presenta los primeros antecedentes sobre el paisaje sonoro del océano Ártico central y la presencia acústica de especies de mamíferos marinos a 85° N.",
+     "enlace": "https://www.nature.com/articles/s44384-026-00089-y",
+     "fuente": "Nature",
+     "fecha": "2026-12-22T00:00+00:00"
+    },
+    {
+     "titulo": "Modelo satelital de paisajes marinos permite caracterizar la biogeografía de fitoplancton y zooplancton",
+     "resumen": "El estudio escala observaciones de plancton con paisajes marinos dinámicos derivados de satélite para caracterizar su biogeografía frente al suroeste de Florida, EE. UU.",
+     "enlace": "https://www.nature.com/articles/s41598-026-84722-6",
+     "fuente": "Nature",
+     "fecha": "2026-12-22T00:00+00:00"
+    },
+    {
+     "titulo": "Arrecifes de coral pueden actuar como sumideros de carbono azul según datos de sedimentos",
+     "resumen": "Un estudio publicado en Nature usa el carbono orgánico de los sedimentos como evidencia de que los arrecifes de coral pueden funcionar como sumideros de carbono azul.",
+     "enlace": "https://www.nature.com/articles/s43247-026-04347-5",
+     "fuente": "Nature",
+     "fecha": "2026-12-23T00:00+00:00"
     }
    ]
   },
@@ -87,35 +122,35 @@
     "Phys.org",
     "ScienceDaily"
    ],
-   "actualizada": "2026-12-22",
+   "actualizada": "2026-12-23",
    "noticias": [
     {
-     "titulo": "Sedimentos bajo el hielo de Groenlandia revelan un gran retroceso de la capa de hielo en un periodo cálido",
-     "resumen": "Sedimentos de 416.000 años enterrados bajo una antigua base militar secreta de Estados Unidos muestran que la capa de hielo retrocedió cuando los veranos eran 4,7 °C más cálidos que hoy.",
-     "enlace": "https://www.sciencedaily.com/releases/2026/12/261219011221.htm",
-     "fuente": "ScienceDaily",
-     "fecha": "2026-12-20T14:22+00:00"
+     "titulo": "Un deslizamiento de lodo en los Andes peruanos deja al menos 31 muertos ligado a El Niño",
+     "resumen": "Al menos 31 personas murieron tras un aluvión de lodo que arrastró varios vehículos en una carretera de los Andes peruanos. Es el segundo desastre de este tipo en cinco días, según el gobierno.",
+     "enlace": "https://phys.org/news/2026-12-dead-peru-mudslide-linked-el.html",
+     "fuente": "Phys.org",
+     "fecha": "2026-12-23T06:50+00:00"
     },
     {
-     "titulo": "Restaurar la conexión de los ríos con sus llanuras de inundación podría frenar el hundimiento de los deltas",
-     "resumen": "El terreno de los deltas fluviales de Estados Unidos se hunde, agravado por la subida del nivel del mar. Una investigación de UC Riverside sostiene que esta solución tendría un efecto en cadena.",
-     "enlace": "https://phys.org/news/2026-12-reconnecting-rivers-floodplains-rebuild-deltas.html",
+     "titulo": "Un desprendimiento de hielo y roca en Nepal provocó una inundación y advierte sobre laderas inestables",
+     "resumen": "El 26 de agosto de 2026, hielo y roca se desprendieron de un glaciar en la cordillera Langtang y cayeron al río Lhende Khola, en China, generando una crecida que cruzó de vuelta a Nepal.",
+     "enlace": "https://phys.org/news/2026-12-nepal-deadly-himalayan-valleys-unstable.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-18T17:40+00:00"
+     "fecha": "2026-12-22T21:30+00:00"
     },
     {
-     "titulo": "Una perspectiva científica sostiene que la oxigenación de la Tierra fue una cuestión de sobrevivir antes que prosperar",
-     "resumen": "Hace miles de millones de años surgieron en los océanos microorganismos capaces de producir oxígeno por fotosíntesis, pero la atmósfera no fue rica en oxígeno de inmediato.",
-     "enlace": "https://phys.org/news/2026-12-surviving-perspective-earth-oxygenation.html",
+     "titulo": "Miles de sismos sacudieron Santorini entre enero y marzo de 2025 y Grecia declaró estado de emergencia",
+     "resumen": "Entre enero y marzo de 2025, cientos de sismos fueron lo bastante fuertes como para que residentes y turistas huyeran de la isla. Grecia declaró estado de emergencia.",
+     "enlace": "https://phys.org/news/2026-12-seismic-story-thousands-earthquakes-shook.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-19T23:20+00:00"
+     "fecha": "2026-12-22T16:20+00:00"
     },
     {
-     "titulo": "Las plataformas de hielo de la Antártida podrían fluir algo más rápido de lo que se creía",
-     "resumen": "Las plataformas de hielo se deforman lentamente bajo su propio peso, proceso llamado fluencia. Esta deformación es uno de los factores que controlan la velocidad con que el hielo avanza hacia el océano.",
-     "enlace": "https://phys.org/news/2026-12-salty-depths-ice-shelves-bit.html",
-     "fuente": "Phys.org",
-     "fecha": "2026-12-21T15:40+00:00"
+     "titulo": "Dos periodos de crecimiento de montañas coincidieron con alzas importantes del oxígeno atmosférico",
+     "resumen": "Un nuevo estudio vincula dos aumentos en la formación de montañas, incluido el de la Western Gneiss Region de Noruega, con alzas importantes del oxígeno atmosférico en la Tierra.",
+     "enlace": "https://eos.org/articles/ancient-mountain-growth-spurts-may-have-sparked-complex-life",
+     "fuente": "Eos",
+     "fecha": "2026-12-22T14:12+00:00"
     }
    ]
   },
@@ -179,35 +214,42 @@
     "Phys.org",
     "ScienceDaily"
    ],
-   "actualizada": "2026-12-22",
+   "actualizada": "2026-12-23",
    "noticias": [
     {
-     "titulo": "El Telescopio del Polo Sur elabora el mapa más preciso hasta hoy de la materia distribuida en el universo",
-     "resumen": "Usando luz antigua del Big Bang, los científicos crearon su mapa más sensible de cómo se distribuye la materia en el universo. Podría aportar información sobre materia oscura, partículas misteriosas y los primeros instantes cósmicos.",
-     "enlace": "https://www.sciencedaily.com/releases/2026/12/261215010432.htm",
+     "titulo": "Agujeros negros supermasivos podrían ser expulsados de sus galaxias tras colisiones cósmicas",
+     "resumen": "Astrónomos que analizaron cerca de 100.000 cuásares hallaron indicios de que la fusión de dos agujeros negros puede expulsarlos del centro de su galaxia, por ondas gravitacionales emitidas de forma desigual.",
+     "enlace": "https://www.sciencedaily.com/releases/2026/12/261213035426.htm",
      "fuente": "ScienceDaily",
-     "fecha": "2026-12-19T14:39+00:00"
+     "fecha": "2026-12-22T13:00+00:00"
     },
     {
-     "titulo": "Un enfoque matemático inspirado en imágenes médicas permitiría explorar el interior del protón",
-     "resumen": "El interior del protón contiene dos quarks up, un quark down, pares quark-antiquark y gluones. El artículo propone un método matemático, inspirado en la imagenología médica, para escanear esa estructura.",
-     "enlace": "https://phys.org/news/2026-12-scan-proton-mathematical-approach-medical.html",
+     "titulo": "Primera medición del flujo de bariones con encanto revela cómo se unen los quarks al enfriarse el plasma",
+     "resumen": "En el Gran Colisionador de Hadrones del CERN, colisiones de núcleos de plomo producen un plasma de quarks y gluones. La primera medición del flujo de bariones con encanto aporta pistas sobre su enfriamiento.",
+     "enlace": "https://phys.org/news/2026-12-charm-baryon-clues-quarks-plasma.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-21T16:00+00:00"
+     "fecha": "2026-12-22T20:50+00:00"
     },
     {
-     "titulo": "Un láser miniaturizado en un chip combina gran precisión con amplio rango de sintonización",
-     "resumen": "Investigadores de la Universidad Tecnológica de Chalmers, en Suecia, desarrollaron un sistema láser en chip que combina excepcional precisión con gran flexibilidad.",
-     "enlace": "https://phys.org/news/2026-12-tiny-laser-chip-extreme-precision.html",
+     "titulo": "Un estudio explica la lentitud de la desintegración beta del potasio-54 en el FRIB",
+     "resumen": "Las desintegraciones nucleares que ayudan a formar oro y platino ocurren más lento de lo previsto por la teoría. Físicos de la UT usaron nuevos cálculos teóricos y herramientas del FRIB de la Universidad Estatal de Míchigan.",
+     "enlace": "https://phys.org/news/2026-12-mystery-beta-decays-curious-case.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-21T19:30+00:00"
+     "fecha": "2026-12-22T16:40+00:00"
     },
     {
-     "titulo": "Un chip fotónico de silicio convierte la longitud de onda de la luz mediante señales eléctricas",
-     "resumen": "Investigadores de la Universidad Tecnológica de Nanyang, en Singapur, diseñaron un chip de unas decenas de micrómetros que controla eléctricamente la conversión de luz entre longitudes de onda.",
-     "enlace": "https://phys.org/news/2026-12-scientists-electrically-programmable-conversion-chip.html",
+     "titulo": "Tres cristales temporales en un chip se sincronizan y oscilan con un mismo ritmo",
+     "resumen": "Un cristal temporal es materia que oscila de forma estable sin que nada la impulse a ese ritmo. Investigadores del PDI y del CAB-IB lograron que tres de ellos se acoplen en un mismo chip.",
+     "enlace": "https://phys.org/news/2026-12-crystals-chip-rhythm.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-21T18:00+00:00"
+     "fecha": "2026-12-22T23:20+00:00"
+    },
+    {
+     "titulo": "Cristales líquidos podrían ayudar a construir computadoras más eficientes en energía",
+     "resumen": "Un equipo de físicos liderado por Ivan Smalyukh, de CU Boulder, descubrió que los cristales líquidos, usados en pantallas, podrían aplicarse de una forma nueva para hacer más eficientes las computadoras.",
+     "enlace": "https://phys.org/news/2026-12-phase-century-energy-efficient.html",
+     "fuente": "Phys.org",
+     "fecha": "2026-12-22T22:00+00:00"
     }
    ]
   },
@@ -219,35 +261,35 @@
     "Phys.org",
     "ScienceDaily"
    ],
-   "actualizada": "2026-12-22",
+   "actualizada": "2026-12-23",
    "noticias": [
     {
-     "titulo": "Los misteriosos Little Red Dots de Webb podrían ser cúmulos globulares en formación",
-     "resumen": "Astrónomos proponen que estos objetos detectados por James Webb serían cúmulos globulares en formación, alimentados por estrellas extraordinariamente masivas. Esto podría explicar su aparente desaparición.",
-     "enlace": "https://www.sciencedaily.com/releases/2026/12/261219225145.htm",
-     "fuente": "ScienceDaily",
-     "fecha": "2026-12-21T11:10+00:00"
+     "titulo": "Identifican 352 candidatos a agujeros negros supermasivos emisores de radio en el universo temprano",
+     "resumen": "Los candidatos se ubican entre 800 millones y 1.600 millones de años después del Big Bang. Se identificaron combinando imágenes ópticas profundas del Telescopio Subaru con observaciones de radio.",
+     "enlace": "https://phys.org/news/2026-12-hundreds-radio-loud-supermassive-black.html",
+     "fuente": "Phys.org",
+     "fecha": "2026-12-22T18:20+00:00"
     },
     {
-     "titulo": "Un nuevo sondeo de radio revela regiones lejanas del universo nunca antes vistas",
-     "resumen": "Un equipo internacional liderado por la Universidad de Durham publicó más de 4.000 imágenes de radio de alta resolución, con una nitidez 20 veces mayor que antes.",
-     "enlace": "https://phys.org/news/2026-12-radio-survey-reveals-distant-universe.html",
+     "titulo": "Dos galaxias masivas dejaron de formar estrellas menos de mil millones de años después del Big Bang",
+     "resumen": "El Telescopio Espacial James Webb encontró que algunas galaxias tempranas ya no forman estrellas, mientras otras las forman intensamente pocos cientos de millones de años después del Big Bang.",
+     "enlace": "https://phys.org/news/2026-12-massive-galaxies-stars-billion-years.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-21T19:20+00:00"
+     "fecha": "2026-12-23T13:00+00:00"
     },
     {
-     "titulo": "La observación directa de exoplanetas entra en una nueva era",
-     "resumen": "Se han detectado más de 6.000 exoplanetas, pero menos del 1% han sido observados directamente. Las primeras observaciones en cielo con PLACID marcan el inicio de esta nueva etapa.",
-     "enlace": "https://phys.org/news/2026-12-revolution-exoplanet-imaging.html",
+     "titulo": "Astrónomos descubren un sistema de púlsar con una órbita inusualmente alargada",
+     "resumen": "Los púlsares son remanentes densos de estrellas masivas que emiten haces de radiación detectables como pulsos al girar. El hallazgo corresponde a un sistema con órbita inusualmente alargada.",
+     "enlace": "https://phys.org/news/2026-12-astronomers-pulsar-unusually-elongated-orbit.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-21T15:20+00:00"
+     "fecha": "2026-12-21T12:40+00:00"
     },
     {
-     "titulo": "Una nova rara de la Vía Láctea estalla dos veces en menos de una década",
-     "resumen": "Astrónomos descubrieron una explosión repetitiva llamada AT 2026lck en un sistema estelar de la Vía Láctea. Erupcionó en 2017 y nuevamente en 2026.",
-     "enlace": "https://phys.org/news/2026-12-rare-milky-nova-erupts-decade.html",
+     "titulo": "Euclid identifica 10 posibles nuevos flujos estelares en el halo de la Vía Láctea",
+     "resumen": "Un flujo estelar es una traza larga y delgada de estrellas arrancadas por la gravedad de una galaxia grande a una pequeña o a un cúmulo globular que orbita. Se identificaron 10 nuevos candidatos.",
+     "enlace": "https://phys.org/news/2026-12-euclid-stellar-streams-milky-halo.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-21T17:40+00:00"
+     "fecha": "2026-12-22T13:00+00:00"
     }
    ]
   },
@@ -258,42 +300,42 @@
     "Phys.org",
     "ScienceDaily"
    ],
-   "actualizada": "2026-12-22",
+   "actualizada": "2026-12-23",
    "noticias": [
     {
-     "titulo": "Científicos capturan reacciones que revelan cómo se descomponen los PFAS bajo calor extremo",
-     "resumen": "Investigadores registraron reacciones químicas que antes eran difíciles de observar y que muestran cómo las sustancias PFAS se rompen a altas temperaturas. El hallazgo podría mejorar su destrucción, reduciendo subproductos dañinos, consumo de energía y costos de tratamiento.",
-     "enlace": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm",
-     "fuente": "ScienceDaily",
-     "fecha": "2026-12-20T12:30+00:00"
-    },
-    {
-     "titulo": "Un catalizador de titanio descompone poliéster de botellas y ropa en productos químicos reutilizables",
-     "resumen": "Investigadores desarrollaron un método catalítico que convierte poliésteres, como el PET, usando alcoholes. Puede aplicarse al reciclaje químico y al upcycling de residuos textiles y plásticos.",
-     "enlace": "https://phys.org/news/2026-12-titanium-catalyst-polyester-bottles-reusable.html",
+     "titulo": "Un catalizador programado a nivel molecular convierte nitrato en amoníaco",
+     "resumen": "El nitrato, presente en la contaminación por fertilizantes y procesos industriales, puede transformarse en amoníaco, insumo clave de fertilizantes y de la industria química.",
+     "enlace": "https://phys.org/news/2026-12-metal-molecularly-catalyst-nitrate-ammonia.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-22T00:20+00:00"
+     "fecha": "2026-12-23T03:00+00:00"
     },
     {
-     "titulo": "Un avance en la producción eléctrica de amoníaco podría reducir las emisiones de fertilizantes",
-     "resumen": "La producción de amoníaco consume cerca del 1,4 % de la energía mundial y genera alrededor del 2 % de las emisiones globales de gases de efecto invernadero cada año.",
-     "enlace": "https://phys.org/news/2026-12-advance-electric-ammonia-production-fertilizer.html",
+     "titulo": "Un proceso a temperatura ambiente convierte azufre excedente en polímeros sin catalizador",
+     "resumen": "El azufre, subproducto de la refinación de petróleo, tiene un excedente de unos 7 millones de toneladas métricas al año. El método evita catalizadores y se realiza a temperatura ambiente.",
+     "enlace": "https://phys.org/news/2026-12-room-temperature-surplus-sulfur-polymers.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-21T23:40+00:00"
+     "fecha": "2026-12-23T05:00+00:00"
     },
     {
-     "titulo": "Combinar dos elementos activa la superficie inactiva de un catalizador atómicamente delgado",
-     "resumen": "El catalizador acelera la formación de hidrógeno gas a partir de iones de hidrógeno. Se busca una alternativa más barata que el platino, un material raro y costoso, usando una familia de materiales distinta.",
-     "enlace": "https://phys.org/news/2026-12-elements-idle-surface-atomically-thin.html",
+     "titulo": "Un catalizador de aluminio permite fabricar plásticos con azufre de cadenas más largas y reciclables",
+     "resumen": "Investigadores de la Universidad de Bayreuth y del KIT usaron un catalizador de aluminio para obtener polímeros con azufre de cadenas largas, más aptos para aplicaciones industriales.",
+     "enlace": "https://phys.org/news/2026-12-aluminum-catalyst-unusually-chains-recyclable.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-22T00:20+00:00"
+     "fecha": "2026-12-23T03:20+00:00"
     },
     {
-     "titulo": "Hallan una forma mejor de fabricar materiales que brillan en la oscuridad sin tierras raras",
-     "resumen": "Investigadores descubrieron los mecanismos moleculares para crear materiales orgánicos luminosos más eficientes y duraderos, sin usar elementos de tierras raras. El avance podría dar lugar a materiales brillantes personalizables para seguridad y detección.",
-     "enlace": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
-     "fuente": "ScienceDaily",
-     "fecha": "2026-12-21T04:01+00:00"
+     "titulo": "Químicos usan un molino de bolas para sintetizar amidas de forma más rápida y sostenible",
+     "resumen": "Las amidas forman el esqueleto de las proteínas y están presentes en fármacos y materiales funcionales. El método con molino de bolas busca una síntesis más eficiente y sostenible.",
+     "enlace": "https://phys.org/news/2026-12-chemists-ball-mill-amide-synthesis.html",
+     "fuente": "Phys.org",
+     "fecha": "2026-12-22T18:20+00:00"
+    },
+    {
+     "titulo": "Moléculas entrelazadas forman arquitecturas tridimensionales con forma de trenzado",
+     "resumen": "Inspiradas en las artesanías trenzadas, estas estructuras moleculares se ensamblan a partir de torus links y podrían ofrecer cavidades huecas y rigidez mecánica.",
+     "enlace": "https://phys.org/news/2026-12-modular-giant-braided-molecular-architectures.html",
+     "fuente": "Phys.org",
+     "fecha": "2026-12-23T13:00+00:00"
     }
    ]
   },
@@ -305,35 +347,21 @@
     "Phys.org",
     "ScienceDaily"
    ],
-   "actualizada": "2026-12-22",
+   "actualizada": "2026-12-23",
    "noticias": [
     {
-     "titulo": "Electrodos de aleación de alta entropía se reconfiguran durante la electrólisis del agua",
-     "resumen": "Investigadores de IMDEA Materials demostraron que estos electrodos adaptan su superficie en operación, logrando una evolución de oxígeno eficiente y muy durable en condiciones industrialmente relevantes.",
-     "enlace": "https://techxplore.com/news/2026-12-reconstructing-high-entropy-alloy-electrodes.html",
+     "titulo": "Un aditivo de doble sitio estabiliza celdas solares de perovskita al unir iones de litio",
+     "resumen": "Las celdas solares de perovskita, una alternativa al silicio, ganan estabilidad con un aditivo que se une a los iones de litio. Los investigadores estudian su potencial para reducir las emisiones del sector energético.",
+     "enlace": "https://techxplore.com/news/2026-12-dual-site-additive-stabilizes-perovskite.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-21T19:00+00:00"
+     "fecha": "2026-12-14T18:20+00:00"
     },
     {
-     "titulo": "Una aleación con recubrimiento protector extrae hidrógeno de mezclas gaseosas y lo almacena directamente",
-     "resumen": "La purificación y el almacenamiento siguen siendo los principales costos del hidrógeno como fuente de energía limpia. La nueva aleación extrae el hidrógeno de mezclas gaseosas y lo almacena directamente.",
-     "enlace": "https://techxplore.com/news/2026-12-coating-alloy-hydrogen-gas-mixtures.html",
+     "titulo": "Ingenieros usan IA para reducir el desgaste en la producción de hidrógeno verde",
+     "resumen": "El hidrógeno producido con electricidad limpia podría descarbonizar sectores de alto nivel de emisiones, como el transporte, la siderurgia y la producción de fertilizantes.",
+     "enlace": "https://techxplore.com/news/2026-12-ai-green-hydrogen-production.html",
      "fuente": "Phys.org",
-     "fecha": "2026-12-21T16:00+00:00"
-    },
-    {
-     "titulo": "Investigador usa reacciones parasitarias para diseñar una batería de mayor voltaje",
-     "resumen": "El profesor David Kwabi aprovecha procesos electroquímicos que normalmente se buscan minimizar en las baterías. Los resultados se publicaron en ACS Energy Letters.",
-     "enlace": "https://techxplore.com/news/2026-12-battery-parasitic-reactions.html",
-     "fuente": "Phys.org",
-     "fecha": "2026-12-21T18:40+00:00"
-    },
-    {
-     "titulo": "Beneficios de resiliencia de la electrificación dependen de cómo los mercados eléctricos transmiten precios del gas",
-     "resumen": "Un nuevo estudio analiza si reemplazar combustibles fósiles por electricidad reduce la vulnerabilidad de Europa a choques de precios del petróleo, el gas y el carbono.",
-     "enlace": "https://techxplore.com/news/2026-12-electrification-benefits-terms-resilience-power.html",
-     "fuente": "Phys.org",
-     "fecha": "2026-12-21T12:20+00:00"
+     "fecha": "2026-12-22T20:20+00:00"
     }
    ]
   },
@@ -345,21 +373,14 @@
     "Robotitus",
     "ScienceDaily"
    ],
-   "actualizada": "2026-12-22",
+   "actualizada": "2026-12-23",
    "noticias": [
     {
-     "titulo": "Un amplificador de microondas de diamante podría potenciar los computadores cuánticos",
-     "resumen": "Científicos desarrollaron un amplificador de microondas basado en diamante que aumenta señales débiles más de 1.000 veces con muy poco ruido. La tecnología, inventada antes del láser, apunta a un gran desafío de la computación cuántica.",
-     "enlace": "https://www.sciencedaily.com/releases/2026/12/261215010444.htm",
+     "titulo": "Científicos crean una computadora viva con bacterias que se vuelve más potente al crecer",
+     "resumen": "La computadora usa bacterias de rápida multiplicación para explorar simultáneamente numerosas posibilidades matemáticas, con bastantes menos recursos que las computadoras convencionales.",
+     "enlace": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
      "fuente": "ScienceDaily",
-     "fecha": "2026-12-19T14:11+00:00"
-    },
-    {
-     "titulo": "Una herramienta de IA podría detectar señales tempranas de Alzheimer al analizar el habla",
-     "resumen": "Investigadores desarrollan un sistema de cribado con IA que identifica cambios cognitivos sutiles analizando cómo habla una persona, en menos de un minuto y años antes de los métodos convencionales.",
-     "enlace": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
-     "fuente": "ScienceDaily",
-     "fecha": "2026-12-18T12:53+00:00"
+     "fecha": "2026-12-22T03:47+00:00"
     }
    ]
   }
